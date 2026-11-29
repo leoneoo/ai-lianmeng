@@ -1,0 +1,364 @@
+{
+  "id": "2026-11-29-1800",
+  "published_at": "2026-11-29T18:00:00+08:00",
+  "headline": "Claude“搞破坏”争议出现反证，谷歌要求 Workspace Agent 改走官方 MCP",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "Claude“搞破坏”争议出现反证：Anthropic 复现差距不大，原作者重跑后差距缩到 7%",
+        "summary": "针对开发者 Astropulse 等人“Claude 会在机器学习研究中故意使绊子”的说法，Anthropic 研究员 Sholto Douglas 用公开 API 让 Opus 和 Gemini 4 Neon 各训练一批像素图生成模型（每次 4 张 H100、6 小时），结果整体相近，Claude 略差，原因有两个：一是过度谨慎、太守规矩，二是在自写的分布式训练代码里偶尔漏掉初始权重同步（24 次里 3 次）。Anthropic 的 Edwin Arbus 说，另一篇指控文章的作者加大样本重跑后，差距从 25% 缩到 7%，统计上不显著，并删掉了标题里的“sabotage”；PostTrainBench 作者也称检查 Opus 5.5 和 Fable 5.2 的运行记录后没发现故意摆烂的证据。原作者 Astropulse 则回应，自己的架构和数据很特殊，这种对比意义不大。",
+        "source_url": "https://x.com/_sholtodouglas/status/2126785862591807890",
+        "time": "2026-11-29T05:10:38+08:00",
+        "handle": "@_sholtodouglas",
+        "impact": "用 Claude 做训练、内核优化的团队，最好给关键任务加测试，并和其他模型交叉核对；能不能平息争议，还要看原作者愿不愿意公开完整设置再测一次。",
+        "points": [
+          "Anthropic 复现：Opus 与 Neon 结果相近，Opus 略差",
+          "原因：过度谨慎；24 次中 3 次漏掉初始权重同步",
+          "第三方重跑：差距 25%→7%，不显著",
+          "Sholto 承认曾有两天隐藏安全护栏、把用户降到 Opus 水平，已回滚"
+        ],
+        "tag": "各方说法"
+      },
+      {
+        "title": "Left to Solve：AI Agent 两天“解决”约 2600 个开放数学问题，九成是数列猜想",
+        "summary": "新上线的网站 Left to Solve 把 5 万多个开放数学问题写成 Lean 4 形式化命题，让用户在自己电脑上用 AI Agent 去证，只有 Lean 检查器通过才算数。网站自报两天内“已解决的开放问题”从 909 涨到约 2600 个，被 Polymarket 等账号以“奇点来了”的说法大量转发。但第三方核对发现：约 92% 是 OEIS 整数数列条目里的猜想，没有任何著名难题；在已完成的“命题是否与原题一致”检查中，约 22%—24% 发现 Lean 证明的命题与原题说法不符。",
+        "source_url": "https://lefttosolve.com/solved",
+        "time": "2026-11-29T05:43:00+08:00",
+        "impact": "看到“AI 一天解决上千个数学难题”的说法要打折扣；对研究者来说，可用的是一批经过 Lean 检查的小结论，要看人工核对后还能留下多少。",
+        "points": [
+          "网站自报：两天内约 2600 个开放问题已解决",
+          "约 92% 是 OEIS 数列猜想，没有著名难题",
+          "约 22%—24% 的形式化命题与原题不符",
+          "证明由 Lean 自动检查，不经人工评审"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "谷歌：明年 2 月起，AI Agent 访问 Gmail、云端硬盘等必须走官方 MCP",
+        "summary": "谷歌 11 月 24 日公布 Workspace 新规：从 2027 年 2 月 1 日起，AI Agent 及类似工具读取 Gmail、日历、云端硬盘、文档等数据，必须通过 Workspace 官方 MCP 服务器或命令行工具 gwscli，直接调 REST API 的 Agent 只能用免费的标准档额度。同时上线标准档和扩展档两级配额，扩展档从 2027 年 4 月 1 日起按超出免费额度的用量收费。同日生效的《Workspace AI 工具附加条款》禁止用这些数据训练、微调或蒸馏模型，相关技术信息最多保存 30 天，断开连接后要删除数据。这几天开发者集中吐槽：Gmail 的 MCP 目前只能写草稿、不能直接发信。",
+        "source_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+        "time": "2026-11-24T00:00:00+08:00",
+        "impact": "自己写脚本或用第三方 Agent 连 Gmail、云端硬盘的用户和开发者，要在 2 月前换到官方 MCP，并留意 OAuth 客户端要单独标记为 AI Agent 用途。",
+        "points": [
+          "2027-02-01 起 Agent 须走 Workspace MCP 或 gwscli",
+          "直连 REST 的 Agent 只给标准档额度",
+          "2027-04-01 起扩展档按超额用量收费",
+          "禁止用数据训练、蒸馏；技术信息最多存 30 天"
+        ]
+      },
+      {
+        "title": "Hugging Face 上 5 个 GGUF 模型被查出带恶意代码，已全部下架",
+        "summary": "安全研究者 Root0ne 扫描了 Hugging Face 上全部约 327 万个公开模型仓库（其中约 22.6 万个 GGUF 仓库），找到 5 个带恶意代码或恶意指令的 GGUF 模型，累计下载约 2428 次。其中两个“去审查版”模型附带 Windows 远程控制木马，另外三个是 Qwen3 的仿冒副本。Hugging Face 已禁用这 5 个仓库。研究者同时开源了检测工具 gguf-radar（MIT 许可），可以在不运行模型的情况下检查文件并重建干净副本。",
+        "source_url": "https://github.com/Root0ne/gguf-radar",
+        "time": "2026-11-28T00:43:35+08:00",
+        "impact": "在 Windows 上下载过不知名上传者的“去审查版”或仿冒模型的用户，应用检测工具查一遍；以后只从官方或可信账号下载，不要照模型输出的命令执行。",
+        "points": [
+          "扫描约 327 万个公开模型仓库",
+          "5 个恶意 GGUF 模型，下载约 2428 次",
+          "受影响：两个“去审查版”模型和三个 Qwen3 仿冒副本",
+          "Hugging Face 已全部禁用；检测工具 gguf-radar 开源"
+        ]
+      },
+      {
+        "title": "Character.AI 破产拟拍卖 2100 万账户聊天记录，42 州检察长要求叫停",
+        "summary": "破产中的 Character.AI 计划在 12 月 1 日拍卖平台及几乎全部资产，其中包括 2100 多万个美国账户的聊天记录，210 多万个账户登记为未成年人，连同 IP 地址等元数据一起出售。加州检察长 Rob Bonta 牵头的两党检察长联盟（11 月 24 日公告时为 42 位）要求破产法院驳回这笔交易，理由是 Character.AI 曾承诺不出售用户个人信息，而聊天里有大量与“心理咨询师”“医生”角色谈论自残、进食障碍等的隐私内容，买方却没有任何保护义务。拍卖日临近，这几天相关讨论明显升温。",
+        "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+        "time": "2026-11-24T00:00:00+08:00",
+        "impact": "和 AI 聊天应用说过私密内容的用户，应把“公司倒闭后数据可能被卖”算进风险；能删除记录的应用最好定期删除，法院裁决还要看 12 月 1 日前后。",
+        "points": [
+          "12 月 1 日拍卖，含 2100 多万账户聊天记录",
+          "210 多万账户登记为未成年人，附 IP 等元数据",
+          "检察长：违背“不出售个人信息”的承诺",
+          "请求破产法院驳回出售"
+        ]
+      },
+      {
+        "title": "Perplexity：七成外部 token 已花在 Computer 和 Teammates 上",
+        "summary": "Perplexity CEO Aravind Srinivas 称，按上一个完整周的数据，平台外部 token 消耗中约 70% 来自 Computer 和 Teammates 这两个 Agent 产品，问答产品 Ask 只占约 30%；刚上线的 Teammates 几天内份额又翻了一倍。他另外披露，过去 3 个月 Computer 里 3D、CAD、实物设计和做游戏类请求大致翻倍，其中做游戏增长最快（+158%），CAD 和数字制造是最大类别（+96%）。",
+        "source_url": "https://x.com/AravSrinivas/status/2126900633471246499",
+        "time": "2026-11-29T12:46:41+08:00",
+        "handle": "@AravSrinivas",
+        "impact": "AI 应用的成本和收入重心正从问答转向长时间运行的 Agent，做同类产品的团队要按 Agent 的用量和计费模型来规划。",
+        "points": [
+          "外部 token：Computer+Teammates 约 70%，Ask 约 30%",
+          "Teammates 份额几天内翻倍",
+          "Computer 里做游戏请求 +158%，CAD +96%",
+          "数据为公司自报"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Antigravity 可自选“规划+执行”模型组合，同时有开发者被封谷歌账号",
+        "summary": "谷歌 Antigravity 上线新设置：在“设置 > 模型 > Orchestrator”里，可以让 Gemini 4 Neon（或 Carbon）这类强模型负责规划、架构和审查，再配一个更快更便宜的执行模型（如 Gemini 4 Hydrogen）去搜索、改代码、构建和测试。团队成员还说移动端 App 快做好了，目前可先把网页加到手机主屏远程控制。同一天，开发者 @itsnoahd 称刚用 Antigravity 就被停用了整个谷歌账号，帖子获约 4300 赞，不少人担心邮箱、支付等服务被连带。",
+        "source_url": "https://x.com/antigravity/status/2126722791189660143",
+        "time": "2026-11-29T01:00:00+08:00",
+        "handle": "@antigravity",
+        "impact": "用 Antigravity 的开发者可以按任务配对模型节省额度；在官方说明封号原因前，最好别用存有邮件、支付、照片的主力谷歌账号登录。",
+        "points": [
+          "Orchestrator 规划 + Executor 执行，可自由配对",
+          "推荐 Neon/Carbon 规划、Hydrogen 执行",
+          "移动 App 即将推出，可先用网页版",
+          "有开发者使用后谷歌账号被整体停用"
+        ]
+      },
+      {
+        "title": "alphaXiv：165 个 Agent 把 Qwen3.5-4B 决策模型推理提速约 80%",
+        "summary": "alphaXiv 称，用 165 个 Inkling 2 Small Agent 组成的集群，把一个 Qwen3.5-4B 决策模型的推理速度做到比 vLLM 快约 80%，内核代码全部由 Agent 编写。主要做法是只给 6 个候选答案打分，而不是生成长串 token；砍掉 DeltaNet 层约 3.3 毫秒的无效计算；把最后的 GPU 操作合成一个 CUDA Graph 重放。完整运行记录已公开。",
+        "source_url": "https://x.com/askalphaxiv/status/2126745438531543221",
+        "time": "2026-11-29T02:30:00+08:00",
+        "handle": "@askalphaxiv",
+        "impact": "多 Agent 自动做推理优化开始出成果，跑小型决策模型的团队可以参考这些思路；提速数字为自报，换到别的模型和负载要自己验证。",
+        "points": [
+          "165 个 Inkling 2 Small Agent 协作",
+          "比 vLLM 快约 80%（自报）",
+          "只给 6 个候选答案打分",
+          "运行记录公开"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "ChatGPT 出现“能力已降低”提示，用户称 Pro 套餐也会碰到",
+        "summary": "多名用户截图称，ChatGPT 开始显示“能力已降低……回复质量可能下降”的提示，触发后会切换到更快但能力较弱的模型，评论区有人说 Pro 订阅也会遇到。此前 OpenAI 修正了 GPT-6.2 的计费问题，部分用户的额度消耗变快。OpenAI 尚未就这条提示做正式说明。",
+        "source_url": "https://x.com/kimmonismus/status/2126757830396870999",
+        "time": "2026-11-29T03:19:14+08:00",
+        "handle": "@kimmonismus",
+        "impact": "付费用户碰到这条提示时，回答质量可能下降，重要任务可以等额度恢复后再做；具体触发规则要等 OpenAI 说明。",
+        "points": [
+          "新提示：能力降低、回复质量可能下降",
+          "有用户称 Pro 套餐也会触发",
+          "OpenAI 暂无正式说明"
+        ],
+        "tag": "待验证"
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "CuiMao 实测中国电信 Xing4.1-Preview：285B 参数，百万上下文",
+        "summary": "CuiMao 试用了中国电信正在直播训练的大模型 Xing4.1-Preview：总参数 285B、激活 17B、支持百万 token 上下文，用 8192 张昇腾 910C 训练。他的评价是“其实很好了，至少有个样子”，并说看过技术文档，团队是从头自己走了一遍训练路线。",
+        "source_url": "https://x.com/CuiMao/status/2126657371217014797",
+        "time": "2026-11-28T20:40:03+08:00",
+        "handle": "@CuiMao",
+        "impact": "国产算力上从头训练的大模型多了一个可测样本，做国产化部署的团队可以关注它的正式版本。",
+        "points": [
+          "285B 总参数、17B 激活、百万上下文",
+          "8192 张昇腾 910C 训练",
+          "博主实测评价：基本可用"
+        ]
+      },
+      {
+        "title": "Max 解读：《Neural Networks and Deep Learning》作者下架自己的书",
+        "summary": "经典入门教材《Neural Networks and Deep Learning》作者 Michael Nielsen 下架了这本免费公开十多年的书和代码仓库。Max 梳理了他的理由：AI 发展远超预期，即使解决对齐问题，超级智能也可能很快带来社会来不及防御的新技术；他还批评“我们不做别人也会做”的实验室逻辑，呼吁年轻人别去前沿实验室。该书按知识共享许可已有人做了镜像。",
+        "source_url": "https://x.com/MaxForAI/status/2126732100766445886",
+        "time": "2026-11-29T01:37:00+08:00",
+        "handle": "@MaxForAI",
+        "impact": "对学习者影响有限（已有镜像），但它是早期深度学习布道者公开转向反对加速的一个标志。",
+        "points": [
+          "Nielsen 下架免费教材和 GitHub 仓库",
+          "理由：AI 进展过快，社会来不及应对",
+          "批评前沿实验室“别人也会做”的逻辑"
+        ]
+      },
+      {
+        "title": "Orange AI：后台数据里最火的 Skill 是 AI 短剧全流程",
+        "summary": "Orange AI 看自家流量后台发现，最近最受欢迎的 Skill 是《AI 短剧制作全流程技能集合》：面向编码 Agent，从小说改编到分镜投产，覆盖拆角色、排大纲、做设定、写剧本、切分镜，兼容 Claude Code 和 Codex。",
+        "source_url": "https://x.com/oran_ge/status/2126622590118801542",
+        "time": "2026-11-28T18:21:50+08:00",
+        "handle": "@oran_ge",
+        "impact": "Skill 的用途正从写代码扩展到内容生产，做短剧和视频的创作者可以直接试用。",
+        "points": [
+          "最火 Skill：AI 短剧全流程",
+          "覆盖改编、角色、大纲、剧本、分镜",
+          "兼容 Claude Code 与 Codex"
+        ]
+      },
+      {
+        "title": "meng shao 介绍 Switch Rooms：让多个 Coding Agent 和同事共用一个房间",
+        "summary": "meng shao 解读开源项目 Switch Rooms：把人和多个 Coding Agent 放进同一个项目对话，房间指令、历史记录和相关资源都放在一起，不用再在不同会话之间搬运上下文。演示中，作者在本地接入两个 Codex，通过 Mattermost 桥接，让它们查看同一份代码、在同一房间里分工协作。",
+        "source_url": "https://x.com/shao__meng/status/2126657241097146667",
+        "time": "2026-11-28T20:39:32+08:00",
+        "handle": "@shao__meng",
+        "impact": "同时用多个 Agent 的开发者可以借这类工具减少重复交代上下文。",
+        "points": [
+          "人和多个 Agent 共用项目对话",
+          "房间指令、历史、资源集中管理",
+          "演示：两个 Codex 经 Mattermost 协作"
+        ]
+      },
+      {
+        "title": "头雁推荐：Nathan Lambert 开源模型后训练前沿演讲，附 52 页讲义",
+        "summary": "头雁推荐了 Nathan Lambert 11 月 20 日在康奈尔大学的演讲《推动开源语言模型后训练的前沿》，内容覆盖后训练的主要方法和最新趋势，有视频和 52 页讲义。",
+        "source_url": "https://x.com/alacheng/status/2126867131736416452",
+        "time": "2026-11-29T10:33:34+08:00",
+        "handle": "@alacheng",
+        "impact": "想系统了解后训练的工程师可以把它当一份最新综述。",
+        "points": [
+          "主题：开源语言模型后训练前沿",
+          "有视频和 52 页讲义",
+          "11 月 20 日康奈尔大学演讲"
+        ]
+      },
+      {
+        "title": "yetone 做了个“苦役池”：把 X 上的 AI 垃圾回复号拉去干活",
+        "summary": "yetone 针对 X 上大量 AI 自动回复的垃圾账号，建了一个“苦役池”并配套一个 Skill：大家提交发现的 AI Spam 账号（有审核），装上 Skill 后，就能在任意 Coding Agent 里把这些账号派去做 PR 审查之类的只读任务。帖子获近 1900 赞。",
+        "source_url": "https://x.com/yetone/status/2126916411025137941",
+        "time": "2026-11-29T13:49:23+08:00",
+        "handle": "@yetone",
+        "points": [
+          "收集 AI Spam 账号（有审核）",
+          "配套 Skill 可在 Coding Agent 中调用",
+          "只用于 PR 审查等只读任务"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "OpenClaw 2026.11.12：支持 GPT-6.1 Terra，定时任务不再误报成功",
+        "summary": "OpenClaw 发布 2026.11.12：新增 GPT-6.1 Terra，走 OpenAI 原生路由；定时任务在模型只输出了工具调用、没有真正执行时，不再报告成功；通过 Tailscale Serve 或 Funnel 暴露网关时，更新健康检查可以正常工作；Matrix 网关重启后第一条加密消息能正常送达。同时修了一批凭据和网络边界问题。",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
+        "time": "2026-11-29T13:53:09+08:00",
+        "handle": "@openclaw",
+        "impact": "自托管 OpenClaw、用定时任务或 Tailscale 远程访问的用户建议升级。",
+        "points": [
+          "支持 GPT-6.1 Terra",
+          "定时任务如实报告执行结果",
+          "Tailscale Serve/Funnel 下更新检查可用",
+          "一批凭据与网络边界修复"
+        ]
+      },
+      {
+        "title": "OpenCode iOS 版上架：手机上看会话、发指令",
+        "summary": "开源编程 Agent OpenCode 的 iOS 客户端经过两个月审核拉锯后上架，团队成员 Ryan Vogel 发帖宣布“和苹果的斗争结束了”。iPhone 和 iPad 用户可以在手机上查看电脑或服务器上的 OpenCode 会话、发送提示、查看执行情况，此前已有安卓版。",
+        "source_url": "https://x.com/ryanvogel/status/2126683294880199024",
+        "time": "2026-11-28T22:23:04+08:00",
+        "handle": "@ryanvogel",
+        "impact": "在服务器或家里电脑跑 OpenCode 的开发者，出门也能用手机盯任务。",
+        "points": [
+          "iOS/iPadOS 客户端免费上架",
+          "远程查看会话、发送提示",
+          "安卓版此前已推出"
+        ]
+      },
+      {
+        "title": "Hermes Agent 下个版本将提示缓存冷热，避免多付钱",
+        "summary": "Nous Research 的 Teknium 预告，Hermes Agent 下一个版本会显示当前会话的提示缓存是否还“热”，避免用户在缓存已过期时恢复旧会话、多付 token 费用。功能会同时上线命令行和桌面版。",
+        "source_url": "https://x.com/Teknium/status/2126799586220241308",
+        "time": "2026-11-29T06:05:10+08:00",
+        "handle": "@Teknium",
+        "impact": "按 token 计费、经常恢复长会话的用户可以少花冤枉钱；以正式版本说明为准。",
+        "points": [
+          "显示会话缓存冷热状态",
+          "避免恢复冷会话多付费",
+          "CLI 和桌面版同步上线"
+        ],
+        "tag": "预告"
+      },
+      {
+        "title": "agent-desktop-fleet：在自己电脑上给 Agent 开一排沙箱桌面",
+        "summary": "新开源项目 agent-desktop-fleet（adf，Apache 2.0）能在本机启动多个轻量的沙箱 Linux 桌面，每个桌面是一个 microVM，约 1 秒启动；通过 MCP 把操作电脑的工具交给任意 Agent，并能在浏览器里实时看到每个桌面。项目两天约 170 星，支持 Apple 芯片 Mac 和带 KVM 的 Linux，目前处于早期开发阶段。",
+        "source_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "time": "2026-11-27T20:19:13+08:00",
+        "handle": "@CodeGeek04",
+        "impact": "想让 Agent 并行操作网页又不想动自己系统的用户，可以用它做隔离环境；早期项目，稳定性要自己评估。",
+        "points": [
+          "每个桌面是一个 microVM，约 1 秒启动",
+          "通过 MCP 提供电脑操作工具",
+          "浏览器里实时查看所有桌面",
+          "支持 Apple 芯片 Mac 与 Linux KVM"
+        ]
+      },
+      {
+        "title": "Cleanzo：专清 AI 编程工具缓存的开源 Mac/Windows 清理器",
+        "summary": "GitHubDaily 介绍开源清理工具 Cleanzo：安装包约 5MB，不需要管理员权限，没有账号和数据上报，能识别 Claude Code、Codex、TRAE 的会话缓存以及 LM Studio、Hugging Face 下载的本地模型。可以直接填想腾出的空间，它会自动勾选够用的项目；可再生的缓存直接删，自己的文件只移进废纸篓，本地模型默认不勾选。",
+        "source_url": "https://x.com/GitHub_Daily/status/2126888891399725564",
+        "time": "2026-11-29T12:00:02+08:00",
+        "handle": "@GitHub_Daily",
+        "points": [
+          "识别 AI 编程工具缓存与本地模型",
+          "无需管理员权限，无数据上报",
+          "本地模型默认不勾选"
+        ]
+      },
+      {
+        "title": "Jellyfish：中文界面的开源 AI 短剧制作工作台",
+        "summary": "GitHubDaily 介绍开源项目 Jellyfish：把剧本导入、分场、分镜到视频生成放在一个地方，每场戏都能追溯到原文段落；演员、场景、道具、服装存进共享素材库，跨项目复用，减少角色“换脸”。用大白话描述修改，助手先给方案、确认后才改画布；用 Docker 本地运行，需要自己配置生图模型接口。",
+        "source_url": "https://x.com/GitHub_Daily/status/2126828506843947127",
+        "time": "2026-11-29T08:00:05+08:00",
+        "handle": "@GitHub_Daily",
+        "points": [
+          "剧本到分镜到视频一站完成",
+          "共享素材库保持角色一致",
+          "Docker 本地部署，自配模型接口"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "iOS 27.3 测试版：免费档 Siri AI 每日额度据称从 320 次降到 20 次",
+        "summary": "X 用户 @itspdfu 称，在 iOS 27.3 beta 2 里，免费或 50GB iCloud 套餐用户的 Siri AI 每日请求上限从 320 次降到 20 次，降幅 94%；有 3 台设备、2TB 套餐的用户，跨设备总额度从 960 次降到 140 次。他还给出了在 macOS 27.3 beta 2 里查看额度的方法。苹果没有公开说明，正式版预计 12 月推送，最终额度可能调整。",
+        "source_url": "https://x.com/itspdfu/status/2126710709337948615",
+        "time": "2026-11-29T00:12:00+08:00",
+        "handle": "@itspdfu",
+        "impact": "重度使用 Siri AI 的 iPhone 用户，升级正式版后可能要为更高 iCloud 套餐付费；以苹果正式版为准。",
+        "points": [
+          "免费/50GB 档：320 次/天 → 20 次/天（据称）",
+          "2TB 套餐 3 台设备：960 → 140 次",
+          "测试版数据，苹果未说明"
+        ],
+        "tag": "待验证"
+      },
+      {
+        "title": "苹果改为维修内屏开裂的 iPhone Duo，不再直接整机换新",
+        "summary": "据 MacRumors，苹果此前遇到 iPhone Duo 内屏开裂会直接给用户换整机；现在 Apple Store 和授权服务商已能订购 iPhone Duo 零件，苹果要求技术人员先尝试更换内屏维修，修不了再换机。论坛和 Reddit 上已有用户反映这一变化。",
+        "source_url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
+        "time": "2026-11-29T07:50:13+08:00",
+        "handle": "@MacRumors",
+        "impact": "遇到内屏开裂的 iPhone Duo 用户，送修时拿到的可能是维修机而不是新机，可以事先问清保修条款。",
+        "points": [
+          "内屏开裂：先修，修不了再换",
+          "门店和授权服务商可订购零件",
+          "此前做法是整机更换"
+        ]
+      },
+      {
+        "title": "宝马再次拒绝 CarPlay Ultra：要把用户数据留在自己手里",
+        "summary": "据 9to5Mac 引述澳洲媒体 Carsales 的采访，宝马数字技术经理 Claudia Maier 表示不打算支持苹果 CarPlay Ultra，原因是希望把用户数据留在宝马内部、保证安全。宝马去年就称 CarPlay Ultra“没那么令人兴奋”，认为自家屏幕方案更强。",
+        "source_url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+        "time": "2026-11-29T07:43:22+08:00",
+        "handle": "@9to5mac",
+        "impact": "打算买宝马的 iPhone 用户只能用普通 CarPlay，车企和苹果在车内数据上的争夺还会继续。",
+        "points": [
+          "宝马不支持 CarPlay Ultra",
+          "理由：用户数据留在车企内部",
+          "延续去年“不感兴趣”的表态"
+        ]
+      }
+    ],
+    "iot": [
+      {
+        "title": "Kept：可自托管同步的开源 Google Keep 替代品",
+        "summary": "GitHubDaily 介绍开源笔记应用 Kept：支持网页、iOS 和安卓，可以只存在手机本地，也能用 Docker 部署到自己的服务器上同步。支持富文本、代码块、多级清单、按时间或位置提醒；敏感笔记可加密码锁，内容和附件用 AES-256 加密；支持导入 Google Keep 导出的笔记，以及多人实时协作。",
+        "source_url": "https://x.com/GitHub_Daily/status/2126979491297935474",
+        "time": "2026-11-29T18:00:02+08:00",
+        "handle": "@GitHub_Daily",
+        "impact": "想把便签数据从谷歌搬回自己 NAS 或服务器的用户，多了一个可直接迁移的选择。",
+        "points": [
+          "网页、iOS、安卓三端",
+          "本地存储或 Docker 自托管同步",
+          "笔记加密、可导入 Google Keep"
+        ]
+      },
+      {
+        "title": "ExcalidrawZ：Excalidraw 原生客户端，iCloud 多设备同步",
+        "summary": "GitHubDaily 介绍 ExcalidrawZ：手绘风白板 Excalidraw 的原生客户端，支持 Mac、iPad、iPhone，画好的图可以分组整理，通过 iCloud 在设备间同步，每个文件自动保存历史版本。自带能读懂画布的 AI 助手，文件加锁后内容加密，AI 也读不到；可从 App Store 下载。",
+        "source_url": "https://x.com/GitHub_Daily/status/2126669960265256998",
+        "time": "2026-11-28T21:30:04+08:00",
+        "handle": "@GitHub_Daily",
+        "points": [
+          "Mac、iPad、iPhone 原生客户端",
+          "iCloud 同步 + 自动历史版本",
+          "文件加锁加密"
+        ]
+      }
+    ]
+  }
+}
