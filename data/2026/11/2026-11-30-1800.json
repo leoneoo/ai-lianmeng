@@ -1,0 +1,237 @@
+{
+  "id": "2026-11-30-1800",
+  "published_at": "2026-11-30T18:00:00+08:00",
+  "headline": "谷歌说明封号与 Antigravity 无关，并扩大短信自助解封",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "谷歌：病毒式封号与 Antigravity 无关，产品违规不株连整号，并扩大短信自助解封",
+        "summary": "11 月 28 日开发者 Noah 的谷歌账号被停用并在网上传开，不少人担心是用了 Antigravity 或 Gemini。谷歌官方随后说明：这次是自动风控把异常登录或滥用信号判错了，与 Antigravity 或 Gemini 的使用无关，当事人账号已恢复。官方还明确，若用户在这两项服务上违反使用政策，标准做法是先警告，再只关闭该服务，不会连带关掉整个谷歌账号。同时宣布显著扩大短信验证，让更多被误伤的人可以自己解开，解不开再走申诉。Google AI Studio 负责人 Logan Kilpatrick 多次确认，用 Neon、Antigravity、Gemini 不会因此丢掉谷歌账号。",
+        "source_url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/",
+        "time": "2026-11-30T11:47:00+08:00",
+        "handle": "@OfficialLoganK",
+        "impact": "主力谷歌账号仍建议慎用于试验；官方已把产品违规和整号风控分开，并补上自助解封。",
+        "points": [
+          "官方定性：这是反劫持/滥用自动系统误判，不是因为用了 AI 编程工具",
+          "政策口径：单个 AI 服务被关，不应影响账号其余部分",
+          "补救：扩大短信自助解封，解不开再走申诉",
+          "Logan：可以放心使用 Antigravity、Gemini 和 Neon"
+        ]
+      },
+      {
+        "title": "英伟达开源 Nemotron 图像模型，可编辑的视觉 Agent 还在等法律过审",
+        "summary": "英伟达宣布将 Nemotron-Labs-VisualCreation 加入 Nemotron 家族，思路是 Pixel as Code：像素用视觉 token 生成，网页、幻灯片、文档和图表则写成代码，再渲染、检查和修改。目前开放的是图像模型 Nemotron-Labs-Image-30B-A3B（总参数 30B、激活 3B），含配套 visual tokenizer 和推理代码，许可为非商业研究与评估。官方模型页写明，完整框架和 VisionCode 模型将在获得法律许可后发布。论文标题为 Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation，示例推理环境为 4 张 H100 80GB。",
+        "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "time": "2026-11-30T01:05:47+08:00",
+        "handle": "@NVIDIAAI",
+        "impact": "现在能试的只是出图这一半，且不能商用；能改稿的 Agent 还要等官方开源。",
+        "points": [
+          "已发布：Nemotron-Labs-Image-30B-A3B 图像模型及 tokenizer",
+          "框架和 VisionCode 需等待法律许可后再开源",
+          "许可仅限非商业研究与评估，示例需 4 张 H100"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "SemiAnalysis：GDPx 法律任务几乎没人能完整做完，Astra 全对通过率仅 1.7%",
+        "summary": "SemiAnalysis 公布 GDPx 法律域评测：没有任何模型能稳定做完整套法律任务。按是否完整通过计，只有 GPT-6.2 Astra 通过了其中 1.7% 的题目，其余为 0。按部分得分，Gemini 4 Neon 为 41.3%，Astra 40.1%，Muse Wonder Full 38.4%。法律文书这类要求精确、不能含糊的任务，和编程榜单上的表现并不在同一水平。",
+        "source_url": "https://gdpx.semianalysis.com/?domain=legal",
+        "time": "2026-11-30T08:00:08+08:00",
+        "handle": "@SemiAnalysis_",
+        "impact": "Agent 若要进入法律等高风险行业，现在还远谈不上可靠替人工把关。",
+        "points": [
+          "完整通过：仅 GPT-6.2 Astra 达到 1.7%，其余为 0",
+          "部分得分：Gemini 4 Neon 41.3%，略高于 Astra 的 40.1%",
+          "评测机构为 SemiAnalysis，数据为其公布"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "马斯克：Colossus 2 已接到田纳西河谷管理局供电，自称接近再加 1 吉瓦",
+        "summary": "埃隆·马斯克发帖称，正在把 SpaceX 的 Colossus 2 接到田纳西河谷管理局（TVA）约 50 万伏供电，并称这将提供接近 1 吉瓦的额外电力。这是他本人的说明，具体并网进度和可用功率还需看电网与后续官方披露。",
+        "source_url": "https://x.com/elonmusk/status/2127108500866126131",
+        "time": "2026-11-30T02:32:41+08:00",
+        "handle": "@elonmusk",
+        "impact": "若落地，xAI 的训练与推理电力将再上一个台阶，但仍属当事人自报。",
+        "points": [
+          "自称 Colossus 2 正在接入 TVA 约 50 万伏供电",
+          "自称可提供接近 1 吉瓦的额外电力",
+          "并网进度和实际可用功率尚未由电网方面单独证实"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "腾讯混元翻译浏览器插件可在 AMD Ryzen AI NPU 上完全本地推理",
+        "summary": "腾讯混元官方称，Tencent Hy Translation 浏览器插件已支持在 AMD Ryzen AI 300 / 400 / Max 系列（XDNA 2 NPU）上本地推理，运行时为 FastFlowLM，翻译时不必把文本送上云端。",
+        "source_url": "https://x.com/TencentHunyuan/status/2127316261755609486",
+        "time": "2026-11-30T16:18:15+08:00",
+        "handle": "@TencentHunyuan",
+        "impact": "有相应 AMD 处理器的用户可以把网页翻译留在本地，减少文本上传。",
+        "points": [
+          "支持 AMD Ryzen AI 300 / 400 / Max 的 XDNA 2 NPU",
+          "浏览器插件可完全本地推理，由 FastFlowLM 提供运行时"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Perplexity 做了个用 Neon 审计 Claude 代码的 Teammate",
+        "summary": "Perplexity CEO Aravind Srinivas 称，他们做了一个 Teammate，用 Gemini 4 Neon 检查 Claude 生成的代码，寻找潜在缺陷、暗中覆盖和 token 用量不对齐。同周期他还预告，下周会推出在 Computer 上用视频讲解工程概念的 Skill。",
+        "source_url": "https://x.com/AravSrinivas/status/2127165008266318202",
+        "time": "2026-11-30T06:17:13+08:00",
+        "handle": "@AravSrinivas",
+        "impact": "适合已经在用 Perplexity 做工程编排的人试试交叉检查，效果以实际使用为准。",
+        "points": [
+          "Teammate 用 Neon 审计 Claude 写出的代码",
+          "关注缺陷、隐藏覆盖和 token 用量是否对齐",
+          "另预告下周将推出 Computer 上的视频讲解 Skill"
+        ],
+        "tag": "自报"
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "Moeru AI 发布 Verre：把 Inkling 2 Mini 调成少说教的聊天模型",
+        "summary": "开源组织 Moeru AI 11 月 29 日发布 Verre 系列第一个预览模型 Verre-26B-A3B-Preview-1129，基于 Thinking Machines Lab 的 Inkling 2 Mini 做后训练，主要想去掉客服腔、说教和一上来就免责声明的口气。完整权重约 20.2 GB，另提供量化版和 LoRA，许可证为 Apache 2.0。官方建议不设系统提示，让性格留在权重里。宝玉介绍，这正好适合他们做开源虚拟角色的 Project AIRI。",
+        "source_url": "https://x.com/dotey/status/2127141460021506415",
+        "time": "2026-11-30T04:43:39+08:00",
+        "handle": "@dotey",
+        "impact": "想在本地跑一个少说教、可商用的开源聊天模型，可以先看这个预览版。",
+        "points": [
+          "基于 Inkling 2 Mini 的后训练预览模型，Apache 2.0",
+          "完整权重约 20.2 GB，另有量化和 LoRA",
+          "官方建议不使用系统提示"
+        ]
+      },
+      {
+        "title": "meng shao 介绍 knowledge-wiki：文档只读一次，后续答题成本约 1/15",
+        "summary": "Anthropic 在 claude-quickstarts 仓库里开源了 knowledge-wiki 示例：先把一批文档蒸馏成带出处的 Markdown 知识库，之后提问不再每次从原文重新检索。meng shao 转述，用较弱的 Haiku 基于知识库答题，效果接近用 Sonnet 直接搜原文，成本大约为原来的 1/15。该数字来自示例说明，会随语料和任务变化。",
+        "source_url": "https://x.com/shao__meng/status/2127209253597519903",
+        "time": "2026-11-30T09:13:02+08:00",
+        "handle": "@shao__meng",
+        "impact": "知识相对稳定、又常要跨文档综合时，值得试；更新很勤的材料仍可能更适合检索。",
+        "points": [
+          "文档蒸馏一次，之后只读知识库并保留出处",
+          "示例在 anthropics/claude-quickstarts",
+          "约 1/15 成本为示例自报，需按自己的语料验证"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "meng shao 介绍 sentry-autofix：Agent 复现并修复 Sentry 新问题",
+        "summary": "同一仓库中的 sentry-autofix 示例会在 Sentry 出现新错误时启动一次 Managed Agents 会话，通过 Sentry MCP 读取堆栈，用失败测试复现问题并做最小修复。打开 Pull Request 的是宿主环境，仓库和基线由宿主写入；会话开始后即收回推送权限，合并需人工审查。",
+        "source_url": "https://x.com/shao__meng/status/2127252019870367805",
+        "time": "2026-11-30T12:02:58+08:00",
+        "handle": "@shao__meng",
+        "impact": "适合已在用 Sentry 和 Claude Managed Agents 的团队作示范，不能代替代码审查。",
+        "points": [
+          "新错误由 Agent 复现并尝试最小修复",
+          "PR 由宿主打开，会话随即收回推送权限",
+          "合并前仍需人工审查"
+        ]
+      },
+      {
+        "title": "yetone 的 Rewind for X 上架 Chrome 应用店，可搜图中文字",
+        "summary": "yetone 称，Rewind for X 已上架 Chrome 应用店，不必再打开开发者模式即可安装。新版本能在本地识别截图和梗图里的文字并用来搜索，还可以按图片、视频、引用和转帖筛选，并适配手机布局。",
+        "source_url": "https://x.com/yetone/status/2126995150761292220",
+        "time": "2026-11-29T19:02:16+08:00",
+        "handle": "@yetone",
+        "impact": "常在 X 上翻历史帖和梗图的人，安装更方便，文字识别也留在本地。",
+        "points": [
+          "已上架 Chrome 应用店，无需开发者模式",
+          "本机识别图中文字，并增加筛选和手机布局"
+        ]
+      },
+      {
+        "title": "宝玉分享用 AI 处理 GitHub PR 和 Issue 的流程",
+        "summary": "宝玉整理了一套处理 Pull Request 和 Issue 的步骤：先弄清要解决什么问题，再判断值不值得做；值得做的，先让 AI 给出自己的方案，再对照来稿。质量相当或更好就直接合并，部分可用就先合并再跟进，差距大则请作者按方案修改。他把「值不值得做」放在改代码前面。",
+        "source_url": "https://x.com/dotey/status/2127192584267395428",
+        "time": "2026-11-30T08:06:48+08:00",
+        "handle": "@dotey",
+        "impact": "仓库维护者可以把 AI 用在分流和对照上，而不是一上来就代写补丁。",
+        "points": [
+          "先判断问题是否值得解决，再对比 AI 方案和来稿",
+          "可直接合并、先合并再跟进，或请作者按方案修改"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "OpenCode 2.4.3：桌面版可管理定时和事件驱动的 Automations",
+        "summary": "OpenCode 在 11 月 29 日发布 v2.4.3。桌面端新增 Automations：可从侧栏或首页查看各服务器上的定时和事件驱动任务、对应会唤醒哪个会话，并暂停、恢复或删除。这个版本还加入 11 套新主题和对比度校准。官方账号同步用 AUTOMATION 预告了这一更新。",
+        "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+        "time": "2026-11-30T03:38:33+08:00",
+        "handle": "@opencode",
+        "impact": "已经在多台机器上跑 OpenCode 自动任务的人，终于可以在桌面里统一管理。",
+        "points": [
+          "桌面端可集中查看、暂停或删除定时与事件驱动任务",
+          "能看到每条自动化会唤醒哪一个会话",
+          "另有 11 套新主题和对比度校准"
+        ]
+      },
+      {
+        "title": "app-store-compliance：面向 iOS 和 Android 上架的预检清单",
+        "summary": "mjmirza/app-store-compliance 出现在今日 GitHub Trending 靠前位置（页面显示约 +715 star/天，仓库现约 9400 星）。项目提供上架前扫描和清单，覆盖常见拒绝项，以及隐私清单、Data Safety 一类检查，并可接入 Claude Code 的预提交钩子，在代码里标出可能被拒的风险。",
+        "source_url": "https://github.com/mjmirza/app-store-compliance",
+        "time": "2026-11-30T18:00:50+08:00",
+        "impact": "用 AI 辅助写应用的人，发布前可用它先过一遍常见政策坑。",
+        "points": [
+          "整理上架拒绝常见项，并提供预提交扫描",
+          "可接入 Claude Code，检查隐私清单和 Data Safety 等",
+          "今日 Trending 约 +715 star，仓库现约 9400 星（抓取时）"
+        ]
+      },
+      {
+        "title": "paper-orchestra：谷歌研究院的多 Agent 论文写作工具",
+        "summary": "google-research/paper-orchestra 是一套多 Agent 系统，把原始想法和实验记录整理成可投稿的 LaTeX，流程包括大纲、文献、写作、润色，并可选择绘图。许可证为 Apache 2.0，今日也出现在 GitHub Trending。",
+        "source_url": "https://github.com/google-research/paper-orchestra",
+        "time": "2026-11-30T18:00:00+08:00",
+        "impact": "写论文的人可以用来起草稿和结构，定稿仍需作者自己把关数据和表述。",
+        "points": [
+          "多 Agent 协作，从材料到可投稿 LaTeX",
+          "涵盖大纲、文献、写作、润色，可选绘图",
+          "Apache 2.0，来自 Google Research"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Cloudflare Search for Agents：打开开关即可让 Agent 搜索你的网站",
+        "summary": "Cloudflare 在 11 月 25 日的官方博客发布 Search for Agents，此前各期未收录，本周期仍在传播，故作补记。在控制台为域名打开开关后，会自动建立 AI Search 索引，并在自有域名上提供可被 Agent 发现的搜索接口。官方写明面向所有套餐（含免费版，有额度限制），按 AI Search 计费；检索返回的是页面内容，而不是生成好的答案。开放索引前应先确认哪些页面可以公开。",
+        "source_url": "https://blog.cloudflare.com/search-for-agents/",
+        "time": "2026-11-25T22:00:00+08:00",
+        "impact": "站点可以把内容直接提供给 Agent 检索，但要先想清楚公开范围和用量由谁付费。",
+        "points": [
+          "控制台开关即可自动索引，并在自有域名提供搜索接口",
+          "所有套餐可用（含免费版，有限制），按 AI Search 计费",
+          "返回页面内容而非现成答案；11 月 25 日发布，本期补记"
+        ]
+      },
+      {
+        "title": "三星 Galaxy S27 或将在多颗镜头上支持 Open Gate 录像",
+        "summary": "Android Authority 根据 One UI 9.5 中的发现称，Open Gate 录像可能用于全部四颗镜头，包括前置摄像头，而且未必只限 Ultra 机型。这是系统代码层面的线索，不是三星官方发布，正式规格要以之后公布为准。",
+        "source_url": "https://x.com/AndroidAuth/status/2127012944663699574",
+        "time": "2026-11-29T20:12:58+08:00",
+        "handle": "@AndroidAuth",
+        "impact": "如果属实，S27 普通版在摄像规格上会更接近 Ultra，现在还只能当传闻看。",
+        "points": [
+          "线索来自 One UI 9.5，尚未经官方确认",
+          "可能覆盖四颗镜头（含前置），且不限于 Ultra"
+        ],
+        "tag": "传闻"
+      }
+    ],
+    "iot": [
+      {
+        "title": "Miniflux 2.3.6：可用 API 分享和取消分享条目",
+        "summary": "自托管 RSS 阅读器 Miniflux 发布 2.3.6。新版本增加通过 API 分享和取消分享条目的接口，分享时返回分享码，若已经分享则返回已有的码；Go 客户端相应增加 ShareEntry 和 UnshareEntry。同时，按 id 批量取条目的筛选条件已与列表接口对齐。",
+        "source_url": "https://github.com/miniflux/v2/releases/tag/2.3.6",
+        "time": "2026-11-30T06:31:52+08:00",
+        "impact": "自己搭建 RSS 的用户可以用脚本或客户端更方便地分享单篇条目。",
+        "points": [
+          "新增分享/取消分享的 API，并可返回分享码",
+          "按 id 取条目的筛选与列表接口对齐"
+        ]
+      }
+    ]
+  }
+}
