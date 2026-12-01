@@ -1,0 +1,351 @@
+{
+  "id": "2026-12-01-1800",
+  "published_at": "2026-12-01T18:00:00+08:00",
+  "headline": "Anthropic 发布格密码理论论文，官方称现有后量子标准仍安全",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "Anthropic 发布格密码理论论文：现有后量子标准仍安全",
+        "summary": "11月30日，Anthropic 公布一组关于格密码的理论论文，并用 Lean 做了形式化证明，材料放在 GitHub 仓库 anthropics/formal-math 的 lattices 目录。官方说，其中一篇给出的算法，在理论上能以比以往更快的渐近速度，用量子计算机求解后量子标准 ML-KEM、ML-DSA 背后的部分数学问题，但只适用于远大于实际使用的密钥长度；在真实密钥规模上，该方法仍明显慢于现有攻击，测试后认为还不能对已部署方案构成实际威胁。官方仍把这两套算法视为目前最强的公钥算法之一，但因此降低了对二者所依赖的结构化格的长期信心；另外三篇则提高了他们对非结构化格的信心。结果由未发布的 Claude 模型辅助发现，草稿已先提供给外部密码学家和美国政府。独立评估组织 CIRG 同日写明：对现行 NIST 标准，新算法所需计算量远大于已知攻击，属于星系级规模，并需要大规模量子计算。Cloudflare 12月1日也发文称，加密数据和互联网连接仍然安全，并建议继续向后量子密码迁移。",
+        "source_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+        "time": "2026-12-01T07:01:32+08:00",
+        "handle": "@AnthropicAI",
+        "impact": "今天的加密方案不用改；真正需要盯的是后续研究会不会把代价降到接近现行参数。",
+        "points": [
+          "官方、CIRG 和 Cloudflare 均认为现行 ML-KEM、ML-DSA 参数没有实际威胁",
+          "新算法只在远大于真实密钥长度时才显现渐近优势",
+          "Anthropic 降低对结构化格的长期信心，同时认为非结构化格更稳",
+          "建议继续后量子迁移，并采用混合部署、便于更换算法的系统"
+        ]
+      },
+      {
+        "title": "Cursor 更名为 Grok Build，桌面端与终端统一到同一品牌",
+        "summary": "11月30日，Grok 官方宣布，SpaceXSI 与 Cursor 的编程产品统一到品牌 Grok Build。官方回顾，SpaceX 已在今年8月完成对 Cursor 的收购。Cursor 成为 Grok Build 桌面应用；原 Grok Build 终端保留原界面，底层换上改进后的 Cursor agent harness，并支持第三方和开源模型。官方称 IDE、既有 agent 会话和第三方模型都还能用，并重写了 Agents Window，自报加载更快、更省内存、响应快约3倍，也不再依赖 VS Code 内部实现。同期列出多人 Projects、可分享网址的 Apps、Agents SDK，以及本地或云端的 computer use。终端可做 agent 互相传信和动态工作流，并能用命令迁移 Claude Code 或 Codex 会话。从12月7日起，在 Slack、GitHub、Linear、Jira 等处应把 @Cursor 改成 @Build；命令行和 API 里调用 agent 的自动化仍可按原样运行。新窗口目前是公开测试。",
+        "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+        "time": "2026-11-30T20:00:00+08:00",
+        "impact": "日常还在用 Cursor 或相关机器人的团队，需要提前改名称和入口，以免12月7日后叫不应。",
+        "points": [
+          "8月收购已完成，这次是品牌和产品线合并",
+          "桌面应用沿用 Cursor，终端沿用 Grok Build 界面并换上 Cursor 的 harness",
+          "官方自报 Agents Window 响应约快3倍，现为公开测试",
+          "12月7日起协作机器人需改用 @Build"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Dario Amodei：下一代预训练至少推迟六周，并试验14天速度限制",
+        "summary": "Anthropic CEO Dario Amodei 发布长文《We Must Pace the Frontier》第二部分，提出立法层面的五条原则，其中包括防止完整递归自我改进的速度限制。他同时说明公司已采取的实验性步骤：把下一代模型的预训练至少推迟六周，从11月延到1月，主要用于提高权重安全和对齐质量；若1月时仍不满意，还会再延。官方强调这不是因为已经发生安全或安保事件。作为速度限制的初步试验，每个把能力推到前沿的新模型，训练完成后14天内，不会被用于改进下一代模型能力的研究，安全和对齐工作不在此列。文中还写到，近月已把数十名主要来自强化学习、预训练和推理团队的技术人员无限期转到对齐与安全，并正在再调动一百余人。这些步骤被他称为实验或个案，而非永久承诺。",
+        "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "time": "2026-11-30T21:34:21+08:00",
+        "handle": "@DarioAmodei",
+        "impact": "这是前沿实验室主动放慢预训练并公开付出进度代价的少见说明，是否带动同行还要看。",
+        "points": [
+          "下一代预训练至少从11月推迟到1月，必要时再延",
+          "官方称推迟是主动提高安全和对齐标准，不是因为已发生事件",
+          "新前沿模型训练完成后14天内，不用于改进下一代能力",
+          "已有并仍在把能力团队人员转到对齐、安全、监控和防护"
+        ]
+      },
+      {
+        "title": "OpenAI 提出对超级智能相对人的可调整上限，适逢 ChatGPT 四周年",
+        "summary": "11月30日是 ChatGPT 上线四周年。OpenAI 以 Sam Altman、Greg Brockman 和公司名义发文，提出两条原则：一是应对超级智能相对人的聪明程度设置可随安全手段的信心以及人的能力一起调整的上限；二是跨过每一档能力门槛前，应证明已有足够防护。文中认为，困惑度再配合其他评测，目前最有希望作为共享的能力门槛尺度，第一档应侧重可监控性。文章还提到，今年9月他们曾暂停最强模型的训练和评估以做安全和安保工作，并因此付出竞争代价；他们宁可永远不造超级智能，也不愿以交出人类控制权的方式去造。",
+        "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "time": "2026-12-01T02:48:23+08:00",
+        "handle": "@OpenAI",
+        "impact": "这是原则倡议，不是新的训练暂停；和 Anthropic 同日谈节奏与控制，但做法不同。",
+        "points": [
+          "建议设置可调整的超级智能相对人能力上限",
+          "跨过能力门槛前应证明已有足够防护",
+          "倾向于用困惑度等共享尺度，第一档侧重可监控性",
+          "文中回顾9月曾暂停最强模型的训练和评估"
+        ]
+      },
+      {
+        "title": "谷歌把保留搜索记录和不用于训练生成式 AI 拆成可分开的选项",
+        "summary": "11月30日，谷歌官方博客宣布为 Search Services History 增加一项模型训练控制：可以继续打开搜索服务历史，同时选择不把今后在 Search 服务（包括 Google 搜索、地图和 Shopping）中的活动用于训练生成式 AI 模型。新设置将在未来几个月内向全球陆续推出，管理入口在 Search Services History 页面。官方写明，这项控制针对的是今后的活动。",
+        "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "time": "2026-11-30T21:00:00+08:00",
+        "impact": "不想让搜索记录进训练的人，不必再为此关掉整段历史，设置推出后可在历史页里改。",
+        "points": [
+          "可以保留搜索历史，同时选择今后的活动不用于训练生成式 AI",
+          "范围包括 Google 搜索、地图和 Shopping",
+          "将在未来几个月内向全球陆续推出",
+          "官方写明只覆盖今后的活动"
+        ]
+      },
+      {
+        "title": "Mistral 发布开放权重多模态嵌入模型 Clipstral",
+        "summary": "11月30日，Mistral 发布 Mistral Multimodal Embed，又称 Clipstral，约1.2B（官方技术说明为1.24B）参数的开放权重模型，把图像、短视频和多语言文本映射到同一套嵌入空间，许可为 Apache 2.0，权重和推理代码在 Hugging Face。官方自报：在参数不超过4B的开放权重多模态模型里，它的图像和视频检索表现最好；支持原生分辨率和长宽比，以及任意长度的多语言文本。结构约为409M视觉 Transformer、50M视频时空编码器和783M文本编码器。",
+        "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "time": "2026-11-30T22:11:10+08:00",
+        "handle": "@MistralAI",
+        "impact": "做多模态检索或资料整理的人，可以直接试用这个小而开放的编码器。",
+        "points": [
+          "约1.2B参数，Apache 2.0，权重和代码已在 Hugging Face 开放",
+          "同一套向量空间覆盖图像、短视频和多语言文本",
+          "官方自报在不超过4B的开放权重模型里检索表现最好",
+          "适合搜索、分类和数据清理，不是新的对话旗舰"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "英伟达扩大出口管制合规，非美国 Neocloud 须使用 Fleet Intelligence",
+        "summary": "英伟达11月30日宣布扩大国家安全和出口管制合规项目。为协助应对可能的走私和转移，公司将要求非美国的 Neocloud 提供商使用 Fleet Intelligence，以便客户核验产品身份和位置，供美国商务部工业与安全局审计；该工具2025年推出，官方称目前已覆盖超过10万张数据中心 GPU。公司还将继续做发货后现场核验，并在全球落实美国商务部新的远程访问规则。同时新设向 CEO 和董事会汇报的首席合规官（人选评估中），首席安全官改为向 CEO 汇报，并新设向 CEO 汇报的全球情报/国家安全副总裁，负责产品、服务和客户的国家安全风险评估。",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "time": "2026-12-01T03:10:36+08:00",
+        "handle": "@nvidianewsroom",
+        "impact": "在美国以外运营 AI 云的客户，需要为审计和远程访问规则预留合规改造时间。",
+        "points": [
+          "非美国 Neocloud 须使用 Fleet Intelligence 核验 GPU 身份和位置",
+          "官方称该工具已覆盖超过10万张数据中心 GPU",
+          "将在全球落实美国商务部新的远程访问规则",
+          "新设向 CEO 汇报的合规、安全和情报岗位"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "百度开源 ERNIE Unlimited SVG，可把图像画成可编辑的分层矢量图",
+        "summary": "百度12月1日宣布开源 ERNIE Unlimited SVG，Hugging Face 与 GitHub 仓库名为 baidu/Unlimited-SVG，许可为 MIT。官方称模型先理解图像中的物体、轮廓、颜色和关系，再一笔一笔生成带精确坐标、可分层编辑的 SVG，而不是逐像素描摹；自报约0.5B激活参数，可本地运行，除图标外还可处理复杂排版的 PDF、CAD 和建筑平面图。",
+        "source_url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "time": "2026-12-01T10:43:44+08:00",
+        "handle": "@Baidu_Inc",
+        "impact": "需要把扫描件或概念图变成可改矢量稿的人，可以先看开源仓库再决定是否试用。",
+        "points": [
+          "MIT 许可，权重和代码已开放",
+          "输出可分层编辑的 SVG，而不是位图描边",
+          "官方自报约0.5B激活参数，可本地运行",
+          "自称除图标外也能处理 PDF、CAD 和平面图"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Claude Security 插件可在 GitHub Action 里检查拉取请求",
+        "summary": "Claude Developers 宣布，可以把 Claude Security 插件作为 GitHub Action 运行：检查拉取请求中的漏洞、给出可提交的修复建议，并可以阻止合并。也可整理扫描结果、缩小攻击面，并查看扫描过程。",
+        "source_url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+        "time": "2026-12-01T03:37:44+08:00",
+        "handle": "@ClaudeDevs",
+        "impact": "已经在用 Claude Code 的仓库，可以把安全检查直接接到合并流程里，但仍需人工过目修复。",
+        "points": [
+          "可在 GitHub Action 中自动检查拉取请求",
+          "能给出可提交的修复建议，并可阻止合并",
+          "也支持整理扫描结果和查看扫描过程"
+        ]
+      },
+      {
+        "title": "腾讯混元发布 Hy3D 3.6 原生三维模型",
+        "summary": "腾讯混元宣布发布 Hy3D 3.6。官方称这是面向专业创作的原生三维模型，几何更干净，细节和 PBR 材质更好，擅长角色、生物、服装和复杂道具，可在腾讯云 TokenHub API 使用，并接入 Miora、LAP、WorkRally 和腾讯云 ADP。",
+        "source_url": "https://x.com/TencentHunyuan/status/2127381848011731395",
+        "time": "2026-11-30T20:38:52+08:00",
+        "handle": "@TencentHunyuan",
+        "impact": "做角色和道具三维资产的团队，可以按官方演示和 API 文档评估是否值得换代。",
+        "points": [
+          "官方定位为专业创作向的原生三维模型",
+          "自报在几何、细节和 PBR 材质上有提升",
+          "可通过腾讯云 TokenHub API 及多款内部产品使用"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Codex 团队预告全球用量重置约在12月2日16:00 PST",
+        "summary": "OpenAI Codex 团队的 Thibault Sottiaux 发帖称「Global reset tomorrow around 4pm PST」。按发帖当日12月1日计算，约为12月2日16:00 PST，即新加坡时间12月3日08:00。这是团队成员的一手预告，是否覆盖你的账号、以及重置的是哪一项额度，以设置里的用量页为准。",
+        "source_url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "time": "2026-12-01T14:13:50+08:00",
+        "handle": "@thsottiaux",
+        "impact": "依赖 Codex 或相关额度的人，到点后应先看设置里的用量页，不要只按社交帖假设已全部回满。",
+        "points": [
+          "预告时间约为12月2日16:00 PST（新加坡时间12月3日08:00）",
+          "来源是 Codex 团队成员的帖子，不是产品设置页的正式公告",
+          "具体是否重置、重置哪一项额度，以账号用量页为准"
+        ]
+      },
+      {
+        "title": "Claude Code Projects 公开测试扩大到 Team 和 Enterprise",
+        "summary": "Claude Developers 宣布，Claude Code Projects 公开测试已扩大到 Team 和 Enterprise 方案。需由 Owner 在组织设置的 Projects 中打开 Project coordinator，或到管理页开启。",
+        "source_url": "https://x.com/ClaudeDevs/status/2127508383783903626",
+        "time": "2026-12-01T05:01:40+08:00",
+        "handle": "@ClaudeDevs",
+        "impact": "带团队用 Claude Code 的管理员，如果要用共享项目，需要先在组织设置里打开开关。",
+        "points": [
+          "公开测试从个人范围扩大到 Team 和 Enterprise",
+          "需由组织 Owner 在 Projects 设置中打开"
+        ]
+      },
+      {
+        "title": "马斯克称 Starbase 算力发电规模可能达到8到10吉瓦",
+        "summary": "埃隆·马斯克在一条回复中写道，Starbase 算力的总发电规模可能达到8到10吉瓦。这是他本人的估计，并网进度和实际可用功率以后续披露为准。",
+        "source_url": "https://x.com/elonmusk/status/2127649296447418700",
+        "time": "2026-12-01T14:21:36+08:00",
+        "handle": "@elonmusk",
+        "impact": "只能当作当事人的规模估计，真正落地还要看后续并网和官方披露。",
+        "points": [
+          "数字来自马斯克本人的回复，并非电网或政府文件",
+          "他说的是 Starbase 算力相关发电规模，约为8到10吉瓦"
+        ],
+        "tag": "自报"
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "卡兹克：给 Agent 预设职位再用 @ 调度，更符合普通人的直觉",
+        "summary": "数字生命卡兹克调研了一圈主流产品的调度层交互，觉得先设好职位、再用 @ 把任务交给对应 Agent，既方便互相调度，回看时也好懂。他自称用了两三次天后，已不太打开那几家的桌面客户端。",
+        "source_url": "https://x.com/Khazix0918/status/2127583175929123025",
+        "time": "2026-12-01T09:58:52+08:00",
+        "handle": "@Khazix0918",
+        "impact": "在做多 Agent 产品或自己搭工作流的人，可以对照这个交互是否比通用会话窗更好懂。",
+        "points": [
+          "核心交互是预设职位，再用 @ 把任务交给对应 Agent",
+          "作者认为这样更符合普通人的直觉，也方便回看",
+          "这是个人实测感受，不是某家产品的官方说明"
+        ]
+      },
+      {
+        "title": "meng shao：同一模型配上不同 harness，会变成四种完全不同的 Agent",
+        "summary": "meng shao 转述《Hands-On Large Language Models》作者之一 Maarten Grootendorst 用三十多张图拆解 Pi、OpenCode、Hermes 和 OpenClaw。要点是：模型本身只是读 token、写 token，而且是无状态的；harness 负责组装提示、执行工具、保存会话和加护栏，两者合在一起才是人们口中的 Agent。",
+        "source_url": "https://x.com/shao__meng/status/2127593142543388967",
+        "time": "2026-12-01T10:38:28+08:00",
+        "handle": "@shao__meng",
+        "impact": "选 Agent 产品时，不应只看底座模型，还要看它周围的工具、会话和护栏怎么接。",
+        "points": [
+          "对比对象是 Pi、OpenCode、Hermes 和 OpenClaw",
+          "模型被描述为无状态的读写入口，差异主要在 harness",
+          "这是作者对一组图解的转述，细节以原文为准"
+        ]
+      },
+      {
+        "title": "郭宇做了个控制台，把各家云端 Agent 的浏览器和真机收拢到一处",
+        "summary": "郭宇介绍自己花了两天做的小工具：把云端 Agent 云电脑里的浏览器、以及能用的真实手机集中管理，方便接管。例如让 Agent 打开网站或 App 时，可通过这种方式自动填入密码，并支持 Apple 密码和 1Password。",
+        "source_url": "https://x.com/turingou/status/2127372038478471319",
+        "time": "2026-11-30T19:59:53+08:00",
+        "handle": "@turingou",
+        "impact": "如果要把密码交给 Agent 代填，需要先想清楚信任边界，只在自己能控制的环境里用。",
+        "points": [
+          "把云端浏览器和可用的真机集中到一个控制台",
+          "目标是让接管 Agent 打开网页或 App 更方便",
+          "作者提到可接入 Apple 密码和 1Password 自动填充"
+        ]
+      },
+      {
+        "title": "花叔用 Seed Audio 1.5 给一部104年前的中国默片配了声音",
+        "summary": "花叔用字节跳动刚发布的 Seed Audio 1.5，把视频交给模型后，由它根据画面同时生成对白、音效和配乐；另外还做了一部约6分钟一次直出的《空城计》广播剧，并在帖子里附上可直接播放的片段。",
+        "source_url": "https://x.com/AlchainHust/status/2127675986342973887",
+        "time": "2026-12-01T16:07:40+08:00",
+        "handle": "@AlchainHust",
+        "impact": "想给影像自动配音轨的人，可以从这些公开样例判断当前一轮生成是否够用。",
+        "points": [
+          "使用的是字节跳动 Seed Audio 1.5",
+          "一次处理可同时生成对白、音效和配乐",
+          "作者附上了默片配音和广播剧的试听片段"
+        ]
+      },
+      {
+        "title": "Cheery 介绍开源项目 Vibe Research：把股研数据接口收到本地",
+        "summary": "Cheery 介绍 GitHub 上一个 MIT 许可、当时标到近4,000星的项目 Vibe Research，声称内置168个金融数据端点，覆盖 A 股、美股、港股的行情和财务等，可在本地做投研。项目具体能力和数据来源以仓库说明为准。",
+        "source_url": "https://x.com/cheery9998/status/2127346650326958247",
+        "time": "2026-11-30T18:19:00+08:00",
+        "handle": "@cheery9998",
+        "impact": "若要用于实际投研，应先核对数据来源、许可和接口稳定性，不能只看介绍帖。",
+        "points": [
+          "这是对一个开源项目的介绍，不是交易所或券商的官方产品",
+          "作者提到项目声称内置大量行情和财务接口，可本地使用",
+          "星标和接口数量以仓库当时页面为准"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "OpenClaw 发布正式版 v2026.11.13，侧重可靠性和排障",
+        "summary": "12月1日发布的 OpenClaw v2026.11.13（版本号仍用11.13，发布时间在本周期内）被官方称为补丁版本，聚焦模型、更新、消息和 Web UI 的可靠性，并处理自动化、插件、记忆、原生应用和安全方面的问题。发行说明写明511个拉取请求、193个直接提交、54位贡献者。人读版在官方文档，另有给 Agent 用的 Changelog。同窗口还有预发布 v2026.12.1-beta.3，本期不单独列为条目。",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.13",
+        "time": "2026-12-01T09:34:06+08:00",
+        "impact": "已经在用 OpenClaw 的人，适合把这版当作常规稳定性更新来看发行说明后再升级。",
+        "points": [
+          "官方定位为可靠性补丁，不是功能大版本",
+          "发行说明统计为511个拉取请求、54位贡献者",
+          "详细变更见官方文档中的人读版发行说明"
+        ]
+      },
+      {
+        "title": "Claude Code v2.1.333：/code-review 可遵循仓库 REVIEW.md",
+        "summary": "Anthropic 在11月30日发布 Claude Code v2.1.333。本地 /code-review 会遵循默认分支根目录的 REVIEW.md；可在工作流中停止其中一个正在运行的 Agent，其余继续。此外扩展了插件接口，并修了一批导致长时间挂起或输出丢失的问题。同周期还有可在 GitHub Action 中运行的 Claude Security 插件，见日报条目。",
+        "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+        "time": "2026-12-01T06:30:49+08:00",
+        "impact": "已经把审查规范写进 REVIEW.md 的仓库，升级后可让 /code-review 按同一套标准执行。",
+        "points": [
+          "代码审查可读取仓库默认分支根目录的 REVIEW.md",
+          "工作流里可以单独停下其中一个 Agent",
+          "此版本还修了一批挂起和输出丢失问题"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Google Authenticator 5.2.2 在 iOS 27 上会闪退，先不要装这个版本",
+        "summary": "MacRumors、9to5Mac 等11月30日提醒：Google Authenticator 5.2.2 在 iOS 27（含27.2、27.2.1和27.3测试版）上打开即退出，导致无法读取二次验证码；报道称 iPadOS 27 似乎未中招。已更新的人可改用备份验证码或其他二次验证方式，不要先删除应用，以免丢失只存在本机的验证码。评论区有人说后续5.2.3已修复，请以 App Store 当前版本说明为准。",
+        "source_url": "https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27/",
+        "time": "2026-12-01T10:06:00+08:00",
+        "handle": "@MacRumors",
+        "impact": "用这款应用做二次验证的 iPhone 用户，更新前先看版本号，并确认自己备有恢复码。",
+        "points": [
+          "问题版本是 5.2.2，在 iOS 27 上打开即退出",
+          "结果是无法读取二次验证码，可能暂时登不进账号",
+          "不要先删除应用，以免丢失只存在本机的验证码",
+          "是否已修复请以 App Store 当前版本说明为准"
+        ]
+      },
+      {
+        "title": "谷歌改写 Antigravity 条款：可用受支持的方式被其他工具调用",
+        "summary": "9to5Google 等报道，谷歌更新了 Antigravity 服务条款：允许未经修改的 Antigravity harness 通过受支持的界面使用，包括作为其他编程工具的子智能体、无界面命令行，以及受支持的扩展。若违反使用政策，标准做法是暂停 Antigravity 并提供申诉，而不牵连整个谷歌账号。这是对上周账号误伤讨论的条款层补充。",
+        "source_url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+        "time": "2026-12-01T12:30:07+08:00",
+        "handle": "@9to5Google",
+        "impact": "用其他编程工具调用 Antigravity 的人，条款上更清楚了；账号被停用仍应走申诉，不要假设一定株连。",
+        "points": [
+          "允许通过受支持的界面调用未经修改的 Antigravity",
+          "包括作为其他编程工具的子智能体和无界面命令行",
+          "产品违规的标准处理是暂停该服务并可申诉，不株连整个谷歌账号"
+        ]
+      },
+      {
+        "title": "App Store 曾上架的网络检测应用 MySupport 被指含间谍软件，苹果已下架",
+        "summary": "据 MacRumors、9to5Mac 等11月30日报道，一款以网络和通话质量、网速检测为名的应用 MySupport 被研究人员指含 UltraMob 间谍软件，在 App Store 上架约数月后由苹果下架。影响范围包括可能被收集的麦克风、位置、通讯录和相册等敏感数据。若曾经安装，应删除该应用，并以苹果和安全机构的说明为准。",
+        "source_url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
+        "time": "2026-12-01T07:24:57+08:00",
+        "handle": "@MacRumors",
+        "impact": "装过这款网络检测应用的人应先卸载，并检查相关系统权限是否仍被打开。",
+        "points": [
+          "涉事应用名为 MySupport，已从 App Store 下架",
+          "被指含 UltraMob 间谍软件，可能收集麦克风、位置和相册等数据",
+          "曾经安装的人应删除该应用，并以官方说明为准"
+        ]
+      },
+      {
+        "title": "Gurman：iPhone Duo 已从整机更换转回维修，因为配件和流程现已就绪",
+        "summary": "彭博社马克·古尔曼说，iPhone Duo 上市初期不是不提供维修，而是替换配件和维修流程还没准备好，也缺乏足够的替换机，因此只能先换机；现在已经具备，这和几乎每款新产品上市初期的情况类似，只是 Duo 出问题更早、更显眼。",
+        "source_url": "https://x.com/markgurman/status/2127570677725106505",
+        "time": "2026-12-01T09:09:12+08:00",
+        "handle": "@markgurman",
+        "impact": "已经预约更换或准备送修的用户，进店前最好先确认当前是维修还是换机。",
+        "points": [
+          "变化是从整机更换转回常规维修",
+          "原因是配件和维修流程现已就绪，而不是政策突然收紧",
+          "这是记者说明，具体仍以苹果门店和 AppleCare 的处理为准"
+        ]
+      }
+    ],
+    "iot": [
+      {
+        "title": "HomePod mini 2 在 iOS 27.3 测试版 3 中启用了 Siri AI",
+        "summary": "9to5Mac 11月30日报道，Apple 在 iOS 27.3 beta 3 中为 HomePod mini 2 打开了 Siri AI。目前仍是测试版系统上的功能，正式版时间和表现以苹果后续说明为准。",
+        "source_url": "https://x.com/9to5mac/status/2127533020001243287",
+        "time": "2026-12-01T06:39:34+08:00",
+        "handle": "@9to5mac",
+        "impact": "已经在测 iOS 27.3 且有这款音箱的人可以体验；未上测试版的用户还不必为此升级。",
+        "points": [
+          "目前只出现在 iOS 27.3 测试版 3",
+          "覆盖的是 HomePod mini 2",
+          "正式版时间和效果仍待苹果说明"
+        ]
+      }
+    ]
+  }
+}
