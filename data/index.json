@@ -1,7 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T18:23:08+08:00",
+  "updated_at": "2026-12-02T18:34:48+08:00",
   "editions": [
+    {
+      "id": "2026-12-02-1800",
+      "published_at": "2026-12-02T18:00:00+08:00",
+      "path": "data/2026/12/2026-12-02-1800.json",
+      "counts": {
+        "x_daily": 11,
+        "zh_topics": 5,
+        "en_topics": 0,
+        "oss_agent": 6,
+        "tech": 2,
+        "iot": 2
+      },
+      "headline": "亚马逊发布开放权重模型 Ergo，DeepMind 开源 CellGemma，英伟达公布 Nemotron 4"
+    },
     {
       "id": "2026-12-01-1800",
       "published_at": "2026-12-01T18:00:00+08:00",

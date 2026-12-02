@@ -1,0 +1,345 @@
+{
+  "id": "2026-12-02-1800",
+  "published_at": "2026-12-02T18:00:00+08:00",
+  "headline": "亚马逊发布开放权重模型 Ergo，DeepMind 开源 CellGemma，英伟达公布 Nemotron 4",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "亚马逊发布开放权重模型 Ergo：1.1T MoE，已在 Bedrock 上线",
+        "summary": "12 月 1 日，亚马逊正式介绍 Amazon Ergo，称这是面向企业智能体和软件开发的开放权重推理模型。结构为 MoE：总参数 1.1 万亿，每个 token 激活 550 亿；上下文 100 万 token，最大输出 12.8 万。权重可下载，官方称可用 SGLang 或 vLLM 自托管，也可在 SageMaker AI 微调，并写明可在 Claude Code、Codex、OpenCode 和 Kiro 中使用。在 Bedrock 上已一般可用：官方自报输出超过 400 token/秒，标价为每百万 token 输入 1 美元、缓存输入 0.03 美元、输出 3 美元；Turbo 模式自报可达 2200 token/秒，仍是有限预览。Bedrock 强调零数据保留，提示和输出不用于训练；AWS 写明中国区不可用。",
+        "source_url": "https://www.aboutamazon.com/amazon-ergo",
+        "time": "2026-12-02T01:45:05+08:00",
+        "impact": "企业若要在美国云上自托管或私有化部署编程/智能体模型，第一次有了亚马逊自研开放权重的正式选项。",
+        "points": [
+          "1.1T 总参数、55B 激活，官方自报在其报告的 7 项编程基准上美国开源模型第一",
+          "Bedrock 已一般可用；权重可下载，支持 SGLang/vLLM 与 SageMaker 微调",
+          "Bedrock 标价约 $1/$3 每百万 token，输出速度自报 400+ token/秒",
+          "中国区不可用；Turbo 模式仍是有限预览、价格未公布"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "DeepMind 发布 CellGemma：预测细胞对药物的反应，并完成 CAR T 增敏验证",
+        "summary": "DeepMind 推出开放基础模型 CellGemma，基于 Gemma 4 E4B，用于预测人体细胞对候选治疗的反应。官方称训练数据超过 5.64 亿个细胞状态，可覆盖小分子、细胞因子、CRISPR 和患者肿瘤治疗数据，并可在单台工作站 GPU 上做大规模虚拟筛选。与学术合作者一起，团队用它找到能提高 GPNMB 表达、让原先耐药的肿瘤细胞对人类 CAR T 更敏感的候选药物，并已在实验室验证。模型以 Apache 2.0 许可提供，可在 Hugging Face、Colab 和 AI Studio 使用。",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "time": "2026-12-02T01:01:57+08:00",
+        "handle": "@GoogleDeepMind",
+        "impact": "做药物筛选和肿瘤免疫研究的团队，第一次可以用开放、可本地跑的模型先缩小进实验室的候选范围。",
+        "points": [
+          "基于 Gemma 4 E4B，官方称可在工作站 GPU 上跑大规模虚拟筛选",
+          "已用于找到让耐药肿瘤细胞对 CAR T 更敏感的候选药物，并完成实验验证",
+          "Apache 2.0；Hugging Face / Colab / AI Studio 可用",
+          "自报比简单统计均值多捕获约 50% 真实生物学信号"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "英伟达公布 Nemotron 4：首发 Super 预计 2027 年初，面向长时编程智能体",
+        "summary": "在华盛顿 GTC，英伟达宣布开放模型家族 Nemotron 4，面向可长时间运行的编程和知识工作智能体，将推出 Super、Ultra 和 Lightning。官方称首发 Nemotron 4 Super 预计 2027 年初上市，新架构能在上下文变长时保持速度，自报在编程、数学和多语言基准上吞吐量最高约高 5 倍。同期宣布决策模型 Nemotron 3.5 Decision，计划 12 月中旬发布；并介绍 Model Risk Bench、CodonFM 5B、GR00T 2、Alpamayo 2 Edge，以及给本地智能体加策略沙箱的 OpenShell。",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "time": "2026-12-01T18:32:38+08:00",
+        "handle": "@nvidianewsroom",
+        "impact": "做本地或企业编程智能体的团队可先盯 Decision 和 OpenShell，不要把尚未上市的 Super 当成现在就能换上的模型。",
+        "points": [
+          "Nemotron 4 Super 预计 2027 年初才上市，不是即日可下载权重",
+          "Decision 计划 12 月中旬发布，面向分类、选工具或升级给人或大模型",
+          "自报吞吐量最高约 5 倍；合作伙伴自报最高约 60% 准确率提升",
+          "OpenShell 用于给本地智能体划定可读写边界"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "OpenAI 宣布 GPT-6.2 Cyber，并与 AWS 扩大网络安全合作",
+        "summary": "OpenAI 在与 AWS 扩大合作的公告中介绍 GPT-6.2 Cyber，称其在网络任务上更强、token 使用更高效，但未公布基准和正式上线日期。符合条件的客户将通过 OpenAI API、Codex 和 Bedrock 获得早期访问；今天已可申请使用的是 Daybreak 上的 GPT-6 Cyber、GPT-6 Sol 和 GPT-6 Luna。OpenAI 为关键服务行业的符合条件 AWS 客户提供最多 2500 万美元积分，每家最多 5 万美元，2027 年 3 月 31 日到期，并计划把 Continuum 的可利用性证据接到 Daybreak 和 Codex。",
+        "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "time": "2026-12-02T08:30:01+08:00",
+        "handle": "@OpenAI",
+        "impact": "安全团队若要试用，应先按 Daybreak 和积分申请流程走，不要把「即将到来」的 6.2 理解成今天就能在生产里全面替换。",
+        "points": [
+          "GPT-6.2 Cyber 是即将开放的早期访问，不是已全面上线",
+          "今天可申请的是 Daybreak 上的 GPT-6 Cyber / Sol / Luna",
+          "最多 2500 万美元积分，每家最多 5 万美元，2027-03-31 到期",
+          "官方举例摩根大通已在 Bedrock 上用于红队和渗透测试"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Sakana AI 推出首个手机应用，已在新加坡等 8 地可用",
+        "summary": "Sakana AI 发布首个 iOS 和 Android 应用，先把网页版 Sakana Chat 带到移动端，可用同一账号登录。当前功能免费，官方计划以后推出付费方案，并逐步接入 Fugu、Namazu 和即将到来的 Sawara 等研究模型。首发地区包括日本、美国、加拿大、澳大利亚、新西兰、台湾、韩国和新加坡。",
+        "source_url": "https://sakana.ai/sakana-ai-app/",
+        "time": "2026-12-02T09:51:29+08:00",
+        "handle": "@hardmaru",
+        "impact": "在新加坡等首发地区的用户，现在可以直接在手机上试用 Sakana Chat，而不必只开网页。",
+        "points": [
+          "iOS/Android 首发，与网页版共用账号",
+          "目前免费；付费方案和更多模型后续加入",
+          "首发 8 个国家和地区，含新加坡"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Codex：上一轮用量重置已完成，12 月 3 日还会再重置",
+        "summary": "Codex 团队的 Thibault Sottiaux 说，此前一轮重置「传播花了更长时间，但已经全部完成」；明天还会再重置一次，并改口为只说到当天结束前，不再给具体时刻。结合前一天「约 16:00 PST」的预告，这一轮仍指向新加坡时间 12 月 3 日，但不再锁定钟点。是否覆盖你的账号，以用量页为准。",
+        "source_url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "time": "2026-12-02T12:44:12+08:00",
+        "handle": "@thsottiaux",
+        "impact": "依赖 Codex 额度的开发者应把新加坡时间 12 月 3 日当天结束前当作可能重置窗口，并自行核对用量页。",
+        "points": [
+          "上一轮重置已全部生效",
+          "明天还会再重置，只说到 EOD，不锁具体时刻",
+          "以账号用量页显示为准"
+        ]
+      },
+      {
+        "title": "Perplexity：网页应用可做成桌面应用，并按天给智能体框架加插件",
+        "summary": "Perplexity CEO 说，基于 Perplexity 搭建的网页应用现在可以变成独立桌面应用；接下来一个月会每天给智能体框架增加一个插件或 skill，当天上线的是可为任意 GitHub 仓库生成动画架构图的 Archify。细节以产品内实际能力为准。",
+        "source_url": "https://x.com/AravSrinivas/status/2127824990779408592",
+        "time": "2026-12-02T01:59:45+08:00",
+        "handle": "@AravSrinivas",
+        "impact": "在 Perplexity 上搭内部工具的人，可以把同一套网页应用直接分发成桌面端，并跟上按天更新的插件。",
+        "points": [
+          "网页应用可导出为独立桌面应用",
+          "未来一个月按天新增插件/skill",
+          "首日插件 Archify 可生成仓库架构动画图"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Anthropic 推出 Apple Watch 版 Claude，免费方案也可用",
+        "summary": "MacRumors 报道，Claude 已支持 Apple Watch：可用语音新开或继续对话，设置里可选模型、声音、语言和语速。按用户设置可读取位置、日历和提醒，但不能新建或修改日历与提醒。免费方案也可用；需 watchOS 26+ 与配对 iPhone 上的最新 Claude。登录后可在 Wi-Fi/蜂窝下脱离开附近的 iPhone 使用，约两周需再用 iPhone 刷新登录。",
+        "source_url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+        "time": "2026-12-02T04:30:23+08:00",
+        "impact": "经常看表提问的用户可以把 Claude 放到手腕上，但要先检查位置与日历权限，并记住两周一次的登录刷新。",
+        "points": [
+          "手表端语音对话，免费方案可用",
+          "可按设置读位置/日历/提醒，但不能新建或修改",
+          "约两周需用 iPhone 刷新登录"
+        ]
+      },
+      {
+        "title": "英伟达 OpenShell：给本地智能体加带策略的沙箱",
+        "summary": "英伟达在介绍本地 AI 系统时提到 OpenShell：把智能体放进带用户策略的沙箱。官方举例，可以让编程智能体在某一个仓库里自由修改和测试，同时把系统其余部分隔开。",
+        "source_url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+        "time": "2026-12-01T20:00:00+08:00",
+        "impact": "在本机跑有写文件、跑命令权限的编程智能体时，可用 OpenShell 一类机制先收窄可触达范围。",
+        "points": [
+          "本地智能体可放入带用户策略的沙箱",
+          "官方示例是限制只改某一个仓库"
+        ]
+      },
+      {
+        "title": "SemiAnalysis：Trainium3 每美元性能约 2 倍于 GB300，并点评 DeepSeek DeepInfer",
+        "summary": "SemiAnalysis 在 re:Invent 相关帖子中称，即便在 Trainium3 PDS NL32x2 双平面机架上，Trainium3 的每美元性能也大约是 GB300 NVL72 的两倍；目前只测了 PDS，尚未测 MAX。另一帖称 DeepSeek 更新了 DeepInfer 并公布部分推理统计，在假设 60% 利用率后认为其 SM100 异构分离式推理配置很有竞争力。以上均为第三方自报解读。",
+        "source_url": "https://x.com/SemiAnalysis_/status/2127848241299415551",
+        "time": "2026-12-02T03:32:08+08:00",
+        "handle": "@SemiAnalysis_",
+        "impact": "做推理成本对比的团队可把这些数字当作第三方参考，仍需用自家负载复测。",
+        "points": [
+          "Trainium3 PDS 自报约 2 倍每美元性能于 GB300 NVL72",
+          "MAX 规格尚未测",
+          "DeepSeek DeepInfer 更新被其解读为 SM100 异构方案有竞争力"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "英伟达与 Cerebras 宣布多年合作，加速智能体推理",
+        "summary": "英伟达新闻室宣布与 Cerebras 开展多年合作，把英伟达加速计算、Dynamo 推理软件和 Cerebras 晶圆级引擎结合起来，用于加速智能体推理。这是基础设施合作声明，不是新模型发布。",
+        "source_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "time": "2026-12-01T18:41:11+08:00",
+        "handle": "@nvidianewsroom",
+        "impact": "关注 Cerebras 或 Dynamo 推理栈的团队，可把这一合作当作后续产品路线的信号，而不是立即可换的新模型。",
+        "points": [
+          "多年合作，面向智能体推理加速",
+          "结合加速计算、Dynamo 与 Cerebras 晶圆级引擎"
+        ]
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "yetone：用 AirPods 运动传感器做筊杯姿态数字孪生",
+        "summary": "yetone 想到支持空间音频的 AirPods 本身带有运动传感器，能感知转动和朝向，于是做了一个红木筊杯的姿态数字孪生，并开放 TestFlight 公开测试。后续他又补充，借助主动声学感知实现了「双耳同掷」的更拟真效果。这是把消费级耳机传感器直接接到一个很小的交互原型上。",
+        "source_url": "https://x.com/yetone/status/2127710199784042728",
+        "time": "2026-12-01T18:23:37+08:00",
+        "handle": "@yetone",
+        "impact": "做硬件交互或传感器原型的开发者，可以参考这种「现成耳机传感器 + 小应用」的快速验证路径。",
+        "points": [
+          "用 AirPods 姿态传感器驱动筊杯数字孪生",
+          "TestFlight 公开测试；后续补上双耳同掷"
+        ]
+      },
+      {
+        "title": "宝玉：把完整大任务交给 Agent，往往比拆成碎步骤更稳",
+        "summary": "宝玉转述并发挥「工业聚」的观察：如果每次只把拼图的几块碎片交给模型，错了常常只有人能发现；如果把整张原图和全部碎片一起交给它，局部拼错时会在下一步对不上，模型更容易自己拆掉重来。他的判断是，AI 在简单步骤上的犯错概率未必更低，但长程目标会把许多小步骤咬合成一张纠错网。",
+        "source_url": "https://x.com/dotey/status/2127850035110912220",
+        "time": "2026-12-02T03:39:16+08:00",
+        "handle": "@dotey",
+        "impact": "日常用编程或办公 Agent 时，可优先给清完整目标和验收标准，而不是只丢孤立碎步骤。",
+        "points": [
+          "完整任务比零散小步骤更容易形成自动纠错",
+          "顶层目标可持续校对底层动作"
+        ]
+      },
+      {
+        "title": "歸藏：用 Neon + Seed Audio + Seedream 一键做广播漫剧",
+        "summary": "歸藏展示用 Gemini 4 Neon、Seed Audio 1.5、Seedream 5.5 和自己的 Skill，一键做出克苏鲁题材《疯狂山脉》广播漫剧；他写明只用了音频和图像模型，动态由 Neon 用代码完成。另有一条是用 Claude、虚幻 5 和 Tripo 生成的 3D 素材重建《银翼杀手》场景。",
+        "source_url": "https://x.com/op7418/status/2127721859643003234",
+        "time": "2026-12-01T19:09:57+08:00",
+        "handle": "@op7418",
+        "impact": "做短剧或漫剧原型的创作者，可以直接复用「生成素材 + 代码驱动镜头」这条流水线。",
+        "points": [
+          "音频+图像模型配合代码驱动动态，可出广播漫剧",
+          "另有 Claude + 虚幻 5 + Tripo 的场景重建案例"
+        ]
+      },
+      {
+        "title": "meng shao：整理 Agent 评测与 Skill 评估要点",
+        "summary": "他摘录 Anthropic 团队向创始人分享的「Evals for AI Agents」：检查最终结果、校准评判，并同时衡量质量、成本和延迟。另一条转述 Langfuse 团队观点：评估 Agent Skill 要先看路由是否正确，再看质量有没有提升，因为 Skill 是渐进式披露、也可拆成多个文件，不能只当一段提示词来测。",
+        "source_url": "https://x.com/shao__meng/status/2127950527266959466",
+        "time": "2026-12-02T10:18:35+08:00",
+        "handle": "@shao__meng",
+        "impact": "正在给 Agent 或 Skill 建评测集的团队，可直接按「结果+成本+路由」三层来设计指标。",
+        "points": [
+          "Agent 评测要同时看质量、成本和延迟",
+          "Skill 评估先测路由，再测质量提升"
+        ]
+      },
+      {
+        "title": "WquGuru：整理腾讯新加坡发布的 21 款智能体相关产品",
+        "summary": "他记录腾讯在新加坡集中展示的 21 款产品，覆盖智能体应用、数据、安全和工程，点名 WAND Vega 多模态应用模型、企业智能体运维平台 ADP、面向 Agent 的数据内核 TDSQL-Boundless / One Kernel，以及 EdgeOne 和风险解决方案等。这是对发布会的整理，具体能力以官方为准。",
+        "source_url": "https://x.com/wquguru/status/2128066440410644675",
+        "time": "2026-12-02T17:59:11+08:00",
+        "handle": "@wquguru",
+        "impact": "关注腾讯云智能体落地的企业，可用这份清单快速对照自己缺的是应用层、数据层还是运维层。",
+        "points": [
+          "覆盖应用、数据、安全、工程四条线",
+          "点名 Vega、ADP、TDSQL-Boundless / One Kernel 等"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "Claude Code 2.1.334：模型搜索与 GitHub 远程会话读取限制",
+        "summary": "Claude Code 2.1.334 为超过 25 个模型的列表增加搜索框，可匹配名称和 ID；Windows 增加了 `/desktop` 等能力。安全相关变化是：GitHub 远程会话会在分类器给出判定前先不读取项目文件。这是小版本更新，但远程会话的读取时机变化值得已在用 GitHub 集成的人看一眼。",
+        "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+        "time": "2026-12-02T06:12:28+08:00",
+        "impact": "已开启 Claude Code GitHub 远程会话的团队，应确认新版本不会因读取时机变化打断现有自动化。",
+        "points": [
+          "`/model` 在列表很长时可搜索",
+          "GitHub 远程会话在分类器判定前不读项目文件"
+        ]
+      },
+      {
+        "title": "OpenClaw 上线经英伟达验证的 CUDA-X skills",
+        "summary": "OpenClaw 在 GTC 同期称，面向 CUDA-X 等专用工具的已验证 skill 已上线，并转述英伟达所称「可把任务准确率提高 60%」（自报）。GitHub 也出现了 v2026.12.1 稳定版标签。这是把 GTC 上的工具生态接到 OpenClaw 分发渠道，不是新基础模型。",
+        "source_url": "https://x.com/openclaw/status/2127875048057028968",
+        "time": "2026-12-02T05:18:40+08:00",
+        "handle": "@openclaw",
+        "impact": "在 OpenClaw 里跑 GPU/CUDA 相关任务的人，可直接换成这些已验证 skill，并自行复测准确率。",
+        "points": [
+          "CUDA-X 相关已验证 skill 已可在 OpenClaw 使用",
+          "准确率提升 60% 为转述官方/合作方自报",
+          "仓库放出 v2026.12.1"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Trending：Claude-BugHunter 今日约 1,587 星",
+        "summary": "elementalsouls/Claude-BugHunter 登上 GitHub 日榜前列。项目介绍称这是面向漏洞狩猎和外部红队工作的 Claude Code skill 合集，含 85 个 skill 与 16 个斜杠命令，并整理了已公开报告中的模式。这里只记录用途和热度，不展开检测或利用细节。",
+        "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "time": "2026-12-02T18:00:00+08:00",
+        "impact": "做安全审计工具链的人可把它当作 skill 分发形态的参考，使用时仍须遵守授权范围。",
+        "points": [
+          "Claude Code skill 合集，面向漏洞狩猎/红队演练资料整理",
+          "今日约 1,587 星，总榜靠前"
+        ]
+      },
+      {
+        "title": "Trending：obra/superpowers 今日约 1,022 星",
+        "summary": "obra/superpowers 在日榜靠前，介绍为一套可实际使用的智能体 skill 框架和软件开发方法。",
+        "source_url": "https://github.com/obra/superpowers",
+        "time": "2026-12-02T18:00:00+08:00",
+        "impact": "想给编程 Agent 配标准化 skill 包的团队，可先看它的目录组织和用法是否适合自己的仓库。",
+        "points": [
+          "智能体 skill 框架 + 开发方法",
+          "今日约 1,022 星"
+        ]
+      },
+      {
+        "title": "Trending：HKUDS/CLI-Anything 今日约 618 星",
+        "summary": "HKUDS/CLI-Anything 自称要让各种软件变得对智能体原生，并提供 CLI-Hub 站点。今日约 618 星。",
+        "source_url": "https://github.com/HKUDS/CLI-Anything",
+        "time": "2026-12-02T18:00:00+08:00",
+        "impact": "给现有桌面或 SaaS 产品补 Agent 入口时，可参考它把功能收成 CLI/技能的做法。",
+        "points": [
+          "目标是让软件暴露对 Agent 友好的 CLI",
+          "配套 CLI-Hub：https://clianything.cc/"
+        ]
+      },
+      {
+        "title": "Trending：google-labs-code/stitch-skills 今日约 465 星",
+        "summary": "Google Labs 的 stitch-skills 是一组遵循 Agent Skills 开放标准、配合 Stitch MCP 服务器使用的 skill，介绍中写明可与 Antigravity、Gemini CLI、Claude Code、Cursor 等一起用。今日约 465 星。",
+        "source_url": "https://github.com/google-labs-code/stitch-skills",
+        "time": "2026-12-02T18:00:00+08:00",
+        "impact": "已在用 Stitch 或想统一 skill 格式的团队，可以直接拿这组官方示例当模板。",
+        "points": [
+          "遵循 Agent Skills 开放标准",
+          "面向 Stitch MCP，兼容多种编程 Agent"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "报道：iPhone Duo 约三周销量超过三星当季折叠屏旗舰",
+        "summary": "9to5Mac 发帖称，iPhone Duo 上市大约三周，销量已超过三星当季折叠屏旗舰。这是媒体报道，不是苹果官方数据。",
+        "source_url": "https://x.com/9to5mac/status/2127922397500035180",
+        "time": "2026-12-02T08:26:49+08:00",
+        "handle": "@9to5mac",
+        "impact": "关注折叠屏市场节奏的人，可把这条当作第三方信号，等待更完整的出货或渠道数据。",
+        "points": [
+          "媒体称 Duo 约三周销量超过三星折叠旗舰",
+          "非苹果官方销量披露"
+        ]
+      },
+      {
+        "title": "报道：Meta 正在开发名为 IRL 的新社交应用",
+        "summary": "MacRumors 转述相关消息，称 Meta 在做一款新的「IRL」社交应用。目前仍是报道，产品形态和上线时间以官方为准。",
+        "source_url": "https://x.com/MacRumors/status/2127900866795716721",
+        "time": "2026-12-02T07:01:15+08:00",
+        "handle": "@MacRumors",
+        "impact": "关注 Meta 社交产品线的人可先记名，等官方说明再判断是否与 Muse 等现有入口合并。",
+        "points": [
+          "媒体称 Meta 在做 IRL 社交应用",
+          "尚无官方产品页与上线时间"
+        ]
+      }
+    ],
+    "iot": [
+      {
+        "title": "Zapier：自然语言生成 Zap，并声称可自行修复",
+        "summary": "Zapier 官方说，描述你想做什么，智能体负责搭建，Zapier 负责一直运行；并称 Zap 在出问题时可以自己修复，还会随时间变得更聪明、更省钱。具体能力以产品内说明为准，自动修复前仍应确认权限范围。",
+        "source_url": "https://x.com/zapier/status/2127830721934889095",
+        "time": "2026-12-02T02:22:31+08:00",
+        "handle": "@zapier",
+        "impact": "已经在用 Zapier 的团队，可试用自然语言搭建，但要先限制智能体能改哪些连接器和写入动作。",
+        "points": [
+          "自然语言描述即可让智能体生成 Zap",
+          "官方称工作流可尝试自行修复"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "n8n：失败工作流可由助手调查并给出待审修复",
+        "summary": "n8n 说，生产工作流失败后，助手可以在后台调查，并在能给出方案时留下建议修复；「没有你点头，什么都不会发布」。这把「自愈」做成了需人工确认的建议，而不是静默改生产。",
+        "source_url": "https://x.com/n8n_io/status/2127801079438184778",
+        "time": "2026-12-02T00:24:44+08:00",
+        "handle": "@n8n_io",
+        "impact": "自建 n8n 生产流的人，可用这项能力缩短排障时间，同时保留人工发布闸门。",
+        "points": [
+          "失败后可自动调查并提议修复",
+          "未确认前不会发布到生产"
+        ],
+        "tag": "自报"
+      }
+    ]
+  }
+}
