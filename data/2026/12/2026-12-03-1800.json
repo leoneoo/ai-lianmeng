@@ -1,0 +1,339 @@
+{
+  "id": "2026-12-03-1800",
+  "published_at": "2026-12-03T18:00:00+08:00",
+  "headline": "谷歌发布 Gemini 4 Live，Jeff Dean 的 Discovery Loop 完成 12 亿美元种子轮",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "谷歌发布 Gemini 4 Live 和 Live Translate：官方自报首音延迟 0.39 秒",
+        "summary": "12 月 2 日，谷歌宣布推出新一代原生音频模型 Gemini 4 Live 和 Gemini 4 Live Translate。官方称，Gemini 4 Live 的首次出声时间比 Gemini 3.8 Live 缩短逾 3 倍，初始延迟从上一档的 1 秒以上降到 0.39 秒；开发者可按任务调节思考强度，复杂的多步工具调用可以先应一声，再在后台做完。高思考档下，官方自报 Tau Voice v2 为 79.6%，高于 3.8 Live 的 65.1%。它还加入自定义音色复制、可看实时画面并在需要时开口的前瞻视频，以及实时视觉回复。Live Translate 把开始翻译的等待从 3 秒以上减到 2 秒以内，覆盖 70 多种语言，并改进回声抑制。开发者可在 Google AI Studio 和 Gemini Live API 使用 2000 多种预置音色；品牌音色复制面向 Gemini API 的 Tier 3 项目，官方写明需口头同意验证。Gemini 4 Live 已在 Antigravity 和 Gemini 应用中可用，并正在进入 Search Live；Live Translate 正在进入 Google 翻译和符合条件用户的 Meet。Gemini for business 的 API 仍是即将推出。",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "time": "2026-12-03T01:14:00+08:00",
+        "handle": "@GoogleDeepMind",
+        "impact": "做语音助手、同声翻译或眼镜应用的团队，现在有了可在官方应用和 API 里试用的新一档实时模型，但商务 API 还要再等。",
+        "points": [
+          "Gemini 4 Live 已在 Antigravity 和 Gemini 应用可用，并在向 Search Live 推送",
+          "官方自报首音延迟 0.39 秒，高思考档 Tau Voice v2 为 79.6%",
+          "Live Translate 覆盖 70 多种语言，开始等待自报减到 2 秒以内，正在进入翻译应用和 Meet",
+          "2000 多种预置音色已对开发者开放；品牌音色复制仅限 Tier 3，需口头同意"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Discovery Loop 完成 12 亿美元种子轮，官方称已跑过 5000 多次自动改进循环",
+        "summary": "Jeff Dean 与 Sanjay Ghemawat、Quoc Le、Oriol Vinyals 于今年 8 月创办的 Discovery Loop，12 月 2 日宣布完成超额认购的种子轮，募得 12 亿美元，用于加速机器学习、科学和工程中的问题。本轮由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 和 Alphabet 跟投，另有 200 多名个人投资者，点名包括 Geoffrey Hinton、Yann LeCun、李飞飞等人。公司是公益公司，总部位于帕洛阿尔托，Jeff Dean 任 CEO；成立时只有四人，目前团队 43 人。官方称他们先从机器学习研究与工程做起，把自己当第一位客户，把实验循环自动化，并自报人均产出至少是在别处所见的 10 倍，已跑过 5000 多次自动改进循环。早期结果只与一小群公司分享，同时仍在招聘。产品对外日程尚未公布。",
+        "source_url": "https://www.discoveryloop.com/blog/our-seed-round/",
+        "time": "2026-12-02T23:26:00+08:00",
+        "handle": "@JeffDean",
+        "impact": "这是一次超大规模种子轮，说明资本愿意押注「用智能体自动改进科研循环」；对外能用的东西还要再等公司公布。",
+        "points": [
+          "种子轮 12 亿美元，Radical 与 Khosla 领投，Alphabet 等跟投",
+          "公益公司，8 月成立，团队已从 4 人扩到 43 人",
+          "官方自报已跑过 5000 多次自动改进循环，人均产出约 10 倍",
+          "尚无对外产品时间表，早期结果只与一小群公司分享"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "OpenAI 与 SpaceX 达成新协议：模型将继续留在 Grok Build，并扩大 Astra 范围",
+        "summary": "OpenAI 更新了今年 8 月关于 Cursor 被 SpaceX 收购后的说明：已与 SpaceX 达成新协议，OpenAI 模型将继续在 Grok Build（原 Cursor）中提供，并将把 Astra 等模型扩大到更多开发者和企业。官方称，协议对模型及其输出的使用加了更强保护，同时会继续改进自身安全措施。这是对先前「准备在 11 月 12 日停供、后又延期」安排的逆转。协议的商业条款双方都没有公布，Astra 的具体配额和价格要以产品内实际可用性为准。",
+        "source_url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+        "time": "2026-12-03T07:49:00+08:00",
+        "handle": "@OpenAI",
+        "impact": "正在用 Grok Build 或 Cursor 调用 OpenAI 模型的人，短期内不必再按「即将被切断官方模型」来做迁移。",
+        "points": [
+          "OpenAI 模型将继续在 Grok Build（原 Cursor）中提供",
+          "官方称将扩大 Astra 等模型对更多开发者和企业的开放",
+          "协议对模型及输出用途加了更强保护，条款未公布",
+          "这是对今年停供计划的逆转，不是新模型发布"
+        ]
+      },
+      {
+        "title": "AWS AI Factories 把 Claude 和 OpenAI 模型带到客户自己的数据中心",
+        "summary": "AWS 宣布，AI Factories 现可通过 Amazon Bedrock 提供 Anthropic 的 Claude 和 OpenAI 的模型，推理在客户自己的数据中心完成。AWS 在客户机房内部署并运维专用基础设施，客户提供场地、电力和制冷。Anthropic 同日发文称，Claude 已在获批地区落地，提示和输出留在客户环境，新模型将随 AWS 区域上线节奏进入 Factory，Fable 是否可用因地区而异。AWS 称 Nitro 为 Trainium 和 NVIDIA GPU 提供「零运维人员访问」（自报）。OpenAI 在 12 月 1 日的合作公告里已预告这一路径，本期是 AWS 与 Anthropic 把它写成正式可申请的说明。可用模型因地区而异，定价需单独询价；FAQ 称机房就绪后大约还要 3 到 6 个月才能交付。",
+        "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+        "time": "2026-12-03T08:10:00+08:00",
+        "handle": "@claudeai",
+        "impact": "监管严、数据必须留在本地的机构，现在多了一条用同一套 Bedrock API、但推理不出机房的申请路径，普通云账户不能直接打开。",
+        "points": [
+          "Claude 和 OpenAI 模型可通过 Bedrock 在客户机房推理",
+          "AWS 负责部署和运维，提示和输出留在客户环境",
+          "可用模型因地区而异，Fable 是否提供也不统一",
+          "定价需询价；机房就绪后大约还需 3 到 6 个月交付"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Mistral 在产品和推理层上线生成内容标记与检测，Vibe 默认开启",
+        "summary": "Mistral 宣布在产品与推理层提供生成内容标记和检测，采用两套可独立生效的办法：文本里的不可见水印，以及符合 C2PA 的文件元数据（含数字签名和时间戳）。Vibe 上对所托管的 Mistral 和第三方模型默认开启标记，OCR 和语音转写模型除外；Studio 和 API 默认关闭，可在推理时开关。检测提供 API 和公开校验页面。同期研究文章介绍 Keyrings 水印和检测器 TextOrca，官方自报在 256 token 的 ML4 输出、0.1% 误报目标下检出率为 91%–95%，并称在质量和智能体基准上未见明显差异。公司把这项能力与包括欧盟 AI 法案在内的合规要求联系起来。",
+        "source_url": "https://mistral.ai/news/content-authenticity/",
+        "time": "2026-12-02T18:43:32+08:00",
+        "handle": "@MistralAI",
+        "impact": "要在欧洲或对内容来源有合规要求的团队，可以先在 Vibe 或 API 里打开标记，并自行验证检测效果。",
+        "points": [
+          "Vibe 默认开启标记；Studio 和 API 默认关闭，可按次开关",
+          "同时使用水印和符合 C2PA 的签名元数据，缺一层时另一层仍可能生效",
+          "提供检测 API 和公开校验页面",
+          "Keyrings/TextOrca 自报 0.1% 误报下检出 91%–95%"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Ai2 发布开放权重视觉网页智能体 MolmoWeb 2，自报 27B 在 Odysseys 上完成率 46.0%",
+        "summary": "艾伦人工智能研究所发布 MolmoWeb 2，面向长程网页浏览，提供 4B、9B、27B 三档权重，基于 Qwen3.5 多模态模型，训练包含两轮监督微调，再在真实网站上用模型评委做强化学习。官方自报：27B 在 Odysseys 复杂浏览任务上的完美完成率为 46.0%，高于文中所列 Claude Opus 4.6 的 44.5%；在 WebTailBench-Refusals 上拒绝了 95.5% 的有害请求。权重、训练数据、技术报告、训练代码和评测工具一并开放。这是实验室自报对比，不是第三方评测。",
+        "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "time": "2026-12-02T23:59:23+08:00",
+        "impact": "要做网页浏览智能体的团队，现在多了一套可下载、可复现训练流程的开放权重选项，基准领先幅度仍以实验室自报为准。",
+        "points": [
+          "开放 4B、9B、27B 三档权重及训练数据和代码",
+          "基于 Qwen3.5，并在真实网站上做强化学习",
+          "自报 27B 在 Odysseys 完美完成率 46.0%，文中所列 Opus 4.6 为 44.5%",
+          "有害请求拒答率自报 95.5%，需第三方复现"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Gemini 将 Tasks 免费扩大到约 190 个国家和地区的更多符合条件用户",
+        "summary": "Gemini 应用官方账号宣布，把 Tasks 免费开放给约 190 个国家和地区里数以亿计的更多符合条件用户。官方的说法是：在你的指示下，Gemini 可以在后台把事做完。管理方式和具体可用性以 Gemini 帮助文档为准，不是所有账号都会立刻看到入口。",
+        "source_url": "https://x.com/GeminiApp/status/2128202754875441383",
+        "time": "2026-12-03T03:00:00+08:00",
+        "handle": "@GeminiApp",
+        "impact": "普通 Gemini 用户如果所在地区已开放，可以在应用里查看是否出现 Tasks，不必另付一层任务订阅。",
+        "points": [
+          "官方称免费扩大到约 190 个国家和地区的更多符合条件用户",
+          "Tasks 可在用户指示下在后台执行任务",
+          "具体能否看到入口，以应用内和帮助文档为准"
+        ]
+      },
+      {
+        "title": "Perplexity 称拦住一次针对云凭证的自主智能体攻击，未发现客户数据泄露",
+        "summary": "Perplexity 发布报告称，其 Computer 发现并拦住了一次针对公司云凭证的自主智能体攻击。官方称所有探测均被拦截，攻击方没有进入内部服务，也没有拿到客户数据或凭证；追查后发现另外两家公司也在被攻击，已向对方安全团队通报。这是公司自己的安全事件说明，细节以官方博客为准。",
+        "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+        "time": "2026-12-03T03:18:00+08:00",
+        "handle": "@perplexity_ai",
+        "impact": "这提醒企业要把针对云凭证的自动化探测当成真实威胁来看，但不能把未公开的攻击细节写成可复现步骤。",
+        "points": [
+          "官方称攻击针对云凭证，所有探测均被拦截",
+          "未进入内部服务，也未拿到客户数据或凭证",
+          "发现另外两家公司同遭攻击并已通报对方"
+        ]
+      },
+      {
+        "title": "OpenAI Codex 团队确认：12 月 3 日这轮用量重置已经完成",
+        "summary": "OpenAI Codex 的 Thibault Sottiaux 12 月 3 日表示，重置已经完成。这是对 12 月 2 日「次日还会再重置一次、只保证当天结束前」预告的后续。是否覆盖你的账号、重置的是哪一项额度，以设置里的用量页为准。",
+        "source_url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "time": "2026-12-03T15:47:00+08:00",
+        "handle": "@thsottiaux",
+        "impact": "用 Codex 的人应先打开用量页核对，不要只依据这条社交帖假设自己的额度已经恢复。",
+        "points": [
+          "这是对 12 月 3 日结束前再重置一次的后续确认",
+          "团队成员称重置已经完成",
+          "具体是否到账，以账号用量页为准"
+        ]
+      },
+      {
+        "title": "OpenAI 经济研究：约七个月内企业对前沿推理模型的人均周请求增至 3.5 倍",
+        "summary": "OpenAI Economic Research 发布报告，观察 GPT-5.5、GPT-5.6 和 GPT-6 发布前后的企业用户行为。官方称，在 4 月 20 日至 11 月 22 日期间，活跃企业用户对大型推理模型的人均周请求增加到 3.5 倍，同期总体人均请求只增加到 1.4 倍；技术和研发岗位使用更频繁。在 19 个部门中，GPT-5.6 相对 5.5 在 GDPval 上提升更大的部门，前沿模型使用占比也增长更快，相关系数为 0.34。报告提醒基准只能部分解释用量变化。这是公司自己的使用数据研究，不是新模型发布。",
+        "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "time": "2026-12-03T04:00:00+08:00",
+        "handle": "@OpenAI",
+        "impact": "说明企业把更难的任务更多地交给了前沿推理模型，但增长幅度来自 OpenAI 自己的样本，不能直接外推到所有产品。",
+        "points": [
+          "官方统计区间为 4 月 20 日至 11 月 22 日",
+          "前沿推理模型人均周请求自报增至 3.5 倍，总体请求为 1.4 倍",
+          "19 个部门里，基准提升与用量增长的相关系数自报为 0.34",
+          "这是公司内部使用数据，不是第三方普查"
+        ],
+        "tag": "自报"
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "吴恩达推出免费短课 Agent Harness Engineering，并开源 OpenWorker Harness SDK",
+        "summary": "meng shao 介绍，DeepLearning.AI 上线约 1 小时的入门课「Agent Harness Engineering」，由吴恩达与 Rohit Prsad 讲授，把 Agent Harness 解释为包在模型外面、负责循环调用工具和向用户发消息的那层代码。课上用整理 Downloads 文件夹的例子演示护栏、记忆和审批；配套的 OpenWorker Harness SDK 以 MIT 协议开源，不绑定特定模型厂商。课程注明不必先手写大量代码，适合想建立直觉的开发者。",
+        "source_url": "https://www.deeplearning.ai/courses/agent-harness-engineering",
+        "time": "2026-12-03T15:59:00+08:00",
+        "handle": "@shao__meng",
+        "impact": "想理解「模型外面那层循环」的人，可以用这门短课和开源 SDK 先搭出一个能跑的例子。",
+        "points": [
+          "免费入门课约 1 小时，含视频、实验和需 Pro 的测验",
+          "用整理 Downloads 的例子讲解护栏、记忆和审批",
+          "OpenWorker Harness SDK 以 MIT 协议开源，不绑定厂商"
+        ]
+      },
+      {
+        "title": "Anthropic 的 Dan Fein 把反复出现的修改意见写成可验证 Skill",
+        "summary": "meng shao 介绍，Anthropic 负责 Claude 发布的 Dan Fein 把日常批注收成原则，再让 Claude 对同一需求分别生成「带这条原则」和「不带」的稿子做盲测，通过后写入对应类型的 Skill，并在 Memory 里留指针。他称这套每周一次的循环为 Van Dyck loop，并提醒原则应起引导作用，不要写成死板模板。该方法依托仍在分批开放的新版 Claude Projects。",
+        "source_url": "https://x.com/shao__meng/status/2128393948716757441",
+        "time": "2026-12-03T15:40:00+08:00",
+        "handle": "@shao__meng",
+        "impact": "经常要统一文风或审稿标准的人，可以借鉴这套「先验证再写成 Skill」的做法，但先确认自己是否已开通新版 Projects。",
+        "points": [
+          "先把批注收成原则，再用带/不带原则的稿子做盲测",
+          "通过后写入 Skill，并在 Memory 里留下指针",
+          "依赖仍在分批开放的新版 Claude Projects，效果因人而异"
+        ]
+      },
+      {
+        "title": "歸藏介绍 SubQ Savant：宣称 400 万 token 上下文，目前缺少第三方评测",
+        "summary": "歸藏介绍新模型 SubQ Savant，称其改用二次方稀疏注意力，项目方自称在 400 万 token 时单层计算量比稠密注意力低 575 倍，标价为每百万 token 输入 0.1 美元、输出 0.5 美元，长上下文单价不变，塞满上下文时首 token 也可在 45 秒内给出。他建议可以试用，但目前还没有第三方关于模型能力的评估。上述价格和速度均为项目方自报。",
+        "source_url": "https://x.com/op7418/status/2128333256882065771",
+        "time": "2026-12-03T11:39:00+08:00",
+        "handle": "@op7418",
+        "impact": "如果只是想试超长上下文的低价接口，可以小规模试试；在没有第三方评测前，不要把它当成已经验证的生产模型。",
+        "points": [
+          "项目方宣称上下文 400 万 token，长上下文单价不变",
+          "自报标价为输入 0.1 美元、输出 0.5 美元 / 百万 token",
+          "目前缺少第三方能力评测，不宜只按官方速度和价格下结论"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "开源 Mac 剪辑工具 Editroom：约 7.5 MB，可让已登录的 Claude 或 ChatGPT 协助剪时间线",
+        "summary": "GitHubDaily 介绍开源 Mac 剪辑工具 Editroom，安装包约 7.5 MB，主打 4K 实时剪辑、无需代理文件，并能给素材做转写，按画面或台词检索。连上已登录套餐的 Claude 或 ChatGPT 客户端后，可用自然语言协助卡点、慢动作和操作时间线，每步可撤销。支持 macOS 14 及以上的苹果芯片 Mac。这是项目介绍，实际剪辑质量和模型控制稳定性要自己试用后判断。",
+        "source_url": "https://x.com/GitHub_Daily/status/2128391304241635501",
+        "time": "2026-12-03T15:30:00+08:00",
+        "handle": "@GitHub_Daily",
+        "impact": "嫌大型剪辑软件太重、又想让已有 AI 套餐帮忙剪片子的 Mac 用户，可以先下载试用，不要默认它已达到专业软件的稳定度。",
+        "points": [
+          "安装包约 7.5 MB，主打 4K 实时剪辑且无需代理文件",
+          "可为素材转写并按台词或画面检索",
+          "可调用已登录的 Claude 或 ChatGPT 协助操作时间线，仅支持苹果芯片 Mac"
+        ]
+      },
+      {
+        "title": "花叔：用 Fable 5.2 开多窗口调用子智能体，约 2 小时用掉 Ultra 约 40% 周额度",
+        "summary": "花叔记录了一次个人用量体验：用 Claude Fable 5.2 开 3 个窗口，在约 2 小时里通过调用 20 个 Sonnet 5.5 子智能体，用掉 Ultra 会员约 40% 的周额度。他写这是因为 Claude Code 快要重置额度，才抓紧做自己要用的小工具。这不是官方计费公告，但说明高并行、多子智能体时额度会消耗得很快。",
+        "source_url": "https://x.com/AlchainHust/status/2128388212758618407",
+        "time": "2026-12-03T15:17:00+08:00",
+        "handle": "@AlchainHust",
+        "impact": "开多个子智能体并行干活前，先看一眼周额度；这种用法有可能在两小时内烧掉很大一块配额。",
+        "points": [
+          "这是个人体验，不是官方计费说明",
+          "约 2 小时、多窗口加 20 个子智能体，自述用掉 Ultra 约 40% 周额度",
+          "高并行任务前建议先看用量页，避免中途被掐断"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "claude-code v2.1.335：终端可把远程 MCP 加成 claude.ai 连接器",
+        "summary": "Anthropic 发布 Claude Code v2.1.335。付费方案可用 claude mcp add --web，在终端把远程 MCP 服务器加成 claude.ai 连接器。全屏且窗口够宽时，点击回复里的文件路径可在聊天旁打开对应行。云端会话会从仓库 .claude/skills 加载插件，钩子若用父目录越过插件目录会失败并可阻断 shell。另新增 /claude-api harness-audit，用于检查为旧模型写的 harness 代码并给出修改建议。这是 v2.1.334 之后的新功能版本，不是空标签。",
+        "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+        "time": "2026-12-03T08:17:36+08:00",
+        "impact": "已经在用 Claude Code 的人值得升到这一版，尤其是要在终端里接远程 MCP，或要检查旧 harness 是否过时。",
+        "points": [
+          "付费方案可用 claude mcp add --web 添加远程 MCP 连接器",
+          "符合条件时可点击回复中的路径，在旁边打开对应文件和行号",
+          "云端会话从 .claude/skills 加载插件，越出插件目录的钩子会失败",
+          "新增 harness-audit，检查为旧模型写的循环和子智能体代码"
+        ]
+      },
+      {
+        "title": "opencode v2.4.4：插件可直接回答模型 HTTP 请求，设置可独立开窗同步",
+        "summary": "anomalyco/opencode 发布 v2.4.4。使用 session.http.request 钩子的插件可以设置 event.response，直接回答模型的 HTTP 请求，便于自定义网关、模拟或拦截。设置可弹出独立窗口并做实时跨窗口同步，主题选择器可搜索并实时预览。桌面端和 TUI 都支持把会话 ID 贴进命令面板跳转，也可用 opencode://session/<id> 深链打开会话。",
+        "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
+        "time": "2026-12-03T08:37:51+08:00",
+        "impact": "在用 OpenCode 做自定义网关或经常在多个窗口间切换会话的人，这是一个值得更新的小版本。",
+        "points": [
+          "插件可直接响应模型侧的 HTTP 请求，便于自定义网关或拦截",
+          "设置可独立开窗并跨窗口同步",
+          "支持用会话 ID 或深链跳到任意会话"
+        ]
+      },
+      {
+        "title": "OpenHands v1.48.0：自动化工厂可改归属，云后端开始提供组织批准的应用",
+        "summary": "OpenHands 发布 v1.48.0。自动化/工厂界面支持隐藏工厂自动化、从工厂菜单一次添加多条、在列表里更改自动化所属工厂，并按所有者分组。云后端开始提供组织批准的应用。对话里可在进行中补充密钥、MCP 和模型，并显示这次会拿到热沙箱还是新沙箱；会话可按标签分组。",
+        "source_url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
+        "time": "2026-12-03T04:38:26+08:00",
+        "impact": "在团队里用 OpenHands 管多条自动化的人，可以用这一版把工厂归属和云上应用的批准流程理顺。",
+        "points": [
+          "工厂和自动化列表支持改归属、批量添加和按所有者分组",
+          "云后端可提供组织批准的应用",
+          "对话中途可补充密钥、MCP 和模型，并提示沙箱是否预热"
+        ]
+      },
+      {
+        "title": "facebookresearch 新开 mcp-tool-authorization，用于测试 MCP 工具工作流里的过期授权",
+        "summary": "Meta FAIR 在 12 月 2 日公开仓库 mcp-tool-authorization，说明是针对 Model Context Protocol 工具工作流里过期授权的防御性回归测试和记录数据分析。抓取时还没有星标，也不是产品发布。它把「MCP 工具授权过期」单列成测试对象，值得安全和使用 MCP 的团队留意，但目前公开材料很少。",
+        "source_url": "https://github.com/facebookresearch/mcp-tool-authorization",
+        "time": "2026-12-03T00:31:48+08:00",
+        "impact": "如果团队已经把 MCP 工具接到生产流程，可以把「授权是否会过期」列入自己的回归清单，不必等待这个仓库长成完整产品。",
+        "points": [
+          "这是 Meta FAIR 的新测试仓库，不是产品发布",
+          "焦点是 MCP 工具工作流中的过期授权",
+          "公开时几乎没有文档和星标，只适合先收藏观察"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Cloudflare 收购开源密钥工具 Varlock，官方称仍保持 MIT 协议且不绑定厂商",
+        "summary": "Cloudflare 宣布开源环境变量与密钥工具 Varlock 加入，并称项目将继续积极开发，保持 MIT 协议且不绑定厂商。Cloudflare 计划把其做法带到 Cloudflare Secrets Store 和开发者平台。Varlock 用可提交到 Git 的 .env.schema 替代 .env.example，用注释声明类型和必填项，并支持从外部保险库加载密钥。官方把智能体辅助开发会放大密钥泄露风险，作为此举的背景之一。",
+        "source_url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+        "time": "2026-12-02T22:00:00+08:00",
+        "handle": "@Cloudflare",
+        "impact": "已经在用 Varlock，或正在给编程智能体管密钥的团队，可以继续用开源方案，同时观察它与 Cloudflare Secrets Store 的衔接。",
+        "points": [
+          "官方称 Varlock 仍保持 MIT 开源，且不绑定 Cloudflare",
+          "用可进 Git 的 .env.schema 替代明文示例和分散的校验逻辑",
+          "明确提到要给编程智能体更安全的环境变量接口"
+        ]
+      },
+      {
+        "title": "9to5Mac：iOS 27.2 允许在需要年龄校验的地区用自拍完成年龄验证",
+        "summary": "9to5Mac 报道，苹果现在允许 iPhone 用户在 iOS 27.2 中用自拍完成年龄验证，该选项与信用卡、证件扫描并列，用于必须做年龄检查的地区。这是媒体报道，本期未见苹果新闻室同步说明，具体规则、地区范围和隐私处理以系统设置和苹果官方说明为准。",
+        "source_url": "https://x.com/9to5mac/status/2128270796237775065",
+        "time": "2026-12-03T07:31:00+08:00",
+        "handle": "@9to5mac",
+        "impact": "如果所在地区的应用要求年龄验证，更新到 iOS 27.2 后可能会多一种不必提交证件影像的选项，但仍要看系统里的实际提示。",
+        "points": [
+          "报道称自拍验证出现在 iOS 27.2，与信用卡和证件扫描并列",
+          "只用于需要年龄检查的地区和场景",
+          "本期没有苹果官方新闻室原文，细节以系统说明为准"
+        ]
+      },
+      {
+        "title": "MacRumors：Apple HomeView 已预订到明年 2 月",
+        "summary": "MacRumors 报道，Apple HomeView 目前已预订到 2027 年 2 月。若你在等待发货，到货时间可能明显晚于原计划，具体以订单页和苹果商店显示为准。",
+        "source_url": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/",
+        "time": "2026-12-03T07:57:00+08:00",
+        "handle": "@MacRumors",
+        "impact": "正在等 HomeView 的人，先按明年 2 月前后来安排，不要默认近期还能提到货。",
+        "points": [
+          "媒体称 HomeView 已延期到 2027 年 2 月前后",
+          "已下单用户应以订单页的到货时间为准"
+        ]
+      },
+      {
+        "title": "MacRumors：Instagram 加强对未标注写实 AI 内容的治理",
+        "summary": "MacRumors 报道，Instagram 正在加强对未标注、看起来像真实拍摄的 AI 生成内容的治理。这是媒体对平台政策的报道，具体规则、处罚和执行范围以 Instagram 官方说明为准。",
+        "source_url": "https://x.com/MacRumors/status/2128250871872102516",
+        "time": "2026-12-03T06:12:00+08:00",
+        "handle": "@MacRumors",
+        "impact": "如果在 Instagram 发布看起来像实拍的 AI 图或视频，应先按平台要求完成标注，以免被限制分发。",
+        "points": [
+          "报道针对的是未标注的写实 AI 内容",
+          "具体规则和执行范围需以 Instagram 官方说明为准"
+        ]
+      }
+    ],
+    "iot": [
+      {
+        "title": "Home Assistant 2026.12：云服务更名为 Home Assistant Link，并改进本地语音和 AI 助手",
+        "summary": "Home Assistant 发布 2026.12 月度大版本，把 Home Assistant Cloud 改名为 Home Assistant Link。官方强调服务本身不变、家仍跑在本地，Link 只提供远程访问、语音助手对接和异地备份等可选项；YAML 里的 cloud 域名不用改，也没有迁移步骤。新版用可拖动的窗帘示意图代替旧的倒向滑条。实验室功能里，唤醒词先在设备上检测，再送到本地 Voice Support 应用做第二次确认，可以说完唤醒词后直接下命令。AI 助手除排查问题外，还可以帮忙添加、重命名和分配区域；同一套工具也可通过「设置 > 系统 > AI」里的 MCP 服务器提供给 Claude、ChatGPT 或 Cursor。官方还提到今年项目已接近 5 万个拉取请求（自报）。",
+        "source_url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+        "time": "2026-12-03T02:57:16+08:00",
+        "handle": "@home_assistant",
+        "impact": "已经在用 Home Assistant 云服务的人不用做迁移；想让桌面编程助手直接改智能家居配置的人，可以在系统设置里打开 MCP。",
+        "points": [
+          "Cloud 更名为 Link，服务不变，YAML 无需迁移",
+          "新版窗帘对话框可直接拖动示意图来控制",
+          "本地语音实验室支持唤醒词后直接下命令",
+          "AI 助手可通过内置 MCP 接到 Claude、ChatGPT 或 Cursor"
+        ],
+        "tag": "自报"
+      }
+    ]
+  }
+}
