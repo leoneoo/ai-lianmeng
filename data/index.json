@@ -1,7 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T18:26:45+08:00",
+  "updated_at": "2026-12-04T18:26:38+08:00",
   "editions": [
+    {
+      "id": "2026-12-04-1800",
+      "published_at": "2026-12-04T18:00:00+08:00",
+      "path": "data/2026/12/2026-12-04-1800.json",
+      "counts": {
+        "x_daily": 10,
+        "zh_topics": 5,
+        "en_topics": 0,
+        "oss_agent": 6,
+        "tech": 5,
+        "iot": 2
+      },
+      "headline": "MiniMax 发布 M4，阿里开源 Qwen4-35B-A3B"
+    },
     {
       "id": "2026-12-03-1800",
       "published_at": "2026-12-03T18:00:00+08:00",
