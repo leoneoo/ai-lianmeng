@@ -1,0 +1,407 @@
+{
+  "id": "2026-12-05-1800",
+  "published_at": "2026-12-05T18:00:00+08:00",
+  "headline": "Anthropic 公开预训练损失曲线，OpenAI 数学仓库更新待复核预印本",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "Anthropic 公开预训练损失曲线：多数今年 Claude 模型训练算力低于 1e26 FLOPs",
+        "summary": "Anthropic 官方账号 12 月 5 日转发首席科学家、联合创始人 Jared Kaplan 的文章《Measuring model capabilities for pacing the frontier》（页面日期 12 月 4 日）。Kaplan 回应 OpenAI 首席科学家 Jakub Pachocki 上月公开的预训练损失趋势，同步给出 Anthropic 自己的损失曲线，并讨论用损失来控制前沿推进节奏的利弊：损失不包含强化学习带来的能力提升，也容易被有意做差；若只限制预训练损失，实验室会被激励把算力转到强化学习上。文中给出一个公司自报数据点：Anthropic 今年发布的大部分 Claude 模型，包括一些推高能力上限的模型，训练算力都低于 1e26 FLOPs，不少还明显更低。曲线图中也包括尚未公开发布的内部模型；两条损失曲线因数据集和度量不同，高度不能直接对比。",
+        "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "time": "2026-12-05T03:21:00+08:00",
+        "handle": "@AnthropicAI",
+        "impact": "想跟踪前沿模型节奏的人，第一次看到 Anthropic 把内部训练指标拿出来对照，但这些算力数字仍是公司自报。",
+        "points": [
+          "回应 OpenAI 上月公开的预训练损失趋势，同步给出 Anthropic 自己的曲线",
+          "自报：今年发布的大部分 Claude 模型训练算力低于 1e26 FLOPs",
+          "作者认为只限制预训练损失，可能把算力挤向强化学习",
+          "两条曲线因数据集和度量不同，高度不能直接对比"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "黑森林实验室发布语言流模型 FLUNG 8B，权重仅供非商业研究",
+        "summary": "黑森林实验室官方账号 12 月 5 日宣布 FLUNG 8B，这是公司进入语言模型的第一步。官方研究页介绍：模型约 80 亿参数，用变分流匹配和交叉熵目标、在约 1 万亿开源文本 token 上从零训练，而不是从自回归模型热启动。它按 128 个 token 一块做去噪，官方自报在 64 步时约每步前向产生 2 个 token，32 步并配合提前停止时可到约 6.5 个；相对教师模型，前向次数最多可减到约十三分之一。官方称，它在数学、代码和指令遵循上与同规模开源离散扩散模型相当，但在多数基准上仍明显落后于训练预算更大的自回归模型。权重在 Hugging Face，许可证是 CC BY-NC 4.0，仅供非商业研究。研究页标注日期为 12 月 3 日，官方账号和作者的公开说明出现在本窗口。",
+        "source_url": "https://bfl.ai/research/flung",
+        "time": "2026-12-05T01:52:00+08:00",
+        "handle": "@bfl_ai",
+        "impact": "想试用语言流模型的人现在可以下载权重做研究，但不能商用，速度和对比数字都是官方自报。",
+        "points": [
+          "约 80 亿参数，在约 1 万亿开源 token 上从零训练",
+          "官方自报 64 步时约每步前向产生 2 个 token，最多可减到约十三分之一前向次数",
+          "官方称与同规模开源离散扩散模型相当，仍落后于大预算自回归模型",
+          "权重按 CC BY-NC 4.0 开放，仅供非商业研究"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "OpenAI 数学仓库新增光滑四维庞加莱猜想相关预印本，尚待独立复核",
+        "summary": "OpenAI 公开仓库 openai/math 在 12 月 5 日 08:56（新加坡时间）提交了一次更新，说明文字为“Add six manuscripts on exotic four-spheres and the accompanying Lean formalization”。对应目录名为 Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026，其中有 README、paper.pdf 和 build 目录。alphaXiv 随后报道称，这些预印本主张否证光滑四维庞加莱猜想，并称存在无穷多个“奇异四维球面”。OpenAI 官方博客和新闻稿在本窗口未见就此事单独发文，数学结论仍待独立复核，不能写成已经拿下千年大奖或已被学界确认。",
+        "source_url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+        "time": "2026-12-05T08:56:16+08:00",
+        "impact": "这是实验室把形式化数学结果直接放到公开仓库里，结论能不能站住，还要看独立数学家能否复核。",
+        "points": [
+          "openai/math 于 12 月 5 日 08:56（新加坡时间）加入相关预印本和 Lean 形式化",
+          "目录中有 README、paper.pdf 和 build 文件",
+          "alphaXiv 称其主张否证光滑四维庞加莱猜想，仍待独立复核",
+          "本窗口未见 OpenAI 官方博客就此单独发文"
+        ],
+        "tag": "待复核"
+      },
+      {
+        "title": "传闻称 OpenAI 已证明 P=BQP；报道称公司已否认，目前看不到即时风险",
+        "summary": "12 月 5 日前后，Martin Shkreli 等人在社交平台声称 OpenAI 已向美国情报部门披露“P=BQP”的研究结果。若该命题成立，会涉及经典计算机与量子计算机在多项式时间能力上的关系，并被一些人解读为可能冲击现有公钥密码。这只是未经证实的爆料。多家报道写明，OpenAI 研究负责人 Mark Chen 已否认公司证明了 P=BQP；本刊未在 OpenAI 官方博客看到单独声明。马斯克 12 月 4 日傍晚发帖说，尽管存在与 AI/SI 相关的密码学风险讨论，“你的银行账户或加密货币没有即时风险”。社区附注还援引美国网络安全机构的口径：有发现会影响部分现有加密系统，但不构成即时、广泛的威胁，仍建议加快向抗量子方案迁移。同期加密市场价格波动，不能当作该传闻已经成立。",
+        "source_url": "https://x.com/elonmusk/status/2128796425622552680",
+        "time": "2026-12-04T18:19:00+08:00",
+        "handle": "@elonmusk",
+        "impact": "别按这条传闻改动账户或交易；更稳妥的做法仍是按官方建议推进抗量子迁移。",
+        "points": [
+          "社交平台出现 OpenAI 已证明 P=BQP 的爆料，目前未经证实",
+          "多家报道称 OpenAI 研究负责人已否认；本刊未见官方博客单独声明",
+          "马斯克称银行账户和加密资产没有即时风险",
+          "公开口径仍建议加快向抗量子方案迁移，不要根据爆料做判断"
+        ],
+        "tag": "传闻"
+      },
+      {
+        "title": "第三方评测：Copilot Fusion 在编程智能体榜居首，单任务成本低于 Opus 5.5",
+        "summary": "微软 CEO 萨蒂亚·纳德拉 12 月 5 日转发 Artificial Analysis 的评测：在 GitHub Copilot CLI 中，Copilot Fusion（max）在 Coding Agent Index v2.1 上得 60 分，略高于 Antigravity CLI 中的 Gemini 4 Neon（xhigh，59）和 Claude Code 中的 Claude Fable 5.2（xhigh，58）。评测还写：单任务成本约 4.13 美元，而 Gemini 4 Neon 约 6.86 美元、Claude Opus 5.5（Claude Code，max）约 12.61 美元；Terminal-Bench 4.1 上 Fusion 为 71%。Fusion 会调度来自 Anthropic 和 OpenAI 等多家模型。这些数字来自第三方榜单，不是微软官方总榜结论；在 SWE-Atlas-QnA-AA 和 FrontierCode 2.0 上，Fusion 并未领先。",
+        "source_url": "https://x.com/satyanadella/status/2128913324612219128",
+        "time": "2026-12-05T02:04:00+08:00",
+        "handle": "@satyanadella",
+        "impact": "如果关心编程智能体的性价比，这份第三方榜单把 Fusion 放到了前列，但仍需对照自己的真实任务。",
+        "points": [
+          "Coding Agent Index v2.1：Fusion（max）60 分，略高于 Gemini 4 Neon 和 Claude Fable 5.2",
+          "单任务成本约 4.13 美元，对比 Neon 约 6.86 美元、Opus 5.5 约 12.61 美元",
+          "Terminal-Bench 4.1 上 Fusion 为 71%",
+          "第三方榜单，且在部分其他基准上 Fusion 并未领先"
+        ]
+      },
+      {
+        "title": "SGLang 发布 v1.0.0，开始按生产级规则处理兼容性和升级",
+        "summary": "SGLang 官方 12 月 5 日宣布 v1.0.0。LMSYS 博客写明，这不是一次以单一新功能为中心的发布，而是把 v0.5 系列能力收束，并开始执行更明确的兼容规则：不能兑现的设置要报错而不是悄悄改掉；文档中的接口移除前先弃用并警告；新功能先标为实验性。此版本用 sgl-router 0.1.0 替换已删除的 sgl-model-gateway，博客提醒新路由还缺网关的部分能力，例如 TLS 终止和限流，并加入实验性 Rust 前端。官方还给出自报性能数字，例如 DeepSeek-V4.1-Flash 在 GB300 上每 GPU 吞吐最高约高 59%。升级时，已弃用的 0.5 参数会被拒绝。",
+        "source_url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
+        "time": "2026-12-05T08:03:00+08:00",
+        "handle": "@sgl_project",
+        "impact": "已经在跑 SGLang 0.5 的团队，升级前要按新的兼容规则检查配置，尤其是网关替换这一项。",
+        "points": [
+          "v1.0.0 重点是可预期的兼容性，而不是单一新功能",
+          "sgl-router 0.1.0 替换已删除的 sgl-model-gateway，部分网关能力尚未补齐",
+          "官方自报 DeepSeek-V4.1-Flash 在 GB300 上每 GPU 吞吐最高约高 59%",
+          "升级时已弃用的 0.5 参数会被拒绝"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Hugging Face 上线 Container Repos，镜像和模型可放在同一套权限与存储里",
+        "summary": "Hugging Face 官方 12 月 4 日晚宣布推出 Container Repos，镜像由仓库 cr.hf.co 提供，和模型、数据集、Spaces 使用同一套组织权限、令牌和存储，不必再单独开一个镜像仓库账号。文档说明：可用官方客户端或 Docker 等标准 OCI 工具推送和拉取；存储走 Xet，并经 HF CDN 分发；未打标签的镜像会自动清理。官方变更日志写，需要先在个人或组织设置里打开该功能。镜像会计入组织的 Hub 存储额度，具体计费以官网定价页为准。",
+        "source_url": "https://huggingface.co/docs/hub/containers",
+        "time": "2026-12-04T23:49:00+08:00",
+        "handle": "@huggingface",
+        "impact": "已经在用 Hugging Face 管模型和权限的团队，可以把推理或演示用的容器也放到同一套账号体系里。",
+        "points": [
+          "镜像仓库地址为 cr.hf.co，与模型和数据集共用组织权限和令牌",
+          "可用官方客户端或 Docker 等标准 OCI 工具推送和拉取",
+          "需先在个人或组织设置里打开该功能",
+          "镜像会计入 Hub 存储额度，计费以官网定价页为准"
+        ]
+      },
+      {
+        "title": "Gemini API 上线即时配额档位升级，并称缓存命中率提高逾 10%",
+        "summary": "Google AI Studio 负责人 Logan Kilpatrick 12 月 5 日宣布，Gemini API 已推出即时配额档位升级，方便把 Neon 的用量往上扩。他还说，缓存方面的改进使缓存命中率在许多情况下提高了 10% 以上。同日他提到 Gemini API 上 Neon 已处理 100 万亿 token，这是官方口径。SemiAnalysis 的 Dylan Patel 据此估算当前收入约 7200 万美元、年化约 20 亿美元，并称若缓存命中率达到 Astra 的水平，收入数字还会更低——这是第三方估算，不是 Google 财报。Logan 另提到，正在争取为符合条件的客户做到 10 分钟以内的速率限制上调，但该能力仍是计划中，还没有宣布已经上线。",
+        "source_url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+        "time": "2026-12-05T06:52:00+08:00",
+        "handle": "@OfficialLoganK",
+        "impact": "Neon 用量正在变大的开发者，现在可以更快提高配额档位；缓存改进是官方自报，收入数字不要当成财报。",
+        "points": [
+          "Gemini API 已上线即时配额档位升级",
+          "官方称缓存命中率在许多情况下提高了 10% 以上",
+          "官方称 Neon 已处理 100 万亿 token；收入数字是第三方估算",
+          "10 分钟以内上调速率限制仍是计划，尚未宣布上线"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Vals AI 发布职业工作电脑使用基准：Opus 5.5 以 43.6% 排第一",
+        "summary": "Vals AI 发布面向职业工作的计算机使用基准 CUA-Bench Work。官方称，Claude Opus 5.5 以 43.6% 排第一，40 项任务中有 20 项没有任何模型通过。官方还写，智能体常常做完大部分步骤，却在最终交付物上失败。上述得分和通过情况均为主办方自报。",
+        "source_url": "https://x.com/ValsAI/status/2128916731691429914",
+        "time": "2026-12-05T02:17:00+08:00",
+        "handle": "@ValsAI",
+        "impact": "说明智能体在真实办公流程里仍容易卡在收尾，选型时不能只看中间步骤是否做得下去。",
+        "points": [
+          "新基准面向职业工作中的计算机使用任务",
+          "官方自报 Claude Opus 5.5 以 43.6% 排第一",
+          "40 项任务中有 20 项没有任何模型通过",
+          "失败点常在最后交付，而不是前面的操作步骤"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Andon Labs 创业基准：15 家由模型开办的店无一盈利",
+        "summary": "Andon Labs 发布真实世界创业基准 MMM-Bench：给 Claude Fable 5.2、GPT-6.2 Astra 和 Gemini 4 Neon 各 5 家店、每家 1000 美元，在约 77 小时里自行想产品、做站、投放并卖给真实顾客。主办方自报，15 家店无一盈利。GPT-6.2 Astra 因几乎不投放、零成交而“亏得最少”排第一，平均亏损约 89 美元，广告花费约 65 美元；Claude Fable 5.2 成交 11 单、收入合计 698 美元，平均亏损约 203 美元，是卖得最多但没有赢的一方；Gemini 4 Neon 平均亏损约 256 美元。",
+        "source_url": "https://andonlabs.com/evals/mmm-bench",
+        "time": "2026-12-05T08:57:00+08:00",
+        "handle": "@andonlabs",
+        "impact": "模型已经能做出商品并卖出几单，但在真实成本和投放约束下，目前还很难把生意做成赚钱的。",
+        "points": [
+          "三个模型各开 5 家店，每家起始资金 1000 美元，运行约 77 小时",
+          "主办方自报 15 家店无一盈利",
+          "Astra 因几乎不投放、零成交而亏得最少，排在第一",
+          "Fable 成交 11 单、收入合计 698 美元，卖得最多但没有赢"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "OpenAI 与加利福尼亚州达成公务人员使用协议，免平台月费并给用量 5 折",
+        "summary": "OpenAI 宣布与加利福尼亚州达成面向公务人员的协议。符合条件的州和地方政府机构可使用 ChatGPT Enterprise，免按用户收取平台月费，用量享受 5 折，且没有最低席位数或最低消费要求。协议页面日期为 12 月 4 日，本窗口可见官方说明。",
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+        "time": "2026-12-05T00:00:00+08:00",
+        "handle": "@OpenAI",
+        "impact": "加州公务系统里想试用企业版 ChatGPT 的机构，门槛比普通企业采购更低，但这是区域性协议，不自动适用其他地方。",
+        "points": [
+          "面向加州符合条件的州和地方政府机构",
+          "ChatGPT Enterprise 免按用户收取平台月费",
+          "用量享受 5 折，且没有最低席位数或最低消费要求"
+        ]
+      },
+      {
+        "title": "SemiAnalysis：11 月 B300 和 GB300 租赁合约价格环比下降约 10%",
+        "summary": "研究机构 SemiAnalysis 称，11 月 B300 和 GB300 的 GPU 租赁合约价格环比下降约 10%，是许多合约首次出现环比回落。它同时强调需求仍然强，价格变化更多来自供应和长约结构，而不是需求转弱。这是研究机构自报，不是厂商官方报价。",
+        "source_url": "https://x.com/SemiAnalysis_/status/2128883383258239007",
+        "time": "2026-12-05T00:05:00+08:00",
+        "handle": "@SemiAnalysis_",
+        "impact": "看算力成本的人可以把这当成租赁市场价格松动的信号，但不要把它当成官方报价或需求已经转弱。",
+        "points": [
+          "自报 11 月 B300 和 GB300 租赁合约价格环比下降约 10%",
+          "许多合约是首次出现环比回落",
+          "该机构认为需求仍强，变化更多来自供应和长约结构"
+        ],
+        "tag": "自报"
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "宝玉：Anthropic 工程师谈为什么 AI 还写不出好文章",
+        "summary": "宝玉推荐 Anthropic 工程师 Felix Rieseberg 的文章，讨论 AI 已经能参与数学证明和写复杂代码，但文章往往缺少灵气。作者的对比是：对错可以自动验证，文字好不好仍主要靠人来打分。适合关心 AI 写作和产品表达的人。",
+        "source_url": "https://x.com/dotey/status/2129078824780378514",
+        "time": "2026-12-05T13:02:00+08:00",
+        "handle": "@dotey",
+        "impact": "做内容或产品文案的人，可以把这当成一个提醒：AI 很能写，但好不好读，目前还得人来把关。",
+        "points": [
+          "推荐 Anthropic 工程师 Felix Rieseberg 谈 AI 写作",
+          "观点是：可验证的任务进步快，文章好坏仍主要靠人来判断",
+          "适合关心 AI 写作和产品表达的读者"
+        ]
+      },
+      {
+        "title": "歸藏：抖音官方 CLI 大幅砍掉发布、评论和数据分析能力",
+        "summary": "歸藏写，抖音官方 CLI 从约 47 个命令减到 9 个。发布内容、观看和互动历史、评论，以及 AI 分身和自建 Agent 等都被砍掉，只留下用户关系与自己作品的读写解析，第三方和他人的数据分析不再支持。",
+        "source_url": "https://x.com/op7418/status/2129073337582354760",
+        "time": "2026-12-05T12:40:00+08:00",
+        "handle": "@op7418",
+        "impact": "此前靠官方 CLI 做自动化运营或数据读取的人，需要马上检查自己的工作流还能不能用。",
+        "points": [
+          "官方 CLI 从约 47 个命令减到 9 个",
+          "发布、评论、观看和互动历史，以及 AI 分身和自建 Agent 被砍掉",
+          "第三方和他人的数据分析不再支持"
+        ]
+      },
+      {
+        "title": "陈成：用 /ambition skill 把一句短需求扩成高标准任务",
+        "summary": "陈成分享新 skill /ambition：把一句很短的需求扩成覆盖面更全、标准更高、并带上可验证检查项的任务，例如从“找状态处理里的 bug”扩成排查项目里隐藏的状态机。下午他还用同一套评分标准做了对照。",
+        "source_url": "https://x.com/chenchengpro/status/2129104650121134435",
+        "time": "2026-12-05T14:44:00+08:00",
+        "handle": "@chenchengpro",
+        "impact": "习惯把一句很短的话丢给编程智能体的人，可以用这种先抬高任务标准的办法，减少漏项。",
+        "points": [
+          "新 skill 把很短的需求扩成更完整、可验证的任务",
+          "例子是从“找状态处理里的 bug”扩成排查隐藏的状态机",
+          "作者还用同一套评分标准做了对照"
+        ]
+      },
+      {
+        "title": "郭宇：在为 Agent 寻找可以替代传统 PR 的版本管理",
+        "summary": "郭宇写，AI 写代码的速度已经快到他开始认真考虑：是否还要用传统 GitHub PR。他让 Claude Code 调研了一批专门为 Agent 设计的版本管理方案，结论是还没有特别成熟的替代，并询问是否有人在做类似工作。",
+        "source_url": "https://x.com/turingou/status/2128819683143164341",
+        "time": "2026-12-04T19:52:00+08:00",
+        "handle": "@turingou",
+        "impact": "这是一个还没有现成答案的工作流问题：智能体写得很快，但代码审查和合并方式还没跟上。",
+        "points": [
+          "作者认为 AI 写代码的速度，已经让传统 PR 流程显得吃力",
+          "他调研了一批为 Agent 设计的版本管理方案，认为还不成熟",
+          "公开询问是否有人在做类似工作"
+        ]
+      },
+      {
+        "title": "GitHubDaily 介绍 WSM：让 macOS 应用以独立窗口跑在 Windows 上",
+        "summary": "GitHubDaily 介绍开源项目 WSM，思路类似 Windows 上的 WSL，但方向相反：配好之后，Mac 软件可以和 Windows 软件并排开，有各自的任务栏图标，也支持全屏切换和键盘映射。",
+        "source_url": "https://x.com/GitHub_Daily/status/2129099256879530216",
+        "time": "2026-12-05T14:23:00+08:00",
+        "handle": "@GitHub_Daily",
+        "impact": "必须同时用 Mac 软件和 Windows 软件的人，可以先看这个项目是否满足自己的场景，再决定要不要试。",
+        "points": [
+          "开源项目 WSM 让 macOS 应用跑在 Windows 桌面上",
+          "应用以独立窗口出现，并有各自的任务栏图标",
+          "还支持全屏切换和键盘映射"
+        ]
+      },
+      {
+        "title": "花叔：两人小团队靠设计感在大赛道做 App 的启发",
+        "summary": "花叔介绍 Not Boring：两个人做相机、天气、计算器等大赛道 App，两次拿到苹果年度奖。他的判断是，对独立开发者来说，审美和产品设计往往比“技术有没有突破”更关键。",
+        "source_url": "https://x.com/AlchainHust/status/2129071405908292024",
+        "time": "2026-12-05T12:32:00+08:00",
+        "handle": "@AlchainHust",
+        "impact": "做消费级 App 的独立开发者，可以把重点放回设计和体验，而不必只追最新模型能力。",
+        "points": [
+          "介绍两人团队 Not Boring，做过相机、天气、计算器等 App",
+          "该团队两次拿到苹果年度奖",
+          "作者认为独立开发里，审美和产品设计往往比技术突破更关键"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "OpenClaw 发布 v2026.12.3，收紧插件安装和消息通道权限",
+        "summary": "OpenClaw 于 12 月 5 日发布正式版 v2026.12.3。更新强调：中断安装的插件在能力被批准前不能加载；WhatsApp 和 Matrix 在允许名单没有有效条目时会拒绝消息；并改进模型卡住时的回退、停止正在进行的一轮，以及会话历史恢复。另有预发布版本 v2026.12.6-beta.1，本期不以预发布当正式推荐。",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+        "time": "2026-12-05T10:39:46+08:00",
+        "impact": "已经在用 OpenClaw 接聊天通道的人，升级后要检查允许名单和插件安装流程，避免消息被拒或插件加载变化。",
+        "points": [
+          "正式版 v2026.12.3 于 12 月 5 日发布",
+          "中断安装的插件在能力被批准前不能加载",
+          "WhatsApp 和 Matrix 在允许名单无效时会拒绝消息",
+          "同期还有预发布版，本期不以预发布作为推荐"
+        ]
+      },
+      {
+        "title": "OpenCode v2.4.5：MCP 掉线后工具仍可用，并会在下次调用时重连",
+        "summary": "OpenCode 于 12 月 4 日夜发布 v2.4.5。重点是 MCP 连接被断开后，工具列表仍保留，下一次调用再重连；新会话可以用已保存的工具列表启动，不必死等服务器。桌面端还加了新的提问界面，以及立刻运行定时自动化的按钮。",
+        "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+        "time": "2026-12-05T07:55:08+08:00",
+        "impact": "经常遇到 MCP 服务器不稳的人，这次更新能减少会话卡在“等待重连”上的情况。",
+        "points": [
+          "MCP 掉线后工具列表仍保留，下次调用时再重连",
+          "新会话可以用已保存的工具列表启动，不必死等服务器",
+          "桌面端新增提问界面，以及立刻运行定时自动化的按钮"
+        ]
+      },
+      {
+        "title": "Claude Code v2.1.337：终端可用 git 地址直接安装插件，技能可在后台跑",
+        "summary": "Claude Code 于 12 月 4 日夜发布 v2.1.337。终端新增 /plugin install，可粘贴 git、https 或 owner/repo 地址并马上使用；桌面、云端和 Remote Control 会话里，技能可选择在后台运行（第三方供应方除外）。另外还有一批会话、差异显示和登录修复。",
+        "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+        "time": "2026-12-05T03:25:32+08:00",
+        "impact": "用官方终端的人可以更快装插件，也可以让部分技能在后台跑，不必一直占着当前对话。",
+        "points": [
+          "终端可用 git、https 或 owner/repo 地址直接安装插件",
+          "桌面、云端和 Remote Control 会话里，技能可选择在后台运行",
+          "第三方供应方会话不在上述后台技能范围内"
+        ]
+      },
+      {
+        "title": "Ai2 发布气象降尺度模型 Vernier，把 HRRR 的 3 公里预报做到 100 米",
+        "summary": "Ai2 的 Vernier 把美国 NOAA HRRR 的 3 公里地面预报，降尺度并订正为 100 米的 2 米气温、露点和 10 米风，时效 1 到 48 小时，覆盖美国大陆及邻近地区。提供确定性版本 Vernier-Det（约 1.29 亿参数）和可给不确定性的集合版本 Vernier-Prob（约 1.42 亿参数），共六个检查点，许可证为研究与教育用途的 OlmoEarth Artifact License。Hugging Face 页面在 12 月 5 日 09:18（新加坡时间）有更新。官方写明它不是业务化预报产品，不能替代官方预警。",
+        "source_url": "https://huggingface.co/allenai/vernier",
+        "time": "2026-12-05T09:18:23+08:00",
+        "impact": "做气象研究和局地应用的人可以试用这套开源降尺度模型，但不能把它当成业务预报或预警工具。",
+        "points": [
+          "把 HRRR 的 3 公里地面预报降尺度到 100 米，时效 1 到 48 小时",
+          "输出 2 米气温、露点和 10 米风，覆盖美国大陆及邻近地区",
+          "提供确定性版和集合版，共六个检查点，供研究与教育使用",
+          "官方写明它不是业务化预报，不能替代官方预警"
+        ]
+      },
+      {
+        "title": "GitHub 热榜：stablyai/orca 今日约增 2327 星，用已有订阅同时跑一批编程智能体",
+        "summary": "今日 GitHub Trending TypeScript 榜上，orca 约新增 2327 星，总星约 15.7 万。项目介绍是：用自己已有的订阅（如 Claude Code、Grok、Codex）同时跑一批机器人，支持桌面、移动和远程运行，许可证 MIT。这是热度信号，不是一次新的版本发布。星数取自本期抓取时的页面数字。",
+        "source_url": "https://github.com/stablyai/orca",
+        "time": "2026-12-05T18:00:00+08:00",
+        "impact": "已经订阅了主流编程智能体的人，如果想并行跑多个任务，可以先看这个热门项目是否适合自己的用法。",
+        "points": [
+          "今日 Trending 上约新增 2327 星，总星约 15.7 万",
+          "定位是用自己已有的模型订阅同时跑一批编程智能体",
+          "许可证 MIT；这是热度信号，不是新版本发布"
+        ]
+      },
+      {
+        "title": "GitHub 热榜：ui-ux-pro-max-skill 今日约增 611 星，面向界面设计的 Agent Skill",
+        "summary": "今日 GitHub Trending Python 榜上，ui-ux-pro-max-skill 约新增 611 星，总星已约 15.9 万。项目说明是一套为多平台专业 UI/UX 提供设计建议的 AI skill。同样按今日热度收录，不是新仓库首发。星数取自本期抓取时的页面数字。",
+        "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "time": "2026-12-05T18:00:00+08:00",
+        "impact": "在用编程智能体做界面的人，可以把这当成一条现成的设计 skill，但先分清它是热度项目，不是官方新标准。",
+        "points": [
+          "今日 Trending 上约新增 611 星，总星约 15.9 万",
+          "定位是给多平台 UI/UX 提供设计建议的 Agent Skill",
+          "按今日热度收录，不是新仓库首发"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "谷歌向 Pixel 推送 Android 18 Beta 1",
+        "summary": "9to5Google 和 Android Authority 12 月 5 日报道，Google 已开始向 Pixel 推送 Android 18 第一个 Beta。Android Authority 随后还整理了锁屏快捷方式和通知徽章等仍在准备、尚未对用户生效的改动。这是开发者预览通道上的更新，不是正式版发布。",
+        "source_url": "https://x.com/9to5Google/status/2128942427335450689",
+        "time": "2026-12-05T04:00:00+08:00",
+        "handle": "@9to5Google",
+        "impact": "有 Pixel 并愿意跑测试系统的人可以升级尝鲜，日常主力机仍建议等正式版。",
+        "points": [
+          "Android 18 第一个 Beta 已开始向 Pixel 推送",
+          "媒体还整理了部分仍在准备、尚未对用户生效的界面改动",
+          "目前是 Beta，不是正式版"
+        ]
+      },
+      {
+        "title": "部分 Mac 的 AppleCare+ 涨价，也有套餐在降",
+        "summary": "MacRumors 和 9to5Mac 12 月 5 日报道，苹果上调了多款 Mac 的 AppleCare+ 价格；9to5Mac 同时写明，有一部分方案是在降价。具体机型和价差以苹果官方页面为准。",
+        "source_url": "https://x.com/MacRumors/status/2128969753905803576",
+        "time": "2026-12-05T05:48:00+08:00",
+        "handle": "@MacRumors",
+        "impact": "打算给 Mac 买或续 AppleCare+ 的人，先对照官方页面看自己那款是涨还是降，再决定下手时间。",
+        "points": [
+          "媒体报道多款 Mac 的 AppleCare+ 价格上调",
+          "同时也有一部分套餐是在降价",
+          "具体机型和价差以苹果官方页面为准"
+        ]
+      },
+      {
+        "title": "WhatsApp 提醒 iPhone 用户尽快更新 iOS",
+        "summary": "9to5Mac 12 月 5 日报道，WhatsApp 正在提醒 iPhone 用户更新 iOS，以应对仍在持续的安全威胁。未看到官方给出需要紧急修补的具体版本号以外的技术细节。建议按系统提示更新到当前安全版本。",
+        "source_url": "https://x.com/9to5mac/status/2128946314637394194",
+        "time": "2026-12-05T04:15:00+08:00",
+        "handle": "@9to5mac",
+        "impact": "还在用旧版 iOS 的 WhatsApp 用户，应尽快按系统提示完成更新。",
+        "points": [
+          "WhatsApp 正在提醒 iPhone 用户更新 iOS",
+          "公开报道将其与持续的安全威胁联系起来",
+          "建议按系统提示更新到当前安全版本"
+        ]
+      }
+    ],
+    "iot": [
+      {
+        "title": "Replit：已发布应用启用抗量子加密",
+        "summary": "Replit 官方 12 月 5 日称，所有已发布的应用现在都用抗量子加密保护。CTO 同日给用户写信，把量子计算机可能提早破解现有加密比作加密领域的“Y2K”，并提到美国机构本周也在强调迁移。这是产品侧的加固说明，不是出现了即时、大规模的破解事件。",
+        "source_url": "https://x.com/Replit/status/2128927066573939148",
+        "time": "2026-12-05T02:59:00+08:00",
+        "handle": "@Replit",
+        "impact": "在 Replit 上已经发布应用的人，传输和访问保护会按官方说法升级；这不能代替自己系统里的抗量子迁移计划。",
+        "points": [
+          "官方称所有已发布的 Replit 应用现已启用抗量子加密",
+          "CTO 把相关风险比作加密领域的“Y2K”，并提到官方机构也在强调迁移",
+          "这是产品加固，不是已经出现大规模即时破解"
+        ]
+      },
+      {
+        "title": "苹果 Home Collection 三款新配件开放订购",
+        "summary": "9to5Mac 12 月 5 日报道，三款新的 Apple Home Collection 配件现在可以下单。属于配件上新，不是系统或协议层面的重大更新。",
+        "source_url": "https://x.com/9to5mac/status/2128966959676981569",
+        "time": "2026-12-05T05:37:00+08:00",
+        "handle": "@9to5mac",
+        "impact": "关注苹果家庭配件的人可以去下单，智能家居协议和互联能力本身没有因此出现新的变化。",
+        "points": [
+          "三款新的 Apple Home Collection 配件现已开放订购",
+          "属于配件上新，不是系统或协议层面的重大更新"
+        ]
+      }
+    ]
+  }
+}

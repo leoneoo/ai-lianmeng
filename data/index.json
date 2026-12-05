@@ -1,7 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T18:26:38+08:00",
+  "updated_at": "2026-12-05T18:29:33+08:00",
   "editions": [
+    {
+      "id": "2026-12-05-1800",
+      "published_at": "2026-12-05T18:00:00+08:00",
+      "path": "data/2026/12/2026-12-05-1800.json",
+      "counts": {
+        "x_daily": 12,
+        "zh_topics": 6,
+        "en_topics": 0,
+        "oss_agent": 6,
+        "tech": 3,
+        "iot": 2
+      },
+      "headline": "Anthropic 公开预训练损失曲线，OpenAI 数学仓库更新待复核预印本"
+    },
     {
       "id": "2026-12-04-1800",
       "published_at": "2026-12-04T18:00:00+08:00",
