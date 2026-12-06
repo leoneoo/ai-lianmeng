@@ -1,0 +1,291 @@
+{
+  "id": "2026-12-06-1800",
+  "published_at": "2026-12-06T18:00:00+08:00",
+  "headline": "OpenAI 与 Anthropic 就部分加密算法的数学弱点发表联合声明",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "OpenAI 与 Anthropic 联合声明：测试未发布模型时发现部分互联网加密算法的数学弱点",
+        "summary": "OpenAI 和 Anthropic 于新加坡时间 12 月 6 日凌晨在官网和官方账号同步发布联合声明：近几个月，双方在测试尚未发布的模型时，各自发现保护互联网的部分加密算法在底层数学上存在弱点。声明写明，这些弱点一直存在，不影响 NIST 的后量子标准，对公众也不构成即时威胁；双方已向美国政府报告，并把自身系统迁到后量子方案的计划提前到 2027 年上半年，关键系统还会更早完成。两家公司表示不会公布具体方法和确切发现时间，同时收紧对最强模型的访问，并加强商用和内部模型防护。社区随后出现比官方文本更强的判断，那些说法未被这份声明证实。",
+        "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "time": "2026-12-06T01:21:26+08:00",
+        "handle": "@AnthropicAI",
+        "impact": "关心账户和通信安全的人应先看官方原文：需要加快向后量子方案迁移，但不要把未证实的「已经破解」说法当成事实。",
+        "points": [
+          "官方口径：弱点在数学层面，NIST 后量子标准不受影响，对公众没有即时威胁",
+          "双方把自身系统迁移提前到 2027 年上半年，并明确不公布方法",
+          "与上期已记录的「P=BQP 已被证明」传闻不是同一件事"
+        ]
+      },
+      {
+        "title": "谷歌称 Antigravity 周活达 500 万，已重置 Gemini 额度并升级远程智能体",
+        "summary": "9to5Google 报道，谷歌在 12 月 5 日宣布 Antigravity 周活用户达到 500 万，并在当天下午为所有用户重置了 Gemini 额度。同一周，远程智能体补上了并行云端团队、云沙箱终端、Git 审阅与推送、按仓库初始化、自定义技能、内置浏览器验证、80 多个插件和定时任务。SemiAnalysis 写道，Antigravity 里 Neon 的缓存未命中已从发布当周约占成本的 80% 降到约 40%，订阅用户用同一额度大约能多做 75% 的 Neon 工作；但这一修复在产品内，不在 API，他们经 API 跑的命中率仍约 86% 到 89%。500 万周活和额度重置为公司自报，成本数字来自第三方测算。",
+        "source_url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+        "time": "2026-12-06T09:32:00+08:00",
+        "handle": "@9to5Google",
+        "impact": "Antigravity 用户会先感受到额度重置和远程能力；走 Gemini API 的人不要默认已经享受到同样的缓存改善。",
+        "points": [
+          "谷歌自报 Antigravity 周活 500 万，并为所有用户重置 Gemini 额度",
+          "远程智能体新增多智能体并行、云端终端、Git 和定时任务等能力",
+          "第三方称缓存改善主要在 Antigravity，API 客户的命中率没有同步提高"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "马斯克：Colossus 2 将在约 30 天内把目前的供电规模再翻一倍",
+        "summary": "Epoch AI 将孟菲斯的 Colossus 2 列为目前跟踪到的、已投入运行的最大 AI 数据中心，IT 供电约 1246 兆瓦，高于其目录中亚马逊 New Carlisle 的 1037 兆瓦和 OpenAI Stargate Abilene 的 824 兆瓦。马斯克 12 月 6 日引用这一数字，称 Colossus 2 将在约 30 天内把「这个数字」再翻一倍。他同时说，对现阶段真正重要的是已经在线的 GB300，并提到大块、高质量网络的 GPU 租用价格在上涨，SpaceX 希望立刻租到推理算力，以便把尚未租出的产能更多用于训练。1246 兆瓦来自 Epoch AI，翻倍时间表是马斯克自报。",
+        "source_url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+        "time": "2026-12-06T17:27:10+08:00",
+        "handle": "@elonmusk",
+        "impact": "若按他说的兑现，短期训练产能会再上一个台阶，但仍要看实际并网和上架，而不是规划数字。",
+        "points": [
+          "Epoch AI 目录：Colossus 2 在运 IT 供电约 1246 兆瓦，暂列最大",
+          "马斯克自报：约 30 天内把这一规模再翻一倍",
+          "他还提到大块高质量 GPU 租用上涨，并希望租入推理算力"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Perplexity 自报：Teammates 上线一个月完成超 100 万次自动化",
+        "summary": "Perplexity 创始人 Aravind Srinivas 12 月 6 日写道：Teammates 上线一个月，已完成超过 100 万次自动化，约 13 万个 Teammate 在运行，近 7000 家企业机构在使用，机构数周环比约增 45%。他称 Teammates 已贡献公司基于信用额度收入的约 20%，这部分收入周环比约增 64%，并提到法律、合规、会计、广告和营销等岗位使用增长很快。以上数字均为公司自报。",
+        "source_url": "https://x.com/AravSrinivas/status/2129403924558049744",
+        "time": "2026-12-06T10:33:52+08:00",
+        "handle": "@AravSrinivas",
+        "impact": "说明工作代理已经开始贡献经常性收入，但增速和占比都是公司自报，还要看能否持续。",
+        "points": [
+          "自报一个月内完成超 100 万次自动化，约 13 万个 Teammate 在运行",
+          "近 7000 家企业在用，机构数周环比约增 45%",
+          "称已占信用额度收入约 20%，该部分收入周环比约增 64%"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "SemiAnalysis：语音智能体在真实客服任务上明显提高，全双工成为竞赛重点",
+        "summary": "SemiAnalysis 写道，2026 年语音智能体明显抬头，谷歌、OpenAI 和 xAI 在偏真实的客服任务上分数大致都翻了一倍，也有更多实验室已经或计划推出全双工模型。他们估计，目前最好的全双工模型大约能完成七成真实支持任务；多数系统仍是语音转写、模型再合成的级联，优化后也能在一秒内回应，但仍明显高于人类轮次之间约 200 毫秒的间隔。全双工按时间片处理，服务端要为整场通话保持状态，现有评测也往往把任务完成、对话节奏和音质拆开打分。这些对比来自该机构自己的观察。",
+        "source_url": "https://x.com/SemiAnalysis_/status/2129245523987112229",
+        "time": "2026-12-06T00:04:27+08:00",
+        "handle": "@SemiAnalysis_",
+        "impact": "语音助手要接近真人对话，关键已从「能不能答」转到能否稳定地全双工服务和评测。",
+        "points": [
+          "称谷歌、OpenAI 和 xAI 在真实客服类任务上的分数大致翻倍",
+          "最好的全双工模型大约能完成七成真实支持任务",
+          "服务端实时状态和综合评测仍是公开短板"
+        ]
+      },
+      {
+        "title": "观察者估算：过去半年的数学进展大约相当于以往 25 年",
+        "summary": "沃顿教授 Ethan Mollick 引用一项估算称，过去六个月的数学进展大约相当于以往 25 年，或 10 亿至 30 亿美元的数学家工作时间，并认为已经超过 Dario Amodei 所说的「Dario Line」。这是对公开成果节奏的观察性估算，不是实验室官方统计，也不能代替对某一篇证明的独立复核。",
+        "source_url": "https://x.com/emollick/status/2129448409635406039",
+        "time": "2026-12-06T13:30:38+08:00",
+        "handle": "@emollick",
+        "impact": "适合用来理解讨论气氛，不能当成某项数学结果已经被学界接受。",
+        "points": [
+          "估算过去半年数学进展约相当于以往 25 年或 10 亿至 30 亿美元人力",
+          "作者认为已超过 Dario Amodei 提出的科学加速节奏",
+          "这不是对单篇证明的复核，也不是官方统计"
+        ]
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "在 6GB 显卡或 16GB 内存的 Mac 上本地跑 Qwen4-35B-A3B",
+        "summary": "博主 Cheery 介绍开源本地推理引擎 Strata 的 0.2.26 更新：为 Qwen4-35B-A3B 提供独立引擎和三档量化包，并称在 6GB 显存电脑或 16GB 内存的 Mac 上也能启动。装完后可用一条命令接到 Claude Code、Codex CLI、OpenClaw 和 OpenCode。文中给出了各档体积和内存建议，具体数字以他的实测和项目说明为准。",
+        "source_url": "https://x.com/cheery9998/status/2129228534971503050",
+        "time": "2026-12-05T22:56:56+08:00",
+        "handle": "@cheery9998",
+        "impact": "想在消费级电脑上本地使用 Qwen4 的人，可以按他的分档和内存建议先做验证。",
+        "points": [
+          "Strata 0.2.26 为 Qwen4-35B-A3B 提供独立引擎和量化包",
+          "作者称 6GB 显卡或 16GB 内存 Mac 也可以启动",
+          "可连接到 Claude Code、Codex、OpenClaw 和 OpenCode"
+        ]
+      },
+      {
+        "title": "开源截图工具 Rockshot，作为 CleanShot X 的免费替代",
+        "summary": "向阳乔木介绍自己做的开源截图工具 Rockshot，说开发两天后自己用起来已比 CleanShot X 顺手，并加了图表 OCR，截屏后可粘贴成飞书、Excel 或 Markdown 表格。他提醒第一版还粗糙，欢迎报错。少数派同日也介绍了同类开源替代 OhMyShot。",
+        "source_url": "https://x.com/vista8/status/2129425732103462986",
+        "time": "2026-12-06T12:00:32+08:00",
+        "handle": "@vista8",
+        "impact": "如果主要需求是截图、标注和表格识别，可以先看这款开源替代，而不必立刻续费。",
+        "points": [
+          "开源截图工具 Rockshot，作者自称两天后已比 CleanShot 顺手",
+          "新增图表 OCR，可粘贴为飞书、Excel 或 Markdown 表格",
+          "第一版仍可能有缺陷，适合先试用再替换付费工具"
+        ]
+      },
+      {
+        "title": "LangChain 创始人：工单系统对 Agent 依然很有用",
+        "summary": "meng shao 转述 LangChain 创始人 Harrison Chase 的观点：工单系统听起来老派，却适合处理人和 Agent、以及 Agent 之间的协作。它尤其有助于评测与规格、长程状态，以及异步的人在回路，这些正是当前 Agent 工程里比较难的部分。",
+        "source_url": "https://x.com/shao__meng/status/2129398675290173832",
+        "time": "2026-12-06T10:13:01+08:00",
+        "handle": "@shao__meng",
+        "impact": "已经在团队里跑 Agent 的人，可以把工单重新看成协作和评测的容器，而不只是客服工具。",
+        "points": [
+          "工单可作为人与 Agent、以及 Agent 之间的共同工作界面",
+          "有助于处理评测规格、长程状态和异步人工确认",
+          "这是工程方法讨论，不是新的开源发布"
+        ]
+      },
+      {
+        "title": "推荐 Anthropic 两篇 AI 原生软件生命周期文章",
+        "summary": "宝玉推荐 Anthropic 的《The AI-native SDLC playbook》和《How Anthropic secures its AI-native software development lifecycle》。他认为，这家公司在历史包袱较少的条件下，总结了一批可对照的工程做法，尤其是安全边界和发布卡点，值得做 AI 原生开发的团队对照阅读。",
+        "source_url": "https://x.com/dotey/status/2129327785533444505",
+        "time": "2026-12-06T05:31:19+08:00",
+        "handle": "@dotey",
+        "impact": "想把编码智能体纳入正式研发流程的团队，可以直接对照这两篇来补安全和发布环节。",
+        "points": [
+          "两篇文章分别讲 AI 原生软件生命周期和安全卡点",
+          "内容来自 Anthropic 自己的工程实践总结",
+          "适合对照自己团队的评审、权限和发布流程"
+        ]
+      },
+      {
+        "title": "Claude 在日本线上黑客松的两个得奖项目",
+        "summary": "Gorden Sun 介绍 Claude 在日本举办的线上黑客松。第一名 Backfull 把货运公司一线记录和日本物流统计结合起来，帮中小车队找回程空驶的证据并生成协商文书；第二名面向行政书士，整理 47 个都道府县在产业废弃物许可上的不同材料要求。都是很具体的行业落地例子。",
+        "source_url": "https://x.com/Gorden_Sun/status/2129162228947677517",
+        "time": "2026-12-05T18:33:27+08:00",
+        "handle": "@Gorden_Sun",
+        "impact": "看这类比赛时，更值得注意的是它解决了哪一个可核验的业务步骤，而不只是技术栈。",
+        "points": [
+          "第一名帮助货运公司用数据证明回程空驶并生成协商文书",
+          "第二名整理日本 47 个都道府县不同的许可材料要求",
+          "展示的是行业流程里的具体痛点，而不是通用聊天演示"
+        ]
+      },
+      {
+        "title": "Kami V1.21：给 AI 写的文字配上社交卡片模板",
+        "summary": "开源工具作者 Tw93 发布 Kami V1.21。新版本内置面向 X 和 Instagram 的 3:4 社交卡片，支持 5 种语言和 8 种纸张风格，并保留原文措辞。工具本身免费开源。",
+        "source_url": "https://x.com/HiTw93/status/2129217980961538195",
+        "time": "2026-12-05T22:15:00+08:00",
+        "handle": "@HiTw93",
+        "impact": "经常要用 AI 写完再发社交平台的人，可以少做一步单独排版。",
+        "points": [
+          "V1.21 内置 X 和 Instagram 用的 3:4 社交卡片",
+          "支持 5 种语言和 8 种纸张风格，并保留原文",
+          "免费开源，适合把模型草稿直接做成可发布图片"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "OpenClaw 发布扩展稳定版 v2026.10.35，腾讯加入基金会捐赠方",
+        "summary": "OpenClaw 推出面向网关的扩展稳定版 v2026.10.35，官方把它称为接近长期支持的通道：以 2026 年 10 月底的代码为底，加上安全、可靠性和性能修复，以及新模型支持，包含核心 npm 包和网关 Docker 镜像，不含原生应用。官方随后感谢腾讯加入 OpenClaw Foundation 的捐赠名单。",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35",
+        "time": "2026-12-06T08:11:19+08:00",
+        "handle": "@openclaw",
+        "impact": "更看重稳定和安全补丁、而不是最新功能的网关用户，可以优先看这条长期支持通道。",
+        "points": [
+          "extended-stable 以 10 月底代码为底，并打上安全和稳定性修复",
+          "提供 npm 包和网关 Docker 镜像，不含原生应用",
+          "腾讯被列为 OpenClaw Foundation 的捐赠方之一"
+        ]
+      },
+      {
+        "title": "DeepSeek Harness v0.2.3-alpha.4：实验性远程环境和会话续跑插件",
+        "summary": "DeepSeek Harness 发布 v0.2.3-alpha.4。这个预发布版本新增实验性 Environment 插件，可经 SSH 让文件、搜索和 Shell 等工具在远端主机上按沙箱策略运行；另有会话续跑插件，重启后可自动或确认后继续被打断的会话。版本仍是 alpha，功能和稳定性要以正式版为准。",
+        "source_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+        "time": "2026-12-05T22:16:33+08:00",
+        "impact": "已经在用 DeepSeek Harness 的人可以试用远程执行和续跑，新用户最好等正式版。",
+        "points": [
+          "新增实验性远程环境插件，可按沙箱策略在 SSH 主机上跑工具",
+          "会话续跑插件可在重启后继续被打断的任务",
+          "当前仍是 alpha，不适合当成稳定生产版本"
+        ]
+      },
+      {
+        "title": "Strata 今日仍在 GitHub 热榜前列：把大模型在消费级设备上跑起来",
+        "summary": "开源项目 Niko1221/Strata 本日仍出现在 GitHub 热榜前列，今日约 800 星，累计约 5.2 万星。它的定位是在 Windows、Linux 和 Mac 上一键安装，并声称支持英特尔、AMD、英伟达和苹果硬件。中文博主栏另有针对 Qwen4-35B-A3B 的本地用法说明。",
+        "source_url": "https://github.com/Niko1221/Strata",
+        "time": "2026-12-06T05:13:44+08:00",
+        "impact": "如果近期想在自己电脑上本地跑大模型，可以把 Strata 列入候选，再用实测核对内存和兼容性。",
+        "points": [
+          "今日 GitHub 热榜约 800 星，累计约 5.2 万星",
+          "定位是消费级设备上一键安装并运行大模型",
+          "声称支持英特尔、AMD、英伟达和苹果硬件"
+        ]
+      },
+      {
+        "title": "SemiAnalysis：vLLM 六周内将 DeepSeek V4.1 Flash 在 GB300 上的长上下文推理提高约 1.7 倍",
+        "summary": "SemiAnalysis 写道，vLLM 在六周内把 DeepSeek V4.1 Flash 在 GB300 NVL72 上、面向智能体长上下文负载的推理性能提高了约 1.7 倍，并点名 Inferact 与 NVIDIA CentML 等贡献者。这是第三方测试结果，不是官方基准声明。",
+        "source_url": "https://x.com/SemiAnalysis_/status/2129411529778798984",
+        "time": "2026-12-06T11:04:05+08:00",
+        "handle": "@SemiAnalysis_",
+        "impact": "在 GB300 上部署 DeepSeek 的团队，可以把 vLLM 近期优化当成一项值得复核的加速来源。",
+        "points": [
+          "测试场景是 GB300 NVL72 上的智能体长上下文推理",
+          "称六周内性能约提升 1.7 倍",
+          "数字来自 SemiAnalysis，不是官方跑分"
+        ]
+      },
+      {
+        "title": "Nous Research：有非官方 Hermes 应用将从 App Store 下架",
+        "summary": "Nous Research 官方账号回应称，某款 Hermes 相关应用不是官方应用，将很快从 App Store 移除。若要安装 Hermes 客户端，应以官网和官方仓库为准，避免下载来源不明的第三方套壳。",
+        "source_url": "https://x.com/NousResearch/status/2129292278007242888",
+        "time": "2026-12-06T03:10:14+08:00",
+        "handle": "@NousResearch",
+        "impact": "已经或准备在手机上用 Hermes 的人，应先核对官方来源，避免把账号或密钥交给不明应用。",
+        "points": [
+          "官方明确有第三方 Hermes 应用并非正版",
+          "该应用将很快从 App Store 下架",
+          "安装请走官网或官方仓库，不要轻信商店里的同名应用"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "苹果钱包驾照将登陆更多美国州",
+        "summary": "MacRumors 报道，Apple Wallet 中的驾照和州身份证件将扩展到更多美国州。具体开放名单和生效时间以原文和各州交通部门公布为准。",
+        "source_url": "https://x.com/MacRumors/status/2129256036599255410",
+        "time": "2026-12-06T00:46:13+08:00",
+        "handle": "@MacRumors",
+        "impact": "在美国、并已关注钱包证件的人，可以对照自己所在州是否已在扩展名单里。",
+        "points": [
+          "Apple Wallet 驾照和州身份证件将扩展到更多州",
+          "这是地区可用性更新，不是新的钱包产品",
+          "具体名单和生效时间需看原文和各州说明"
+        ]
+      },
+      {
+        "title": "Gurman 提醒：走红的 250 美元 Noord iPhone Duo 键盘壳真实性存疑",
+        "summary": "彭博社记者马克·古尔曼对一款在 Instagram 走红、售价 250 美元的 Noord iPhone Duo 键盘触控板壳提出质疑。他指出 iOS 没有触控板支持、网站邮箱会退信，也找不到公司负责人或员工，并建议在有更多证据前保持怀疑。目前这仍是未证实的产品，不建议先付款。",
+        "source_url": "https://x.com/markgurman/status/2129351925426716863",
+        "time": "2026-12-06T07:07:15+08:00",
+        "handle": "@markgurman",
+        "impact": "看到这类预售配件时先核对公司和售后信息，避免把钱打给无法证实的商家。",
+        "points": [
+          "走红配件售价 250 美元，宣称是 iPhone Duo 键盘触控板壳",
+          "古尔曼指出系统不支持、邮箱退信、公司信息缺失等疑点",
+          "在有更多证据前，应视为未证实产品"
+        ],
+        "tag": "传闻"
+      },
+      {
+        "title": "Android 18 测试节奏调整：更新更勤，平台稳定里程碑提前",
+        "summary": "Android Authority 写道，谷歌不只是提前开始 Android 18 测试，还在调整 Beta 的更新频率，并把 Platform Stability 里程碑提前。这是对上期已报道的 Android 18 Beta 1 的补充，不是正式版发布。",
+        "source_url": "https://x.com/AndroidAuth/status/2129426383973827006",
+        "time": "2026-12-06T12:03:07+08:00",
+        "handle": "@AndroidAuth",
+        "impact": "应用开发者需要更早按稳定接口来适配，测试机用户也会更频繁地收到 Beta。",
+        "points": [
+          "Android 18 的 Beta 更新频率将提高",
+          "Platform Stability 里程碑计划提前",
+          "这是测试安排变化，不是正式系统发布"
+        ]
+      }
+    ],
+    "iot": [
+      {
+        "title": "Syncthing 发布 v2.2.0-rc.1：预览版补充浏览认证和版本保留上限",
+        "summary": "Syncthing 发布 v2.2.0-rc.1，这是预发布候选，正式版尚未出。更新包括：远程设备上的无效文件不再被当作「可用」；syncthing browse 支持魔术令牌认证；回收站和简单版本器可配置最大体积。适合先在测试环境验证，不建议把预览版直接当作生产升级。",
+        "source_url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0-rc.1",
+        "time": "2026-12-06T17:49:14+08:00",
+        "impact": "已经在用 Syncthing 做同步和版本保留的人，可以先看预览版的认证和空间上限是否解决自己的痛点。",
+        "points": [
+          "预发布候选，正式 2.2.0 尚未推出",
+          "browse 增加令牌认证，版本保留可设最大体积",
+          "修复远程无效文件仍显示为可用的问题"
+        ]
+      }
+    ]
+  }
+}

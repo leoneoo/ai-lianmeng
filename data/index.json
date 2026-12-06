@@ -1,7 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:29:33+08:00",
+  "updated_at": "2026-12-06T18:20:02+08:00",
   "editions": [
+    {
+      "id": "2026-12-06-1800",
+      "published_at": "2026-12-06T18:00:00+08:00",
+      "path": "data/2026/12/2026-12-06-1800.json",
+      "counts": {
+        "x_daily": 6,
+        "zh_topics": 6,
+        "en_topics": 0,
+        "oss_agent": 5,
+        "tech": 3,
+        "iot": 1
+      },
+      "headline": "OpenAI 与 Anthropic 就部分加密算法的数学弱点发表联合声明"
+    },
     {
       "id": "2026-12-05-1800",
       "published_at": "2026-12-05T18:00:00+08:00",
