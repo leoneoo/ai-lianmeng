@@ -1,0 +1,324 @@
+{
+  "id": "2026-12-08-1800",
+  "published_at": "2026-12-08T18:00:00+08:00",
+  "headline": "Anthropic 数学家称用 Claude 得到 abc 猜想等数论结果，证明尚未公开",
+  "sections": {
+    "x_daily": [
+      {
+        "title": "Anthropic 数学家 Levent Alpöge 称用 Claude 得到 abc 猜想等一批数论结果，证明尚未公开",
+        "summary": "12 月 8 日 7:21（新加坡时间），Anthropic 数学家 Levent Alpöge 在 X 发帖，称在广义黎曼猜想（GRH）之后几天，他和一位暂不具名的同事「大量使用 Claude」得到了一批数论结果。他列出 8 项，包括数域上的 abc 猜想、有效版本的 Roth 定理和 Mordell 定理、Vojta 猜想、混合志村簇上有效的 Zilber-Pink，以及扩展黎曼猜想（ERH）等的一个新证明。他说关键是找到了「正确的定义」，并附了一个只有陈述、没有证明的压缩包，写明完整内容「很快会公开」。这是作者本人的声明，证明尚未公开，也还没有独立核验。",
+        "source_url": "https://x.com/__alpoge__/status/2130080183470411888",
+        "time": "2026-12-08T07:21:05+08:00",
+        "handle": "@__alpoge__",
+        "impact": "在完整证明和同行复核出来之前，只能当作待验证的声明；若成立，AI 参与数学研究的分量会再上一个台阶。",
+        "points": [
+          "列出 8 项结果，包括 abc 猜想、有效 Roth、有效 Mordell、Vojta 等",
+          "称与一位暂不具名同事「大量使用 Claude」得到",
+          "附带的压缩包只有陈述，完整证明「很快会公开」",
+          "Ethan Mollick：若成立，将解决数论许多最大的开放问题"
+        ],
+        "tag": "未证实"
+      },
+      {
+        "title": "阿里发布视频生成模型 HappyWan，单次最长生成 45 秒",
+        "summary": "阿里巴巴 12 月 8 日凌晨发布视频生成模型 HappyWan，由通义万相（Wan）和 HappyHorse 两条视频线整合而成；Runway 页面称它的预发布名是 Wan 4.0。官方介绍，模型单次可原生生成最长 45 秒、带同步音频的视频，一次最多接收 70 个参考素材（50 张图片、10 段视频、10 段音频），支持按时间戳修改指定片段，覆盖数十种语言和方言。「全球最长」「业内最多」是官方自报口径。IT之家报道，API 价格最低每秒 0.3 元；Runway 和字节旗下的即梦同日接入。",
+        "source_url": "https://github.com/AlibabaCloud-Official/HappyWan",
+        "time": "2026-12-08T00:00:47+08:00",
+        "impact": "单次时长和参考素材数量的提升，让广告、短剧这类需要完整段落的视频更可能一次成片，画面一致性仍要看实际效果。",
+        "points": [
+          "单次原生生成最长 45 秒，带同步音频（官方自报「全球最长」）",
+          "最多 70 个参考素材：50 图、10 视频、10 音频",
+          "支持按时间戳修改指定片段，覆盖数十种语言和方言",
+          "API 最低每秒 0.3 元（IT之家）；Runway、即梦同日接入"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Cohere 发布开放权重语音识别模型 Transcribe 2.0，新增 450M 的 Nano 版",
+        "summary": "Cohere 12 月 7 日发布 Transcribe 2.0 和 Transcribe 2 Nano，均为开放权重，采用 Apache 2.0 许可，参数量分别为 20 亿和 4.5 亿，支持 14 种语言，包括中文（普通话）、英语、日语、韩语和阿拉伯语等。新能力包括模型自带的词级时间戳（不需要另外部署对齐模型）、自动识别语种，以及逐字和去掉口头禅两种转写模式。Cohere 称 Transcribe 2 是他们评测过的最准确的开放权重语音识别模型，这是官方自报。vLLM 同日宣布首日支持。",
+        "source_url": "https://cohere.com/blog/transcribe-2",
+        "time": "2026-12-07T22:31:24+08:00",
+        "handle": "@cohere",
+        "impact": "许可宽松、体量分两档，做本地转写、会议记录和字幕的开发者多了一个可以自己部署的选择。",
+        "points": [
+          "两个尺寸：2B 的 Transcribe 2 和 450M 的 Nano，Apache 2.0",
+          "14 种语言，含中文（普通话）",
+          "词级时间戳、自动识别语种、逐字/干净两种转写",
+          "vLLM 同日宣布首日支持"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "Perplexity 称智能体已承担公司几乎全部日常安全运营，关键动作仍需人工批准",
+        "summary": "Perplexity 12 月 7 日发文介绍，公司的告警分诊、PR 安全审查、漏洞赏金验证、持续渗透测试和修复准备，现在几乎都由智能体完成，隔离设备这类有后果的动作保留人工批准。公司给出的目标之一是平均分诊时间低于 5 分钟，并说明这是努力方向，不是已经达到的水平。",
+        "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+        "time": "2026-12-08T05:37:58+08:00",
+        "handle": "@perplexity_ai",
+        "impact": "安全团队可以参考这种「智能体先调查、人来批准关键动作」的分工，但效果要看各家自己的告警量和审批流程。",
+        "points": [
+          "覆盖告警分诊、PR 安全审查、漏洞赏金验证、持续渗透测试",
+          "隔离设备等有后果的动作需人工批准",
+          "目标：平均分诊时间低于 5 分钟（尚未达到）"
+        ]
+      },
+      {
+        "title": "OpenAI 为 Codex 推出 Capture 插件，可录制并剪辑 PR 演示视频",
+        "summary": "OpenAI 开发者账号 12 月 8 日宣布 Capture 插件：Codex 可以操作应用、录下运行画面，再剪成演示视频或前后对比截图，附到 GitHub PR 或 GitLab MR 上，审阅者不用检出分支也能看到改动。在 Codex 的 Plugins 面板安装后，在对话里 @Capture 并描述要展示的内容即可；打开带可见改动的 PR 后，Codex 也可能主动提议录制。帮助文档提醒，录屏可能拍到凭据或个人数据，上传前应先在本地完整看一遍；企业工作区需要管理员先开放插件。",
+        "source_url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+        "time": "2026-12-08T04:27:12+08:00",
+        "handle": "@OpenAIDevs",
+        "impact": "代码审阅者可以更快看懂界面和交互上的改动，但录屏是在真实机器上录的，分享前要确认没有泄露敏感信息。",
+        "points": [
+          "录制应用运行画面，剪成演示视频或前后对比截图",
+          "可附到 GitHub PR 或 GitLab MR",
+          "企业工作区需管理员先开放",
+          "官方提醒上传前检查录屏中的凭据和个人数据"
+        ]
+      },
+      {
+        "title": "蚂蚁百灵开源 Ling-3.2-flash：560B 多模态 MoE，100 万 token 上下文",
+        "summary": "蚂蚁百灵宣布开源 Ling-3.2-flash，这是原生多模态 MoE 模型，总参数 5600 亿、每个 token 激活 250 亿，上下文 100 万 token，MIT 许可。官方称其在 Artificial Analysis 智能指数 v5.0.2 上得 33 分，比上一版 Ling-3.1-flash 高 3 分，属于官方自报。vLLM 和 SGLang 都宣布首日支持，可以把图片和视频放进同一次对话。模型权重在 Hugging Face 上的创建时间是 12 月 7 日上午（新加坡时间），官方 X 公告在 12 月 8 日 0:58。",
+        "source_url": "https://x.com/AntLingAGI/status/2129983905034100982",
+        "time": "2026-12-08T00:58:00+08:00",
+        "handle": "@AntLingAGI",
+        "impact": "需要长上下文和多模态输入的开发者，多了一个可以自行部署的大型开放权重模型，实际能力还要看独立评测。",
+        "points": [
+          "560B 总参数、25B 激活，100 万 token 上下文",
+          "原生多模态：文本、图片、视频输入",
+          "MIT 许可；vLLM、SGLang 首日支持",
+          "官方自报：AA 智能指数 33 分，比上一版高 3 分"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "生数科技开源 Vidu S3：实时数字人和实时视频编辑",
+        "summary": "生数科技开源 Vidu S3，包含实时数字人 Avatar 和实时视频编辑 Editing 两类模型，各有 Pro 和 Mini 两种主干以及对应的精修模块。Avatar 可以让一张人像对口型、做动作，也能按语音指示拿起道具；Editing 可以用文字、参考图实时改摄像头画面或已录视频里的人物着装、道具或环境。官方称可在多张消费级 GPU 上实时输出 1080p。仓库采用 Vidu S3 社区模型许可，vLLM-Omni 宣布首日支持。",
+        "source_url": "https://github.com/shengshu-ai/Vidu-S3",
+        "time": "2026-12-07T20:41:56+08:00",
+        "impact": "想自建实时数字人或实时视频编辑的团队可以试用，商用前要先看清社区模型许可的条款。",
+        "points": [
+          "Avatar 实时数字人、Editing 实时视频编辑两类模型",
+          "各有 Pro（MoE）和 Mini（稠密）两种主干",
+          "官方称多张消费级 GPU 可实时输出 1080p",
+          "Vidu S3 社区模型许可；vLLM-Omni 首日支持"
+        ]
+      },
+      {
+        "title": "SemiAnalysis 梳理「循环 Transformer」：同一模块对每个 token 多次运行",
+        "summary": "SemiAnalysis 发帖梳理「循环 Transformer」：模型不再堆更多层、增加参数，而是让同一个模块对每个 token 运行多次。它点名 Thinking Machines 的 Inkling 2 Mini 和智谱的 GLM-5.4 已经采用了这种做法。这是第三方评论，不是两家的新发布，具体效果要看模型各自的技术报告。",
+        "source_url": "https://x.com/SemiAnalysis_/status/2130154584865698083",
+        "time": "2026-12-08T12:16:44+08:00",
+        "handle": "@SemiAnalysis_",
+        "impact": "关注模型架构的读者可以把「循环」当作一条观察线，看后续模型是否普遍采用。",
+        "points": [
+          "循环 Transformer：同一模块对每个 token 多次运行",
+          "点名 Inkling 2 Mini 与 GLM-5.4",
+          "第三方评论，不是新发布"
+        ]
+      }
+    ],
+    "zh_topics": [
+      {
+        "title": "Shipkey 1.0 上架：云端 Agent 不直接持有长期密钥",
+        "summary": "郭宇发布今年第 26 款 App Shipkey 1.0。他把开发全面搬到云端 Claude Projects 和 Codex Cloud 后，最麻烦的是密钥：每个云环境都要配一遍，长期有效的 key 放进自己管不了的沙盒，一次提示注入或一个有问题的依赖就可能泄露。Shipkey 的做法是云环境里不放任何 key，真 key 只放在用户自己 Cloudflare 账户里的网关；新环境运行同一份启动脚本申请权限，拿到的是几小时后过期的令牌，每次授权都要用 passkey 签名。权限按绿、黄、红标风险。MIT 开源，不需要 Shipkey 账号，Claude Code、Codex、Cursor、Gemini CLI 都有插件。",
+        "source_url": "https://x.com/turingou/status/2130216217697042522",
+        "time": "2026-12-08T16:21:38+08:00",
+        "handle": "@turingou",
+        "impact": "在多个云端开发环境里跑 Agent 的人，可以用它减少长期密钥散落和泄露的风险。",
+        "points": [
+          "云环境不放 key，真 key 只在自己的 Cloudflare 网关",
+          "新环境拿到几小时后过期的令牌",
+          "每次授权用 passkey 签名，权限按绿黄红标风险",
+          "MIT 开源，支持 Claude Code、Codex、Cursor、Gemini CLI"
+        ]
+      },
+      {
+        "title": "本地知识库检索，宝玉推荐 EmbeddingGemma 2",
+        "summary": "有人想在 Mac 上做一个纯本地知识库，输入几个关键词就能找出自己的文档、网站链接和资料，但试了几个开源方案，发现 Mac 性能带不动。宝玉推荐 Google 的 EmbeddingGemma 2，理由是速度快、支持多模态、资源消耗不大，普通 Mac 就能跑。这是他的个人推荐，帖子里没有附测试数据。",
+        "source_url": "https://x.com/dotey/status/2130185003959021891",
+        "time": "2026-12-08T14:17:36+08:00",
+        "handle": "@dotey",
+        "impact": "想在普通 Mac 上搭本地知识库的人，可以把它列入候选，再按自己的资料量实测。",
+        "points": [
+          "面向 Mac 上的纯本地知识库检索",
+          "推荐理由：速度快、支持多模态、资源消耗小",
+          "个人推荐，未附测试数据"
+        ]
+      },
+      {
+        "title": "让 Agent 优化本机 Rust 编译占用的四步提示词",
+        "summary": "Tw93 调试本地几个 Rust 项目的磁盘占用和编译效率，称单个项目 target 体积降了近 40%，本机总缓存从 32 GB 压到 17 GB，改完代码热跑一次 cargo check 仍控制在 0.5 秒到 2 秒多。他公开了完整提示词：第一步只读体检，不改文件；第二步按单项目或多项目、多 worktree 场景给出改动清单，等确认后再执行；第三步列出安全约束，例如不要在全局 cargo 配置里写 split-debuginfo、清理缓存前先列出路径和预计释放空间；第四步跑 cargo check 和核心测试，对比前后数字。",
+        "source_url": "https://x.com/HiTw93/status/2130222511497638093",
+        "time": "2026-12-08T16:46:39+08:00",
+        "handle": "@HiTw93",
+        "impact": "本地有多个 Rust 项目、磁盘吃紧的开发者，可以把这段提示词交给 Agent 先做体检，再决定要不要改。",
+        "points": [
+          "自述：单项目 target 降近 40%，总缓存 32 GB→17 GB",
+          "四步：只读体检→改动清单→安全约束→验证对比",
+          "先给清单等确认，清理前先列出路径"
+        ]
+      },
+      {
+        "title": "Google 开源 Elephant-Goldfish 插件：带着上下文写规格，不带记忆做评审",
+        "summary": "meng shao 介绍 Google 开源的 Elephant-Goldfish Model（EGM），这是一套给编程 Agent 用的插件，把规格驱动开发做成可安装的 Skills 和评审人格。「大象」带着项目上下文写设计规格，「金鱼」在没有对话记忆的情况下做多阶段评审，口号是 Design with an elephant. Review with a goldfish. 这样写规格的一方掌握全局，评审的一方不会被前面的讨论带着走。",
+        "source_url": "https://x.com/shao__meng/status/2130110455905648913",
+        "time": "2026-12-08T09:21:22+08:00",
+        "handle": "@shao__meng",
+        "impact": "用编程 Agent 做规格驱动开发的团队，可以参考这种把写作和评审分开的做法。",
+        "points": [
+          "给编程 Agent 用的插件，Skills 加评审人格",
+          "「大象」带上下文写设计规格",
+          "「金鱼」无对话记忆做多阶段评审"
+        ]
+      },
+      {
+        "title": "新 Skill /prune-tests：用变异测试精简测试集",
+        "summary": "陈成发布 sorrycc/skills 里的新 Skill /prune-tests，用来把测试集缩到仍能发现当前所有缺陷的最小集合。它让每个测试对每个变异体运行一遍，保留那些独自发现了某个缺陷的测试，删掉其余的，目标是测试数量和运行时间都降到十分之一。他说自己项目里当天下午删掉了 40% 的测试用例，这是作者自述。",
+        "source_url": "https://x.com/chenchengpro/status/2130241141488693370",
+        "time": "2026-12-08T18:00:40+08:00",
+        "handle": "@chenchengpro",
+        "impact": "测试集越跑越慢的项目可以用它找出重复测试，但删之前最好确认关键路径仍有覆盖。",
+        "points": [
+          "每个测试对每个变异体运行，保留独有发现缺陷的测试",
+          "目标：测试数量和运行时间降到十分之一",
+          "作者自述：自己项目删掉 40% 测试用例"
+        ]
+      }
+    ],
+    "oss_agent": [
+      {
+        "title": "OpenClaw 推出 Advisor：后台分叉会话，定期检查长任务是否跑偏",
+        "summary": "OpenClaw 官方介绍新功能 Advisor：长时间运行的 Agent 在没人看管时容易偏离方向，人们往往在它耗掉大量时间和 token 之后才发现。Advisor 会在后台分叉当前会话做自检，发现偏航就把 Agent 拉回正轨。开发者 @obviyus 称它每 20 分钟检查一次，每次发一条简短纠正。目前窗口内 OpenClaw 只发了 v2026.12.6 的 beta 版，上一个正式版 v2026.12.4 已在上期介绍。",
+        "source_url": "https://x.com/openclaw/status/2130143852715806732",
+        "time": "2026-12-08T11:34:05+08:00",
+        "handle": "@openclaw",
+        "impact": "让 Agent 长时间自己跑任务的人，可以用它减少跑偏后浪费的时间和 token。",
+        "points": [
+          "后台分叉会话做自检，发现偏航发一条纠正",
+          "开发者称每 20 分钟检查一次",
+          "窗口内只有 v2026.12.6 beta"
+        ]
+      },
+      {
+        "title": "Claude Code v2.1.339：新增 Haiku 5.5，提示 auto mode 内置安全检查即将结束",
+        "summary": "Claude Code 发布 v2.1.339，在 Bedrock、Vertex 和 Foundry 的 /model 中加入 Haiku 5.5；Code Mode 加入 Remote Control、/background 和 /fork。发行说明还提示：对于直连 Anthropic 或经网关连接、又没有服务端替代检查的会话，auto mode 的内置安全检查即将结束，并说明 hooks 修改工具输入的行为会随之变化。另外，会话换了账号或组织继续时，终端会先提示；Remote Control 默认开启前也会先在终端询问。",
+        "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+        "time": "2026-12-08T05:23:46+08:00",
+        "impact": "在 auto mode 下依赖内置安全检查的团队，需要看清这一变化，并确认是否有服务端替代检查。",
+        "points": [
+          "Bedrock、Vertex、Foundry 的 /model 加入 Haiku 5.5",
+          "Code Mode 加入 Remote Control、/background、/fork",
+          "提示 auto mode 内置安全检查即将结束",
+          "换账号继续会话、默认开启 Remote Control 前先提示"
+        ]
+      },
+      {
+        "title": "OpenCode v2.4.6：Gemini 原生接口可直接读音视频，企业可禁用远程配对",
+        "summary": "OpenCode 发布 v2.4.6。在 Gemini 原生接口路线上，read 工具可以直接读取 15 种音视频格式。当提供方拒绝过多附件或过大的请求时，会话会自动删减较早的内嵌媒体再尝试。新增企业托管策略，管理员可以关闭服务配对、非本机请求和远程隧道，同时保留本地访问。",
+        "source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+        "time": "2026-12-08T14:21:40+08:00",
+        "impact": "用 Gemini 处理音视频素材的开发者可以直接在 OpenCode 里读取文件，企业管理员也能收紧远程访问。",
+        "points": [
+          "Gemini 原生路线可直接读取 15 种音视频格式",
+          "附件过多或请求过大时自动删减内嵌媒体",
+          "企业可禁用远程配对和远程隧道，保留本地访问"
+        ]
+      },
+      {
+        "title": "vLLM Sleep 博客：休眠推理引擎只占 3 MiB 显存",
+        "summary": "vLLM 发布博客，介绍与 NVIDIA、阿里云合作改进的休眠功能。在推理和训练共用 GPU 的强化学习里，休眠的推理引擎留下的显存，训练阶段就用不了。改进后，在 DeepSeek-V4.1-Flash 上这部分显存从每卡 16,730 MiB 降到 3 MiB，准确率不变。模型即服务场景下，空闲模型也可以休眠，把显存让给别的模型，唤醒时不用冷启动。数字为官方自报。",
+        "source_url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+        "time": "2026-12-07T23:55:00+08:00",
+        "handle": "@vllm_project",
+        "impact": "做强化学习训练或在一张卡上轮流跑多个模型的团队，可以把更多显存留给真正在计算的部分。",
+        "points": [
+          "休眠推理引擎占用显存：每卡 16,730 MiB→3 MiB（官方自报）",
+          "在 DeepSeek-V4.1-Flash 上测得，准确率不变",
+          "适合共用 GPU 的强化学习和模型即服务"
+        ],
+        "tag": "自报"
+      },
+      {
+        "title": "GitHub 热榜：magnitudedev/magnitude 把模型分散到显存、内存和 SSD",
+        "summary": "magnitudedev/magnitude 今日 GitHub 总榜约 1,026 星，累计约 12,296 星，Apache 2.0 许可。它是一个开源推理引擎，把模型分散到 GPU、内存和 SSD 上运行，让普通 Mac 和 PC 也能跑较大的模型，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。数字取自今日热榜页面。",
+        "source_url": "https://github.com/magnitudedev/magnitude",
+        "time": "2026-12-08T18:00:00+08:00",
+        "impact": "显存不够、又想在本地跑较大模型的个人用户，可以关注这类跨存储层级的推理引擎。",
+        "points": [
+          "今日总榜约 1,026 星，累计约 12,296 星",
+          "把模型分散到 GPU、内存和 SSD",
+          "支持多种硬件或纯 CPU，Apache 2.0"
+        ]
+      },
+      {
+        "title": "GitHub 热榜：i-have-adhd Skill 让编程 Agent 先给结论",
+        "summary": "ayghri/i-have-adhd 今日 GitHub Python 热榜约 337 星，累计约 65,386 星，MIT 许可。它是一个 Skill，用来避免编程 Agent 把答案埋在长篇输出里，让回复更直接，适合注意力容易分散的读者。数字取自今日热榜页面。",
+        "source_url": "https://github.com/ayghri/i-have-adhd",
+        "time": "2026-12-08T18:00:00+08:00",
+        "impact": "觉得编程 Agent 回复太长、找不到重点的人，可以试试用这类 Skill 约束输出格式。",
+        "points": [
+          "今日 Python 热榜约 337 星，累计约 65,386 星",
+          "Skill：让编程 Agent 不把答案埋在长输出里",
+          "MIT 许可"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Meta 的 Muse AI 智能体接入 CarPlay",
+        "summary": "MacRumors 报道，Meta 为 Muse AI 应用加入 CarPlay 集成，Muse 用户可以通过车机系统与这个 AI 智能体对话。对话会从 iPhone 同步到 CarPlay 界面，可以新建对话，也可以继续已有对话。Muse 能免手操作回答问题，但不能控制车辆或 iPhone 功能；由于不支持第三方唤醒词，需要先在 CarPlay 界面里打开 Muse 应用。",
+        "source_url": "https://x.com/MacRumors/status/2130101348255551821",
+        "time": "2026-12-08T08:45:11+08:00",
+        "handle": "@MacRumors",
+        "impact": "开车时想用语音问 AI 的 iPhone 用户多了一个选择，但目前只能问答，不能用它控制车或手机。",
+        "points": [
+          "Muse 对话在 iPhone 与 CarPlay 之间同步",
+          "可新建或继续对话",
+          "不能控制车辆或 iPhone 功能，不支持第三方唤醒词"
+        ]
+      },
+      {
+        "title": "谷歌正式停止 Pixel 6 和 Pixel 6 Pro 的软件更新",
+        "summary": "9to5Google 报道，在发布五年多之后，谷歌在最后一次更新后正式结束 Pixel 6 和 Pixel 6 Pro 的软件更新。仍在使用这两款手机的人，之后不会再收到系统或安全更新。",
+        "source_url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/",
+        "time": "2026-12-08T12:00:06+08:00",
+        "handle": "@9to5Google",
+        "impact": "还在用 Pixel 6 系列的人，之后要考虑安全更新断档的问题，可以留意换机时间。",
+        "points": [
+          "发布五年多后停止更新",
+          "最后一次更新后不再收到系统和安全更新"
+        ]
+      },
+      {
+        "title": "三星 Galaxy S27 四款机型全部通过 FCC 认证",
+        "summary": "Android Authority 称，四款三星 Galaxy S27 都已通过美国 FCC 认证，从文件中能看出一些即将发布机型的线索。文件透露了芯片选择线索，确认 Ultra 机型保留内置 S Pen；Galaxy S27 Plus 看来仍不支持 UWB。这是认证文件透露的信息，不是三星官方发布。",
+        "source_url": "https://x.com/AndroidAuth/status/2130218751576658200",
+        "time": "2026-12-08T16:31:42+08:00",
+        "handle": "@AndroidAuth",
+        "impact": "关注下一代三星旗舰的人可以据此了解配置方向，最终规格以三星正式发布为准。",
+        "points": [
+          "四款 Galaxy S27 均通过 FCC 认证",
+          "Ultra 机型保留内置 S Pen",
+          "S27 Plus 看来仍不支持 UWB"
+        ]
+      }
+    ],
+    "iot": [
+      {
+        "title": "Zapier 发布 AutomationBench 1.5：Gemini 4 Neon 以 71% 领先",
+        "summary": "Zapier 发布 AutomationBench 1.5，这是 1.0 的更难版本，评分更严格，用来测试哪些 AI 模型能在没人盯着时可靠地完成工作。Zapier 用 100 个跨多个应用和工具、容易让智能体出错的真实工作流做测试。新版加入可靠性评分（每个模型把每个任务跑 5 次，全部正确才算通过）和效率评分（完成任务多花了多少步骤），并用人工复核校验自动评分。结果是 Gemini 4 Neon 以 71% 领先，其余模型目前都低于 50%，为 Zapier 自报。",
+        "source_url": "https://zapier.com/blog/introducing-automationbench-1-5/",
+        "time": "2026-12-08T05:01:31+08:00",
+        "handle": "@zapier",
+        "impact": "准备把跨应用自动化交给 AI 的人，可以参考这类强调「每次都做对」的评测，而不只看单次成功率。",
+        "points": [
+          "100 个跨应用的真实工作流",
+          "可靠性评分：每个任务跑 5 次全对才算通过",
+          "新增效率评分，并用人工复核校验自动评分",
+          "Gemini 4 Neon 71% 领先，其余低于 50%（Zapier 自报）"
+        ],
+        "tag": "自报"
+      }
+    ]
+  }
+}
